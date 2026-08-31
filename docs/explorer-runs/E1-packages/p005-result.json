@@ -1,0 +1,27 @@
+{
+  "id": "p005",
+  "identity": "I1-held-warm-air",
+  "title": "Air In Front E1-05",
+  "hypothesis": "I1 mut2: keep slow warm-pad identity; air/hiss in the foreground; pad quieter behind; still no drums, no piano, no cinematic rise",
+  "batch": "3a1c1f42-2830-49f0-8a57-dac81dc46acf",
+  "clips": [
+    {
+      "id": "ebc461ec-cf43-44cd-bda7-fc6161ac3681",
+      "title": "Air In Front E1-05",
+      "status": "submitted"
+    },
+    {
+      "id": "0f5a701f-2ed4-4b69-ab92-cc6928a77b70",
+      "title": "Air In Front E1-05",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "ebc461ec-cf43-44cd-bda7-fc6161ac3681",
+    "0f5a701f-2ed4-4b69-ab92-cc6928a77b70"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 70",
+  "url": "https://suno.com/create?wid=default&run=E1",
+  "transport": "playwright-cdp-page"
+}

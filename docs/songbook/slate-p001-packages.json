@@ -1,0 +1,605 @@
+{
+  "status": "complete",
+  "songs": [
+    {
+      "id": "v1-bright-rnb",
+      "title": "Let Them See",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, bright outgoing mid-up groove, clean drums with light 808, bright electric guitar chops, crisp synth stabs, smooth confident forward male vocal, open daylight mix",
+      "exclusion_prompt": "whispered vocals, dark trap 808s, choir",
+      "sliders": {
+        "weirdness": 51,
+        "style_influence": 79,
+        "audio_influence": 25
+      },
+      "duration": "3:05",
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.096252+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 180,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 39,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed bright contemporary R&B into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the 180-char film-brief"
+        },
+        {
+          "call": "Weirdness 51, Style Influence 79",
+          "reason": "structured verse-chorus R&B (table 50-55 / 75-80); W on the conservative side of that band so guitar-chop/stab/light-808 palette does not mutate; SI near the top so that palette is followed tightly"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v2-after-loss-rnb",
+      "title": "After I Knew",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, modern sparse afterglow, closer restrained male vocal, sparse contemporary kick, wide pads, little guitar, slightly darker open space",
+      "exclusion_prompt": "bright guitar chops, whispered bedroom vocal, long epic arrangement",
+      "sliders": {
+        "weirdness": 54,
+        "style_influence": 77,
+        "audio_influence": 25
+      },
+      "duration": "2:45",
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.142330+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 151,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 67,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed sparser modern R&B; omitted 2009-style synth stabs and bright chops",
+          "reason": "pads + sparse kick + little guitar displace the v1 chop/stab palette; closer restrained vocal is sung, not whispered bedroom"
+        },
+        {
+          "call": "Weirdness 54, Style Influence 77",
+          "reason": "still structured R&B (50-55 / 75-80) but a step more W than a dense bright mix so default R&B fullness does not refill the sparse arrangement; SI stays high enough to honor sparse kick / little guitar / shorter afterglow"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v3-still-worry-rnb",
+      "title": "The Lights You Keep",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, intimate questioning mood, close airy sung male vocal, brushed minimal kick, vintage Rhodes bed, wet late-night bedroom space",
+      "exclusion_prompt": "punchy stadium drums, Hammond organ, bright synth stabs",
+      "sliders": {
+        "weirdness": 42,
+        "style_influence": 80,
+        "audio_influence": 25
+      },
+      "duration": "3:05",
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.216575+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 143,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 55,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "used vintage Rhodes + brushed kick + wet bedroom; marked vocal as sung",
+          "reason": "displaces stadium drums / Hammond / synth stabs; 'sung' keeps close airy delivery from collapsing into spoken/whispered"
+        },
+        {
+          "call": "Weirdness 42, Style Influence 80",
+          "reason": "intimate R&B is acoustic/stripped-adjacent (table ~40 / 80); low W so quiet questioning is not normalized to punchy car-stereo R&B; SI at the table max so Rhodes/brushed-kick/close-vocal hold"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v4-organic-soul",
+      "title": "Soft Harm",
+      "instrumental": false,
+      "style_prompt": "organic soul, warm live-band intimacy, gritty chest male vocal, live drums and bass guitar, Hammond organ texture, small string halo, one rise then settle",
+      "exclusion_prompt": "808 trap drums, polished auto-tune pop vocal, trailer brass",
+      "sliders": {
+        "weirdness": 57,
+        "style_influence": 73,
+        "audio_influence": 25
+      },
+      "duration": "3:50",
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.253672+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 154,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 59,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "substituted 'small string halo' and 'one rise then settle' for cinematic/orchestral language",
+          "reason": "keyboard-pull dangerous words; halo-not-lead strings plus a compact rise-settle arc keep live-soul scale without trailer stack"
+        },
+        {
+          "call": "Weirdness 57, Style Influence 73",
+          "reason": "live-band soul with one rise is through-composed-adjacent (table 55-60 / 70-75); W lets the rise land organically instead of a pop-template climb; SI lets the live pocket breathe without drifting into polished pop vocal or trailer brass"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v5-alt-rnb",
+      "title": "Catch Myself",
+      "instrumental": false,
+      "style_prompt": "alt-R&B, modern indoor hush, thinner dry indoor male chest vocal, soft drums, airy guitar and light keys, straight feel",
+      "exclusion_prompt": "Hammond organ, heavy swing shuffle, huge wet reverb",
+      "sliders": {
+        "weirdness": 55,
+        "style_influence": 75,
+        "audio_influence": 25
+      },
+      "duration": "3:05",
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.290662+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 119,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 51,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "promoted thinner dry indoor male chest vocal",
+          "reason": "alt-R&B gravity leans breathy falsetto / female-coded; chest-male + dry mix is the non-default vocal lock"
+        },
+        {
+          "call": "Weirdness 55, Style Influence 75",
+          "reason": "alt-R&B sits in the dark-alternative band (50-55 / 75-80); W at the top of that band so thinner/drier/straight feel is not normalized back to polished wet R&B; SI 75 holds the alt lane without plateauing phrasing"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i1-night-piano",
+      "title": "Lamp Left On",
+      "instrumental": true,
+      "style_prompt": "acoustic instrumental, solo grand piano, close-mic indoor night, repeating motif, natural pedal, restrained dynamics, intimate room",
+      "exclusion_prompt": "drums, vocals, cello lead",
+      "sliders": {
+        "weirdness": 40,
+        "style_influence": 80,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.327569+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 131,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 25,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "instrumental branch: no vocal descriptors; critical-zone budget into solo piano, motif, pedal, dynamics, indoor night",
+          "reason": "lead instrument now carries identity; 'acoustic' front-loads a real genre signal without cinematic/orchestral pull"
+        },
+        {
+          "call": "Weirdness 40, Style Influence 80",
+          "reason": "acoustic/stripped table (40 / 80); low W so the model does not invent drums, vocals, or cello; high SI so close-mic repeating-motif piano is followed"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i2-summer-piano",
+      "title": "Noon Window",
+      "instrumental": true,
+      "style_prompt": "acoustic instrumental, grand piano, warm open-register daylight, outdoor air, original lyrical melody, gentle unforced dynamics, thin woodwind sunlight halo",
+      "exclusion_prompt": "drums, vocals, dark cello",
+      "sliders": {
+        "weirdness": 44,
+        "style_influence": 78,
+        "audio_influence": 25
+      },
+      "duration": "3:20",
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.366381+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 156,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 25,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "instrumental branch: piano remains lead; woodwind sunlight halo end-placed; avoided cinematic/orchestral",
+          "reason": "end-placement keeps optional thin woodwind as color not climax machine; original lyrical melody displaces i1 repeating-motif night piano"
+        },
+        {
+          "call": "Weirdness 44, Style Influence 78",
+          "reason": "still stripped piano, but a hair more W than i1 so the optional woodwind sunlight can appear; SI 78 (not 80) so outdoor warmth can bloom instead of locking to indoor repeating-motif"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i3-street-wind-piano",
+      "title": "Walking Air",
+      "instrumental": true,
+      "style_prompt": "acoustic instrumental, lyrical continuous piano lead, strolling long phrases, light wind-like air pad, muted outdoor air, gentle dynamics",
+      "exclusion_prompt": "drums, vocals, boom-bap",
+      "sliders": {
+        "weirdness": 58,
+        "style_influence": 72,
+        "audio_influence": 25
+      },
+      "duration": "4:00",
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.404761+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 137,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 23,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "instrumental branch: continuous piano lead + long phrases + wind-like air pad (not drums)",
+          "reason": "air pad occupies the pulse slot as texture so walking feel does not become nu-jazz beat or scenic-electronica lead"
+        },
+        {
+          "call": "Weirdness 58, Style Influence 72",
+          "reason": "through-composed walking piece (table 55-60 / 70-75); W for organic long-phrase flow; SI 72 keeps piano as continuous lead while allowing the air pad to sit as wind, not a kit"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i4-luv-letter-jazz",
+      "title": "Unsent Groove",
+      "instrumental": true,
+      "style_prompt": "nu-jazz instrumental, indoor nostalgic letter groove, light boom-bap, warm bass, restrained vinyl crackle, piano as chordal bed, muted horn texture",
+      "exclusion_prompt": "vocals, solo-piano concert performance, heavy trap 808s",
+      "sliders": {
+        "weirdness": 60,
+        "style_influence": 67,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.443663+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 147,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 55,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "instrumental branch: piano as chordal bed + muted horn texture, not solo-lead or sax virtuosity",
+          "reason": "chordal-bed piano displaces concert-solo repeating motif; indoor letter groove displaces mountain-wind scenic pads"
+        },
+        {
+          "call": "Weirdness 60, Style Influence 67",
+          "reason": "funk-forward nu-jazz groove (table 60 / 65-70); W adds rhythmic pocket surprise; SI in the lower half of that band lets boom-bap/vinyl breathe instead of snapping to solo-piano concert gravity"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i5-windy-hill",
+      "title": "Open Hill",
+      "instrumental": true,
+      "style_prompt": "scenic electronic instrumental, outdoor wind distance, wide airy pads, airy synth, pad-led barely-there pulse, piano and guitar as texture only, gentle dynamics",
+      "exclusion_prompt": "vocals, boom-bap drums, solo piano lead",
+      "sliders": {
+        "weirdness": 60,
+        "style_influence": 70,
+        "audio_influence": 25
+      },
+      "duration": "3:15",
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-17T18:58:06.482863+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 160,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 39,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "instrumental branch: pads/synth as lead texture; piano/guitar demoted to texture only; avoided cinematic/orchestral",
+          "reason": "'pad-led barely-there pulse' positively occupies the kick slot; outdoor wind distance replaces trailer-stack language"
+        },
+        {
+          "call": "Weirdness 60, Style Influence 70",
+          "reason": "unusual almost-drumless scenic electronic at the balanced ceiling; W 60 so v5.5 does not normalize to boom-bap or trailer-stack equilibrium; SI 70 (through-composed band) keeps wide-pad / texture-piano instructions in force"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    }
+  ]
+}

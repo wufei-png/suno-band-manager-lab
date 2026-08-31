@@ -1,0 +1,27 @@
+{
+  "id": "p006",
+  "identity": "I1-kitchen-hour-late-glow",
+  "hypothesis": "I1 mut3: slower 86 BPM pocket + longer chest sustain on hook; Rhodes still lead",
+  "title": "Slow Kitchen Glow D1-06",
+  "batch": "ca9a3f0b-cccc-4559-8bc2-f4710ce2b654",
+  "clips": [
+    {
+      "id": "77d1bb5d-b2e5-4143-bf9a-d83678385773",
+      "title": "Slow Kitchen Glow D1-06",
+      "status": "submitted"
+    },
+    {
+      "id": "cbf3f6e3-43c5-47cf-b9c7-ec88d57ba6c5",
+      "title": "Slow Kitchen Glow D1-06",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "77d1bb5d-b2e5-4143-bf9a-d83678385773",
+    "cbf3f6e3-43c5-47cf-b9c7-ec88d57ba6c5"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 360",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "p001",
+  "identity": "I1-behind-glass",
+  "title": "Behind Glass F1-01",
+  "hypothesis": "I1 baseline: English dream pop, female vocal far in hall reverb, few close words, chorus guitar melted into pad, almost no drums, 72 BPM, 3:28",
+  "batch": "80d04422-ecdf-47d1-82d7-a69f7d260471",
+  "clips": [
+    {
+      "id": "1147a9ce-b223-4574-8568-681a6bd025e0",
+      "title": "Behind Glass F1-01",
+      "status": "submitted"
+    },
+    {
+      "id": "efc7db52-021d-4f8f-a516-17e5d8b71d5f",
+      "title": "Behind Glass F1-01",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "1147a9ce-b223-4574-8568-681a6bd025e0",
+    "efc7db52-021d-4f8f-a516-17e5d8b71d5f"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 60",
+  "url": "https://suno.com/create?wid=default&run=F1",
+  "transport": "playwright-cdp-page"
+}

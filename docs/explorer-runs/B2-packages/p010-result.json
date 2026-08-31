@@ -1,0 +1,20 @@
+{
+  "id": "p010",
+  "title": "Window Two Chairs",
+  "batch": "0d5b3c92-18cd-412c-a0b5-554abb01242a",
+  "clips": [
+    {
+      "id": "4de2d182-8a10-4bb1-947b-b2cb418a9005",
+      "title": "Window Two Chairs",
+      "status": "submitted"
+    },
+    {
+      "id": "a4256b51-30ee-4c43-9224-bcc5ba2827a9",
+      "title": "Window Two Chairs",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 620",
+  "url": "https://suno.com/create?wid=default"
+}

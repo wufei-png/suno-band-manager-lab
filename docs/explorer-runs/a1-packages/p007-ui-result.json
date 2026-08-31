@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "stem": "p007",
+    "id": "A1-07",
+    "title": "Terrace Muted Chops",
+    "weirdness": 0.4,
+    "style_weight": 0.76,
+    "identity": "drier-close-mic",
+    "hypothesis": "guitar as muted rhythmic chops, not pick harmonics"
+  },
+  "ok": true,
+  "filled": {
+    "ok": true,
+    "clicks": {
+      "Advanced": true,
+      "Write": true,
+      "v55": true,
+      "Instrumental": true
+    },
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "lyricsLen": 0,
+    "styleVal": "organic house instrumental at 118 BPM, warm rounded analog sub bass, dry shaker ",
+    "titleVal": "Terrace Muted Chops",
+    "excludeLen": 288,
+    "createDisabled": false,
+    "credits": "Credits remaining: 950"
+  },
+  "ready": {
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "disabled": false,
+    "credits": "Credits remaining: 950",
+    "w": "50",
+    "si": "50"
+  },
+  "after": {
+    "href": "https://suno.com/create?wid=default",
+    "credits": "Credits remaining: 950",
+    "toasts": [],
+    "createDisabled": false
+  },
+  "generate_status": 200,
+  "clip_ids": [
+    "6b128802-f005-4846-9655-2226611e7e1e",
+    "7c71c214-bdca-4ac1-8096-e84ea65bc04d"
+  ],
+  "titles": [
+    "Terrace Muted Chops",
+    "Terrace Muted Chops"
+  ],
+  "body_error": null
+}

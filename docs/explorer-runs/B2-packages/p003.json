@@ -1,0 +1,11 @@
+{
+  "id": "p003",
+  "identity": "I1-two-chairs-still-warm",
+  "hypothesis": "two distinct close-mic voices in call-and-response instead of stacked doubles",
+  "title": "Two Chairs Two Voices",
+  "lyrics": "[Verse]\n[Voice 1] Two chairs still facing\n[Voice 2] The cups went cold\n[Voice 1] I didn't stand\n[Voice 2] I didn't either\n\n[Chorus]\n[Together] Leave them where they are\nThe table knows we stayed\n\n[Verse]\n[Voice 1] Your coat on the back rail\n[Voice 2] My keys in the bowl\n[Voice 1] The window is open\n[Voice 2] We leave it\n\n[Chorus]\n[Together] Leave them where they are\nThe table knows we stayed\n\n[Outro]\n[Together] Two chairs still warm\n",
+  "style": "indie folk, two distinct close-miked voices in call and response, walking acoustic bass, brush drums, small-room late-night table, unpolished intimate recording, sparse English lines",
+  "exclude": "bright country, contemporary R&B, trap drums, choir, cinematic strings, pop sheen, whispered ASMR, electric lead guitar, drumless kitchen solo guitar, stacked unison doubles only",
+  "weirdness": 36,
+  "style_influence": 80
+}

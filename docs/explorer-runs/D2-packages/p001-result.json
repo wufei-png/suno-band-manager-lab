@@ -1,0 +1,27 @@
+{
+  "id": "p001",
+  "identity": "I1-stay-this-close",
+  "title": "Stay This Close D2-01",
+  "hypothesis": "I1 baseline: body-close midtempo R&B, near-field male vocal, controlled light breath, sparse drums, warm sub, muted electric piano, headphone mix",
+  "batch": "0bca75c9-f74a-4a55-906d-d35767ae9495",
+  "clips": [
+    {
+      "id": "4e31e5fc-daf5-4e25-81a6-a531cdf6df80",
+      "title": "Stay This Close D2-01",
+      "status": "submitted"
+    },
+    {
+      "id": "91c2e775-5ce0-46ec-aa84-862756da3101",
+      "title": "Stay This Close D2-01",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "4e31e5fc-daf5-4e25-81a6-a531cdf6df80",
+    "91c2e775-5ce0-46ec-aa84-862756da3101"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 290",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

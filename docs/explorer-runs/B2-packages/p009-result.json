@@ -1,0 +1,20 @@
+{
+  "id": "p009",
+  "title": "Empty Third Chair",
+  "batch": "a789aa56-a85d-4d53-9c73-d9195a3f022b",
+  "clips": [
+    {
+      "id": "c59467ac-e296-46e1-94fb-d16d1fd4ef97",
+      "title": "Empty Third Chair",
+      "status": "submitted"
+    },
+    {
+      "id": "0c5115dd-72ef-4478-9280-049f3024ec07",
+      "title": "Empty Third Chair",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 630",
+  "url": "https://suno.com/create?wid=default"
+}

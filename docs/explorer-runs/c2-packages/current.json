@@ -1,0 +1,12 @@
+{
+  "id": "C2-p001",
+  "title": "Mirror Dust",
+  "lyricsFile": "p001-lyrics.txt",
+  "styleFile": "p001-tags.txt",
+  "excludeFile": "p001-exclude.txt",
+  "weirdness": 41,
+  "styleInfluence": 76,
+  "durationSeconds": 190,
+  "vocal": "Female",
+  "run": "C2"
+}

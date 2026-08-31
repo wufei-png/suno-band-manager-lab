@@ -1,0 +1,27 @@
+{
+  "id": "p010",
+  "identity": "I3-collar-rest",
+  "title": "Collar Hook D2-10",
+  "hypothesis": "I3 mut1: compact repeated hook Collar rest; keep dry chest, finger snaps, Rhodes",
+  "batch": "4806e9ee-42c5-40c6-8be6-f1e9c823ad9c",
+  "clips": [
+    {
+      "id": "f33da467-e9df-4261-aeae-7281b75821ac",
+      "title": "Collar Hook D2-10",
+      "status": "submitted"
+    },
+    {
+      "id": "248c40ac-26d5-458a-a6fe-010255d9d0f4",
+      "title": "Collar Hook D2-10",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "f33da467-e9df-4261-aeae-7281b75821ac",
+    "248c40ac-26d5-458a-a6fe-010255d9d0f4"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 200",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

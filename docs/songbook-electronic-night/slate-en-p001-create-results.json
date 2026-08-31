@@ -1,0 +1,242 @@
+[
+  {
+    "song": "v6-cut-the-line",
+    "title": "Cut the Line",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,290",
+    "creditsAfter": "Credits remaining: 1,280",
+    "batch": "fd34a094-00ad-40a2-86c9-15a819cf2ff8",
+    "clips": [
+      {
+        "id": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+        "title": "Cut the Line",
+        "status": "submitted"
+      },
+      {
+        "id": "79e02ac0-4efc-4e75-9c5e-f2b8149d61b1",
+        "title": "Cut the Line",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v7-pulse-goes-quiet",
+    "title": "Pulse Goes Quiet",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,280",
+    "creditsAfter": "Credits remaining: 1,270",
+    "batch": "0a1976b0-0da8-4584-960e-cb0e3cb9243a",
+    "clips": [
+      {
+        "id": "cbd7b69a-8496-41f7-90ac-2b16678f1559",
+        "title": "Pulse Goes Quiet",
+        "status": "submitted"
+      },
+      {
+        "id": "b8f7e7e0-0549-4069-a70a-534fda7e148d",
+        "title": "Pulse Goes Quiet",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v8-what-you-walk-past",
+    "title": "What You Walk Past",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,270",
+    "creditsAfter": "Credits remaining: 1,260",
+    "batch": "7f684a27-2ba2-4373-8cd6-1a6b800bb2d8",
+    "clips": [
+      {
+        "id": "d8badd09-b149-4023-969c-5229d1e189e9",
+        "title": "What You Walk Past",
+        "status": "submitted"
+      },
+      {
+        "id": "4538a1b4-891c-4d76-9688-fff31190db43",
+        "title": "What You Walk Past",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v9-talking-at-glass",
+    "title": "Talking at Glass",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,260",
+    "creditsAfter": "Credits remaining: 1,250",
+    "batch": "0b83379f-2727-4a36-bbbc-d4eba347a919",
+    "clips": [
+      {
+        "id": "e58ab471-c48a-4f96-ac93-313ae943a3e6",
+        "title": "Talking at Glass",
+        "status": "submitted"
+      },
+      {
+        "id": "d5052a82-820e-4924-b30c-25a907873bb0",
+        "title": "Talking at Glass",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v10-house-still-knows",
+    "title": "The House Still Knows",
+    "audioOutcome": {
+      "kind": "upload-error",
+      "error": "TimeoutError: fileChooser.setFiles: Timeout 30000ms exceeded."
+    },
+    "creditsBefore": "Credits remaining: 1,250",
+    "creditsAfter": "Credits remaining: 1,240",
+    "batch": "ddd0f6e8-84ad-4b9a-97af-ef6a8a036b13",
+    "clips": [
+      {
+        "id": "68d64d2f-628c-42af-aebd-4414206b7d5a",
+        "title": "The House Still Knows",
+        "status": "submitted"
+      },
+      {
+        "id": "96a2ea7a-2e0c-44bb-9b0e-ba6245946fc2",
+        "title": "The House Still Knows",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e1-low-beam",
+    "title": "Low Beam",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,240",
+    "creditsAfter": "Credits remaining: 1,230",
+    "batch": "28127efe-6574-448d-9346-36b31f651845",
+    "clips": [
+      {
+        "id": "ac7dc32a-4e35-40e9-a2a8-65a6b0b2d332",
+        "title": "Low Beam",
+        "status": "submitted"
+      },
+      {
+        "id": "d8bceeb0-fecd-4440-ac93-1f47d980fdfb",
+        "title": "Low Beam",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e2-sodium-air",
+    "title": "Sodium Air",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,230",
+    "creditsAfter": "Credits remaining: 1,220",
+    "batch": "8ff360de-9c2c-47b8-9000-67e47a080857",
+    "clips": [
+      {
+        "id": "533c6e80-a85e-439b-92a2-a091b830428b",
+        "title": "Sodium Air",
+        "status": "submitted"
+      },
+      {
+        "id": "1dd5bfeb-8e73-49ca-9e7b-ad4ee3cf2339",
+        "title": "Sodium Air",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e3-hanging-wire",
+    "title": "Hanging Wire",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,220",
+    "creditsAfter": "Credits remaining: 1,210",
+    "batch": "13be5ba9-2cd7-4964-bb0b-5f09bdb26374",
+    "clips": [
+      {
+        "id": "f9d4938f-d050-411d-98ee-872e1d6f6674",
+        "title": "Hanging Wire",
+        "status": "submitted"
+      },
+      {
+        "id": "512cbdc8-2bea-4bf4-a82b-69a06dac62dc",
+        "title": "Hanging Wire",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e4-held-light",
+    "title": "Held Light",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,210",
+    "creditsAfter": "Credits remaining: 1,200",
+    "batch": "24cd0109-a6a1-4fef-a5f0-3f725e2a514d",
+    "clips": [
+      {
+        "id": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+        "title": "Held Light",
+        "status": "submitted"
+      },
+      {
+        "id": "f03f3827-0cb5-4686-89c6-56b7de9dea2f",
+        "title": "Held Light",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e5-pale-hour",
+    "title": "Pale Hour",
+    "audioOutcome": {
+      "kind": "recording-match",
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+    },
+    "creditsBefore": "Credits remaining: 1,200",
+    "creditsAfter": "Credits remaining: 1,190",
+    "batch": "2695e029-9d3b-47be-bfee-b1bf04ea55c6",
+    "clips": [
+      {
+        "id": "150ad40d-9718-4b1b-a809-ef12e154a7f2",
+        "title": "Pale Hour",
+        "status": "submitted"
+      },
+      {
+        "id": "af90ed9a-acec-410b-bba8-753a24b24a6b",
+        "title": "Pale Hour",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  }
+]

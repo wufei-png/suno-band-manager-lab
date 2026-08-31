@@ -1,0 +1,27 @@
+{
+  "id": "p002",
+  "identity": "I1-stay-this-close",
+  "title": "Sparse Close D2-02",
+  "hypothesis": "I1 mut1: drums even sparser — almost no kick, rim and hat only behind vocal; keep near-field male, muted e-piano, warm sub",
+  "batch": "40063d78-c5e8-4556-a83a-d11bc691ba3b",
+  "clips": [
+    {
+      "id": "fb250a62-2b6d-4566-b6c6-84d39f30e674",
+      "title": "Sparse Close D2-02",
+      "status": "submitted"
+    },
+    {
+      "id": "a197a467-8a13-442f-8c09-88955f50ef17",
+      "title": "Sparse Close D2-02",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "fb250a62-2b6d-4566-b6c6-84d39f30e674",
+    "a197a467-8a13-442f-8c09-88955f50ef17"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 280",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

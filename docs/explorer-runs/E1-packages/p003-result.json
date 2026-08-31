@@ -1,0 +1,27 @@
+{
+  "id": "p003",
+  "identity": "I3-floor-weather",
+  "title": "Floor Weather E1-03",
+  "hypothesis": "I3 probe: darker warm pad close to the floor; sub near the floor; very slow analog filter yawn; static form; still no drums, no piano lead, no cinematic arc",
+  "batch": "83c568bb-0949-40ea-adaf-048da0c1fd41",
+  "clips": [
+    {
+      "id": "5f03c5b9-f5e7-4d2e-9c09-87648316b8f4",
+      "title": "Floor Weather E1-03",
+      "status": "submitted"
+    },
+    {
+      "id": "895aae49-4ad2-4377-9560-1e551e800260",
+      "title": "Floor Weather E1-03",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "5f03c5b9-f5e7-4d2e-9c09-87648316b8f4",
+    "895aae49-4ad2-4377-9560-1e551e800260"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 90",
+  "url": "https://suno.com/create?wid=default&run=E1",
+  "transport": "playwright-cdp-page"
+}

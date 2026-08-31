@@ -1,0 +1,27 @@
+{
+  "id": "p004",
+  "identity": "I1-kitchen-hour-late-glow",
+  "hypothesis": "I1 mut1: compact repeated hook Late glow / Stay in reach; keep Rhodes kitchen pocket",
+  "title": "Late Glow D1-04",
+  "batch": "b0693c3f-3865-4c11-accc-704419169b72",
+  "clips": [
+    {
+      "id": "de5e3baa-7626-4a75-b8f0-a580f0732448",
+      "title": "Late Glow D1-04",
+      "status": "submitted"
+    },
+    {
+      "id": "0607a421-f45d-4ab2-8bda-e9d8c247eb99",
+      "title": "Late Glow D1-04",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "de5e3baa-7626-4a75-b8f0-a580f0732448",
+    "0607a421-f45d-4ab2-8bda-e9d8c247eb99"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 380",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

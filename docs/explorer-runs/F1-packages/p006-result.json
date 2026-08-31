@@ -1,0 +1,27 @@
+{
+  "id": "p006",
+  "identity": "I1-behind-glass",
+  "title": "Behind Glass Slow F1-06",
+  "hypothesis": "I1 mut3: keep melted-guitar behind-glass identity; slower 66 BPM; longer 3:52 still under 5:00; same sparse lyric",
+  "batch": "00a87565-8081-4a12-8667-00864e8c17fc",
+  "clips": [
+    {
+      "id": "a309daf5-970a-4967-9c66-012982bbc2be",
+      "title": "Behind Glass Slow F1-06",
+      "status": "submitted"
+    },
+    {
+      "id": "254a26d9-3dc5-4c65-a943-b1d5251846c0",
+      "title": "Behind Glass Slow F1-06",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "a309daf5-970a-4967-9c66-012982bbc2be",
+    "254a26d9-3dc5-4c65-a943-b1d5251846c0"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 10",
+  "url": "https://suno.com/create?wid=default&run=F1",
+  "transport": "playwright-cdp-page"
+}

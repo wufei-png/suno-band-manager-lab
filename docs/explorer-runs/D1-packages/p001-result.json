@@ -1,0 +1,27 @@
+{
+  "id": "p001",
+  "identity": "I1-kitchen-hour-late-glow",
+  "hypothesis": "baseline present-tense late glow: midtempo chest male, warm Rhodes, kitchen amber, stay not parade",
+  "title": "Late Glow D1-01",
+  "batch": "017023ca-31e5-4288-af42-23e1e1bc758c",
+  "clips": [
+    {
+      "id": "98d73436-5b05-4a03-a119-756616805a00",
+      "title": "Late Glow D1-01",
+      "status": "submitted"
+    },
+    {
+      "id": "0303c171-8585-488b-8e16-583eab68b7ff",
+      "title": "Late Glow D1-01",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "98d73436-5b05-4a03-a119-756616805a00",
+    "0303c171-8585-488b-8e16-583eab68b7ff"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 410",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

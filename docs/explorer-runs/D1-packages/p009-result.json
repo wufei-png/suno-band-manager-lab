@@ -1,0 +1,27 @@
+{
+  "id": "p009",
+  "identity": "I2-amber-walk-home",
+  "hypothesis": "I2 mut3: talk-sung verses + fully sung chest chorus; keep dry muted guitar and soft 808",
+  "title": "Talk Walk D1-09",
+  "batch": "23bb9829-978d-4245-8e08-9a6976b1b4f8",
+  "clips": [
+    {
+      "id": "59064e9e-7286-45e5-a55f-78566ed9ff10",
+      "title": "Talk Walk D1-09",
+      "status": "submitted"
+    },
+    {
+      "id": "474f818c-485e-42b8-a0e3-9eaa93a92148",
+      "title": "Talk Walk D1-09",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "59064e9e-7286-45e5-a55f-78566ed9ff10",
+    "474f818c-485e-42b8-a0e3-9eaa93a92148"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 330",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

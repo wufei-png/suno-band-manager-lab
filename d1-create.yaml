@@ -1,0 +1,246 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img "Suno Logo" [ref=e8]
+          - button "Collapse sidebar" [ref=e14] [cursor=pointer]
+          - generic [ref=e21]:
+            - link "Home" [ref=e22] [cursor=pointer]:
+              - /url: /discover
+            - link "Explore" [ref=e28] [cursor=pointer]:
+              - /url: /explore
+            - link "Create" [ref=e34] [cursor=pointer]:
+              - /url: /create
+            - link "Studio" [ref=e41] [cursor=pointer]:
+              - /url: /studio
+            - link "Library" [ref=e47] [cursor=pointer]:
+              - /url: /me
+            - generic [ref=e54]:
+              - link "jade0430dlk jade0430dlk" [ref=e55] [cursor=pointer]:
+                - /url: /@jade0430dlk
+                - generic [ref=e56]:
+                  - img "jade0430dlk" [ref=e57]
+                  - generic [ref=e58]: jade0430dlk
+              - button "Profile menu button" [ref=e60] [cursor=pointer]
+          - generic [ref=e66]:
+            - button "Earn Credits" [ref=e67] [cursor=pointer]
+            - link "Labs" [ref=e73] [cursor=pointer]:
+              - /url: /labs
+            - link "Notifications" [ref=e78] [cursor=pointer]:
+              - /url: /notifications
+            - button "Privacy and more" [ref=e84] [cursor=pointer]
+            - link "Upgrade to Premier" [ref=e91] [cursor=pointer]:
+              - /url: /account?source=sideNav
+        - generic:
+          - generic:
+            - generic:
+              - generic: Notifications
+              - generic: Activity
+              - button
+            - generic:
+              - generic:
+                - paragraph: No notifications here yet
+      - generic [ref=e100]:
+        - generic:
+          - generic:
+            - generic:
+              - generic [ref=e101]:
+                - textbox "Search workspaces" [ref=e105]:
+                  - /placeholder: Search
+                - button "View Archived" [ref=e106] [cursor=pointer]:
+                  - generic [ref=e107]: Archived
+              - generic [ref=e112]:
+                - button "Create new workspace" [ref=e113] [cursor=pointer]
+                - button "Cover image for My Workspace My Workspace 267 Songs · 16m ago" [ref=e121] [cursor=pointer]:
+                  - img "Cover image for My Workspace" [ref=e123]
+                  - generic [ref=e124]:
+                    - generic [ref=e125]: My Workspace
+                    - generic [ref=e127]: 267 Songs · 16m ago
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - 'button "Credits remaining: 1,050" [ref=e134]':
+              - generic [ref=e135]: 1.1k
+            - tablist "Create form mode" [ref=e142]:
+              - tab "Simple" [ref=e143] [cursor=pointer]
+              - tab "Advanced" [selected] [ref=e145]
+              - tab "Sounds" [ref=e149] [cursor=pointer]
+            - button "v5.5" [ref=e154] [cursor=pointer]
+          - generic [ref=e160]:
+            - generic [ref=e162]:
+              - button "Add audio - Browse, upload, or record audio" [ref=e164] [cursor=pointer]:
+                - generic [ref=e165]: Audio
+              - button "Add Voice" [ref=e169] [cursor=pointer]:
+                - generic [ref=e170]: Voice
+              - button "Add inspiration from a playlist" [ref=e174] [cursor=pointer]:
+                - generic [ref=e175]: Inspo
+            - generic [ref=e180]:
+              - button [expanded] [ref=e182] [cursor=pointer]
+              - generic [ref=e187]: This song will be instrumental, with no vocals or lyrics.
+            - generic [ref=e192]:
+              - generic [ref=e193]:
+                - button "Styles" [expanded] [ref=e194] [cursor=pointer]
+                - button "No saved styles" [disabled] [ref=e202]
+              - generic [ref=e210]:
+                - generic [ref=e211]:
+                  - textbox "bass didgeridoo, slow chorus, retrowave, electro pop, cinematic elements" [ref=e213]
+                  - generic: 0/1000
+                - generic [ref=e216]:
+                  - button "No saved styles" [disabled] [ref=e218]
+                  - button "Personalize style prompt to match your taste" [ref=e225] [cursor=pointer]
+                  - button "Refresh recommended styles" [ref=e232] [cursor=pointer]
+                  - 'button "Add style: bass didgeridoo" [ref=e238] [cursor=pointer]':
+                    - generic [ref=e239]: bass didgeridoo
+                  - 'button "Add style: slow chorus" [ref=e240] [cursor=pointer]':
+                    - generic [ref=e241]: slow chorus
+                  - 'button "Add style: retrowave" [ref=e242] [cursor=pointer]':
+                    - generic [ref=e243]: retrowave
+                  - 'button "Add style: electro pop" [ref=e244] [cursor=pointer]':
+                    - generic [ref=e245]: electro pop
+                  - 'button "Add style: cinematic elements" [ref=e246] [cursor=pointer]':
+                    - generic [ref=e247]: cinematic elements
+                  - 'button "Add style: ironic" [ref=e248] [cursor=pointer]':
+                    - generic [ref=e249]: ironic
+                  - 'button "Add style: modern classical" [ref=e250] [cursor=pointer]':
+                    - generic [ref=e251]: modern classical
+                  - 'button "Add style: dj scratches" [ref=e252] [cursor=pointer]':
+                    - generic [ref=e253]: dj scratches
+                  - 'button "Add style: hip hop r&b" [ref=e254] [cursor=pointer]':
+                    - generic [ref=e255]: hip hop r&b
+                  - 'button "Add style: granular textures" [ref=e256] [cursor=pointer]':
+                    - generic [ref=e257]: granular textures
+                  - 'button "Add style: turntableism" [ref=e258] [cursor=pointer]':
+                    - generic [ref=e259]: turntableism
+                  - 'button "Add style: aggressive basslines" [ref=e260] [cursor=pointer]':
+                    - generic [ref=e261]: aggressive basslines
+                  - 'button "Add style: vinahouse" [ref=e262] [cursor=pointer]':
+                    - generic [ref=e263]: vinahouse
+                  - 'button "Add style: choir harmonies" [ref=e264] [cursor=pointer]':
+                    - generic [ref=e265]: choir harmonies
+                  - 'button "Add style: catchy beats" [ref=e266] [cursor=pointer]':
+                    - generic [ref=e267]: catchy beats
+                  - 'button "Add style: melodic intro" [ref=e268] [cursor=pointer]':
+                    - generic [ref=e269]: melodic intro
+                  - 'button "Add style: slow jam" [ref=e270] [cursor=pointer]':
+                    - generic [ref=e271]: slow jam
+                  - 'button "Add style: 80s pop" [ref=e272] [cursor=pointer]':
+                    - generic [ref=e273]: 80s pop
+                  - 'button "Add style: neoclassical metal" [ref=e274] [cursor=pointer]':
+                    - generic [ref=e275]: neoclassical metal
+                  - 'button "Add style: bright" [ref=e276] [cursor=pointer]':
+                    - generic [ref=e277]: bright
+            - generic [ref=e280]:
+              - button "More Options" [ref=e282] [cursor=pointer]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Lyrics
+                    - generic:
+                      - radiogroup:
+                        - generic:
+                          - radio:
+                            - generic: Write
+                        - generic:
+                          - radio:
+                            - generic: Prompt
+                        - generic:
+                          - radio [checked]:
+                            - generic: Instrumental
+                  - generic:
+                    - generic:
+                      - textbox:
+                        - /placeholder: Exclude styles
+                  - generic:
+                    - generic: Weirdness
+                    - slider:
+                      - generic: Expected results
+                    - generic: 50%
+                  - generic:
+                    - generic: Style Influence
+                    - slider:
+                      - generic: Moderate
+                    - generic: 50%
+                  - generic:
+                    - generic: Duration
+                    - generic:
+                      - button:
+                        - generic: Custom
+                      - button:
+                        - generic: Auto
+            - generic [ref=e293]:
+              - textbox "Song Title (Optional)" [ref=e298]
+              - generic [ref=e299]:
+                - generic [ref=e300]: Save to...
+                - button "My Workspace" [ref=e304] [cursor=pointer]
+          - generic [ref=e307]:
+            - button "Clear all form inputs" [ref=e308] [cursor=pointer]
+            - button "Create song" [disabled] [ref=e313]:
+              - generic [ref=e314]: Create
+        - generic [ref=e323]:
+          - generic [ref=e325]:
+            - button "Workspaces" [ref=e326] [cursor=pointer]
+            - generic [ref=e331]: My Workspace
+          - generic [ref=e333]:
+            - textbox "Search clips" [ref=e338]:
+              - /placeholder: Search
+            - combobox "Filters (3)" [ref=e339] [cursor=pointer]
+            - textbox [ref=e347]: "[\"hideDisliked\",\"hideStems\",\"hideClipsFromEditMode\"]"
+            - combobox "Newest" [ref=e348] [cursor=pointer]
+            - textbox [ref=e356]: Newest
+            - 'combobox "View: List" [ref=e357] [cursor=pointer]':
+              - generic [ref=e358]: List
+            - textbox [ref=e365]: list
+            - button "Filter to show only liked clips" [ref=e367] [cursor=pointer]:
+              - generic [ref=e368]: Liked
+            - button "Filter to show only public clips" [ref=e370] [cursor=pointer]:
+              - generic [ref=e371]: Public
+            - button "Filter to show only uploaded clips" [ref=e373] [cursor=pointer]:
+              - generic [ref=e374]: Uploads
+            - generic [ref=e375]:
+              - button "Previous page" [disabled] [ref=e376]
+              - textbox "Current page number" [ref=e381]: "1"
+              - button "Next page" [ref=e382] [cursor=pointer]
+          - table [ref=e387]:
+            - rowgroup [ref=e390]:
+              - group "Untitled" [ref=e393]
+              - group "Untitled" [ref=e396]
+              - group "Untitled" [ref=e399]
+              - group "Untitled" [ref=e402]
+              - group "Untitled" [ref=e405]
+              - group "Untitled" [ref=e408]
+              - group "Untitled" [ref=e411]
+              - group "Untitled" [ref=e414]
+              - group "Untitled" [ref=e417]
+              - group "Untitled" [ref=e420]
+              - group "Untitled" [ref=e423]
+              - group "Untitled" [ref=e426]
+              - group "Untitled" [ref=e429]
+              - group "Untitled" [ref=e432]
+              - group "Untitled" [ref=e435]
+              - group "Untitled" [ref=e438]
+              - group "Untitled" [ref=e441]
+              - group "Untitled" [ref=e444]
+              - group "Untitled" [ref=e447]
+              - group "Untitled" [ref=e450]
+    - generic [ref=e456]:
+      - generic [ref=e459]:
+        - generic [ref=e460]:
+          - 'button "Playbar: Toggle shuffle button" [ref=e461] [cursor=pointer]'
+          - 'button "Playbar: Previous Song button" [disabled] [ref=e466]'
+          - 'button "Playbar: Play button" [disabled] [ref=e471]'
+          - 'button "Playbar: Next Song button" [disabled] [ref=e476]'
+          - 'button "Playbar: Toggle repeat button" [ref=e481] [cursor=pointer]'
+        - generic [ref=e487]:
+          - generic [ref=e488]: 0:00
+          - slider "Playback progress" [disabled] [ref=e492]: "0"
+          - generic [ref=e493]: "--:--"
+      - 'button "Playbar: Volume Slider" [ref=e496] [cursor=pointer]'
+  - alert [ref=e503]
+  - generic:
+    - region "Bottom notifications"
+  - generic:
+    - region "Top notifications"
+  - generic:
+    - region "Bottom edge notifications"

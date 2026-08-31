@@ -1,0 +1,27 @@
+{
+  "id": "p004",
+  "identity": "I1-behind-glass",
+  "title": "Behind Glass Sparse F1-04",
+  "hypothesis": "I1 mut1: keep behind-glass identity; fewer words; larger hall reverb; guitar still melted; almost no drums",
+  "batch": "6cbca1c6-421e-465f-9759-60dc6e28f009",
+  "clips": [
+    {
+      "id": "ea40ff1d-431c-42d7-a430-aca750a6dc2d",
+      "title": "Behind Glass Sparse F1-04",
+      "status": "submitted"
+    },
+    {
+      "id": "fc593812-08a9-4c78-8e19-5fc0a1880cbe",
+      "title": "Behind Glass Sparse F1-04",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "ea40ff1d-431c-42d7-a430-aca750a6dc2d",
+    "fc593812-08a9-4c78-8e19-5fc0a1880cbe"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 30",
+  "url": "https://suno.com/create?wid=default&run=F1",
+  "transport": "playwright-cdp-page"
+}

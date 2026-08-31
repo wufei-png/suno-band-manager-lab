@@ -1,0 +1,20 @@
+{
+  "id": "p008",
+  "title": "Two Chairs No Lift",
+  "batch": "11835a4b-d229-4dc1-bb7d-da0bfd805659",
+  "clips": [
+    {
+      "id": "c6d6b2f1-08cd-4a49-83c1-604060e981e7",
+      "title": "Two Chairs No Lift",
+      "status": "submitted"
+    },
+    {
+      "id": "99459b3d-0d2a-4183-a325-5197bb8bbd45",
+      "title": "Two Chairs No Lift",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 640",
+  "url": "https://suno.com/create?wid=default"
+}

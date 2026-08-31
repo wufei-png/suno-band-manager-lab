@@ -1,0 +1,20 @@
+{
+  "id": "p007",
+  "title": "Two Chairs Room Air",
+  "batch": "617d34f1-5ab9-41e8-8464-9eb81e642a2b",
+  "clips": [
+    {
+      "id": "2bdb0f72-2712-4bef-9374-d11fcf36b3ad",
+      "title": "Two Chairs Room Air",
+      "status": "submitted"
+    },
+    {
+      "id": "8dc177ba-af70-4a3e-97e3-485196bdf994",
+      "title": "Two Chairs Room Air",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 650",
+  "url": "https://suno.com/create?wid=default"
+}

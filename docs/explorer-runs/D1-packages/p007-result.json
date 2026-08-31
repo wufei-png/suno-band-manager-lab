@@ -1,0 +1,27 @@
+{
+  "id": "p007",
+  "identity": "I2-amber-walk-home",
+  "hypothesis": "I2 mut1: compact repeated hook Walk in the amber; keep muted guitar + soft 808 walk",
+  "title": "Amber Walk D1-07",
+  "batch": "5ca49097-c197-4925-bc7d-64690401292a",
+  "clips": [
+    {
+      "id": "f9893459-b035-4384-8e53-495b39973850",
+      "title": "Amber Walk D1-07",
+      "status": "submitted"
+    },
+    {
+      "id": "8cae1576-5cb4-4170-816c-f9031f98877b",
+      "title": "Amber Walk D1-07",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "f9893459-b035-4384-8e53-495b39973850",
+    "8cae1576-5cb4-4170-816c-f9031f98877b"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 350",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

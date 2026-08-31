@@ -1,0 +1,6 @@
+^Dok: false
+error:
+  code: TIMEOUT
+  message: Suno generation did not complete within 90s. Try --timeout <higher>. timed out after undefineds
+  help: Try again, or increase timeout with --timeout <seconds> (or OPENCLI_BROWSER_COMMAND_TIMEOUT for the global default)
+  exitCode: 75

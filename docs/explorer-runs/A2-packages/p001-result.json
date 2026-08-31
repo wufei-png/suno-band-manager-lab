@@ -1,0 +1,13 @@
+{
+  "stem": "p001",
+  "id": "A2-01",
+  "title": "Heater Room",
+  "identity": "I1-heater-room",
+  "hypothesis": "baseline 112 BPM deep-kick wooden-perc minor indoor heat",
+  "generate_exit": 75,
+  "clip_ids": [
+    "8fd435df-a78e-4b9b-bb2b-5b6ec445f10e",
+    "4fe6bf6c-7017-492c-b3f5-37395f117311"
+  ],
+  "recovered_from_list": true
+}

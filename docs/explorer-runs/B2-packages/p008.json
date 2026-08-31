@@ -1,0 +1,11 @@
+{
+  "id": "p008",
+  "identity": "I1-two-chairs-still-warm",
+  "hypothesis": "through-composed lyrics with no chorus lift; stacked dual + walk + brushes stay",
+  "title": "Two Chairs No Lift",
+  "lyrics": "[Verse]\nTwo chairs still facing\nThe cups went cold\nWe didn't stand\nYour coat on the back rail\nMy keys in the bowl\nThe window is open\nWe leave it\nThe table knows we stayed\nTwo chairs still warm\n",
+  "style": "indie folk, close-miked stacked dual vocals, walking acoustic bass, brush drums, small-room late-night table, through-composed no chorus lift, unpolished intimate recording, sparse English lines",
+  "exclude": "bright country, contemporary R&B, trap drums, choir, cinematic strings, pop sheen, whispered ASMR, electric lead guitar, drumless kitchen solo guitar, big chorus lift",
+  "weirdness": 36,
+  "style_influence": 80
+}

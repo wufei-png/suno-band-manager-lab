@@ -1,0 +1,20 @@
+{
+  "id": "p008",
+  "title": "Kitchen No Lift",
+  "batch": "6c065e10-998b-435f-9b12-7c45f6472f9a",
+  "clips": [
+    {
+      "id": "8d050e94-f966-4a15-a12f-a7c00a20c865",
+      "title": "Kitchen No Lift",
+      "status": "submitted"
+    },
+    {
+      "id": "9d17167e-63c1-4e56-a89c-a65bea5c7b15",
+      "title": "Kitchen No Lift",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 740",
+  "url": "https://suno.com/create?wid=default"
+}

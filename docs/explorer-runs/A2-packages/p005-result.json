@@ -1,0 +1,13 @@
+{
+  "stem": "p005",
+  "id": "A2-05",
+  "title": "Heater Dry Close",
+  "identity": "I1-heater-room",
+  "hypothesis": "same palette; extremely dry close-miked small heater-room, almost no reverb",
+  "generate_exit": 0,
+  "transport": "playwright UI Create after captcha gate",
+  "clip_ids": [
+    "3a8cae20-df25-44a9-8ace-ab1738fe1e20",
+    "98410358-58a4-469e-9055-9cbf5d2e1740"
+  ]
+}

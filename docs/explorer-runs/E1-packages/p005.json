@@ -1,0 +1,14 @@
+{
+  "run": "E1",
+  "id": "p005",
+  "identity": "I1-held-warm-air",
+  "hypothesis": "I1 mut2: keep slow warm-pad identity; air/hiss in the foreground; pad quieter behind; still no drums, no piano, no cinematic rise",
+  "title": "Air In Front E1-05",
+  "lyrics": "[Instrumental Intro: room air and tape hiss first, quiet warm pad behind, no drums]\n\n[Section: air in front, pad recessed, slow sub swell]\n\n[Section: hiss remains foreground, pad does not take a melody]\n\n[Section: same air-led mix, no piano, no pulse]\n\n[Outro: pad leaves, air stays]\n\n[End]\n",
+  "style": "ambient electronic instrumental, no drums, room air and tape hiss in the foreground, quiet warm analog pad behind, extremely slow sub bass swell, no pulse, no piano lead, no cinematic rise",
+  "exclude": "kick, snare, shaker, log drum, percussion, drums, piano lead, cinematic trailer swell, orchestra hit, vocal, singing, EDM drop",
+  "duration": "3:50",
+  "duration_seconds": 230,
+  "weirdness": 30,
+  "style_influence": 86
+}

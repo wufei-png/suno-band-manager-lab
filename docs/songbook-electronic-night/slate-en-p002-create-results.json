@@ -1,0 +1,226 @@
+[
+  {
+    "song": "e2-sodium-air-p002-fix",
+    "title": "Sodium Air",
+    "ref_clip": "533c6e80-a85e-439b-92a2-a091b830428b",
+    "hypothesis": "repair: keep opening fast pulse through outro; no half-time after 2:33",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": true,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com.",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,190",
+    "creditsAfter": "Credits remaining: 1,180",
+    "batch": "0df0253e-8c37-4024-98d8-024e5a33f02c",
+    "clips": [
+      {
+        "id": "87e137a9-d569-45b9-9887-34081bbaa5aa",
+        "title": "Sodium Air",
+        "status": "submitted"
+      },
+      {
+        "id": "8765a509-f3ca-4363-abed-766343e6ff31",
+        "title": "Sodium Air",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v6-cut-the-line-p002a",
+    "title": "Cut the Line",
+    "ref_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+    "hypothesis": "conservative: shorter sung phrases, tighter dry indoor",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": true,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "This audio matches an existing recording\nOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com.",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,180",
+    "creditsAfter": "Credits remaining: 1,170",
+    "batch": "810c626c-63a5-4d71-be65-8bb4b16bd472",
+    "clips": [
+      {
+        "id": "34208a41-5d6b-4296-a84f-c0be59901145",
+        "title": "Cut the Line",
+        "status": "submitted"
+      },
+      {
+        "id": "0cb76e62-ff98-4f3f-b076-03c1f777aab6",
+        "title": "Cut the Line",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v6-cut-the-line-p002b",
+    "title": "Cut the Line",
+    "ref_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+    "hypothesis": "targeted: staccato cut hook, drier drums",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": false,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,170",
+    "creditsAfter": "Credits remaining: 1,160",
+    "batch": "da34369d-3d94-46aa-a924-0f0a661f9010",
+    "clips": [
+      {
+        "id": "ef20a9ad-3aca-4956-884e-f771eb3aff9e",
+        "title": "Cut the Line",
+        "status": "submitted"
+      },
+      {
+        "id": "57983072-5d31-4836-aa76-b9d183fb3fa2",
+        "title": "Cut the Line",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "v6-cut-the-line-p002c",
+    "title": "Cut the Line",
+    "ref_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+    "hypothesis": "adventurous: speech-adjacent verses, sung chorus",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": false,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,160",
+    "creditsAfter": "Credits remaining: 1,150",
+    "batch": "97bac65f-a4e6-4c0f-8a86-a4595750e06c",
+    "clips": [
+      {
+        "id": "38a2513d-766e-41b7-bbde-2a4c4263699b",
+        "title": "Cut the Line",
+        "status": "submitted"
+      },
+      {
+        "id": "2c5c4795-42d5-43e4-bafe-0befa8243e4a",
+        "title": "Cut the Line",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e4-held-light-p002a",
+    "title": "Held Light",
+    "ref_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+    "hypothesis": "conservative: clearer pad sustain, no new piano melody",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": false,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,150",
+    "creditsAfter": "Credits remaining: 1,140",
+    "batch": "c3d27000-16fc-4401-a711-1c6a5086f517",
+    "clips": [
+      {
+        "id": "fcfe2016-cbbf-4a7e-b831-486497653d79",
+        "title": "Held Light",
+        "status": "submitted"
+      },
+      {
+        "id": "b0a2ca5c-db2a-43fb-8d6d-5b8f30a829e6",
+        "title": "Held Light",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e4-held-light-p002b",
+    "title": "Held Light",
+    "ref_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+    "hypothesis": "targeted: slow held-chord swell vs static bed",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": false,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,140",
+    "creditsAfter": "Credits remaining: 1,130",
+    "batch": "69fb9363-23ea-4d04-a878-a2966d7dd618",
+    "clips": [
+      {
+        "id": "a7ea40fe-fbd6-470a-918d-d8a60f0b0ecd",
+        "title": "Held Light",
+        "status": "submitted"
+      },
+      {
+        "id": "75c1731f-3d22-4f7e-97ad-b2df372eff8e",
+        "title": "Held Light",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  },
+  {
+    "song": "e4-held-light-p002c",
+    "title": "Held Light",
+    "ref_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+    "hypothesis": "adventurous: warmer night-glow bloom, heartbeat pulse",
+    "audioOutcome": {
+      "kind": "attached",
+      "match": false,
+      "condition": "Change condition type from Cover",
+      "clear": true,
+      "play": false,
+      "named": true,
+      "toast": "",
+      "inspo": true
+    },
+    "creditsBefore": "Credits remaining: 1,130",
+    "creditsAfter": "Credits remaining: 1,120",
+    "batch": "43038861-3e94-4766-ad42-54aef04442c9",
+    "clips": [
+      {
+        "id": "4a8e7b2a-f6bc-4b2a-bfaa-8fb654151ec4",
+        "title": "Held Light",
+        "status": "submitted"
+      },
+      {
+        "id": "8c0d1736-a8f9-4987-8440-e085c1106991",
+        "title": "Held Light",
+        "status": "submitted"
+      }
+    ],
+    "status": 200
+  }
+]

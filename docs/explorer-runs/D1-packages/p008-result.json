@@ -1,0 +1,27 @@
+{
+  "id": "p008",
+  "identity": "I2-amber-walk-home",
+  "hypothesis": "I2 mut2: drier muted guitar + softer 808, bass-and-voice mix; keep compact walk hook",
+  "title": "Sodium Walk D1-08",
+  "batch": "cf41e3b5-90dc-46d9-bf87-126ea60fa0b3",
+  "clips": [
+    {
+      "id": "ee1a058d-e211-472c-92c2-e93d9e1a104c",
+      "title": "Sodium Walk D1-08",
+      "status": "submitted"
+    },
+    {
+      "id": "ac2e1055-2ead-4d95-82e0-9ef1126e4773",
+      "title": "Sodium Walk D1-08",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "ee1a058d-e211-472c-92c2-e93d9e1a104c",
+    "ac2e1055-2ead-4d95-82e0-9ef1126e4773"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 340",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

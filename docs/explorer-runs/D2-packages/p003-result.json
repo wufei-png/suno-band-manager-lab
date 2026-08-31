@@ -1,0 +1,27 @@
+{
+  "id": "p003",
+  "identity": "I1-stay-this-close",
+  "title": "Breath Tail Close D2-03",
+  "hypothesis": "I1 mut2: chest-sung male, breath only on phrase tails not whisper; keep almost-no-kick rim/hat pocket",
+  "batch": "849085f7-15ae-4679-b6eb-0851951787b4",
+  "clips": [
+    {
+      "id": "f7583a08-653e-4d06-9bfa-42eb96ed8692",
+      "title": "Breath Tail Close D2-03",
+      "status": "submitted"
+    },
+    {
+      "id": "c22999d0-1f27-4ba6-b09d-904dfca3f234",
+      "title": "Breath Tail Close D2-03",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "f7583a08-653e-4d06-9bfa-42eb96ed8692",
+    "c22999d0-1f27-4ba6-b09d-904dfca3f234"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 270",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

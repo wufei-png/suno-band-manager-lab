@@ -1,0 +1,20 @@
+{
+  "id": "p002",
+  "title": "Two Chairs Bass Forward",
+  "batch": "20197f20-b23d-46bf-958d-3c766ebee858",
+  "clips": [
+    {
+      "id": "7c12a8c2-dbb4-4ad1-acd5-471215a69294",
+      "title": "Two Chairs Bass Forward",
+      "status": "submitted"
+    },
+    {
+      "id": "5de2c4f3-3fb1-4f79-8dfb-e88becaf75de",
+      "title": "Two Chairs Bass Forward",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 700",
+  "url": "https://suno.com/create?wid=default"
+}

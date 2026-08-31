@@ -1,0 +1,12 @@
+{
+  "id": "A1-01",
+  "title": "Terrace After Rain",
+  "lyricsFile": "p001-lyrics.txt",
+  "styleFile": "p001-tags.txt",
+  "excludeFile": "p001-exclude.txt",
+  "weirdness": 42,
+  "styleInfluence": 74,
+  "durationSeconds": 200,
+  "instrumental": true,
+  "submit": true
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "stem": "p002",
+    "id": "A1-02",
+    "title": "Terrace Picks Forward",
+    "weirdness": 0.42,
+    "style_weight": 0.74,
+    "identity": "warm-wet-terrace",
+    "hypothesis": "same palette; muted guitar picks more forward as the motif"
+  },
+  "href": "https://suno.com/create?wid=default&run=A1",
+  "session": {
+    "planId": "3eaebef3-ef46-446a-931c-3d50cd1514f1",
+    "total_credits_left": 990,
+    "captcha": {
+      "required": false,
+      "captcha_version": 2
+    },
+    "billingStatus": 200
+  },
+  "generate": {
+    "status": 200,
+    "ok": true,
+    "clip_ids": [
+      "a27f7d00-edc1-4af2-95b8-491746a185bc",
+      "ed21f0a6-961f-45d2-b29f-748385d382c2"
+    ],
+    "titles": [
+      "Terrace Picks Forward",
+      "Terrace Picks Forward"
+    ],
+    "raw_error": null
+  }
+}

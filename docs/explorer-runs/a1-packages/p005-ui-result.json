@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "stem": "p005",
+    "id": "A1-05",
+    "title": "Terrace Dense Shaker",
+    "weirdness": 0.5,
+    "style_weight": 0.74,
+    "identity": "warm-wet-terrace",
+    "hypothesis": "denser shaker sixteenths as groove skin; Weirdness 50"
+  },
+  "ok": true,
+  "filled": {
+    "ok": true,
+    "clicks": {
+      "Advanced": true,
+      "Write": true,
+      "v55": true,
+      "Instrumental": true
+    },
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "lyricsLen": 0,
+    "styleVal": "organic house instrumental at 118 BPM, warm rounded analog sub bass, dense dry s",
+    "titleVal": "Terrace Dense Shaker",
+    "excludeLen": 278,
+    "createDisabled": false,
+    "credits": "Credits remaining: 970"
+  },
+  "ready": {
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "disabled": false,
+    "credits": "Credits remaining: 970",
+    "w": "50",
+    "si": "50"
+  },
+  "after": {
+    "href": "https://suno.com/create?wid=default",
+    "credits": "Credits remaining: 970",
+    "toasts": [],
+    "createDisabled": false
+  },
+  "generate_status": 200,
+  "clip_ids": [
+    "4b06398f-ac6d-4724-aeb2-389a7c498a99",
+    "e4daf547-2ec8-408c-9d10-c87967a7b4ba"
+  ],
+  "titles": [
+    "Terrace Dense Shaker",
+    "Terrace Dense Shaker"
+  ],
+  "body_error": null
+}

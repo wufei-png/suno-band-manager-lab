@@ -1,0 +1,27 @@
+{
+  "id": "p001",
+  "identity": "I1-held-warm-air",
+  "title": "Air Held E1-01",
+  "hypothesis": "I1 baseline: warm analog pad holds one chord color; sub bass swells over eight bars; tape hiss and room air are the space; no pulse, no piano lead, no cinematic rise",
+  "batch": "6decbf73-9969-43ce-9a71-ac30fd4e0748",
+  "clips": [
+    {
+      "id": "521e0422-9696-4d8a-876b-4d71eb882e21",
+      "title": "Air Held E1-01",
+      "status": "submitted"
+    },
+    {
+      "id": "1c0f4d33-df71-4dbe-9a64-1649e64ea63a",
+      "title": "Air Held E1-01",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "521e0422-9696-4d8a-876b-4d71eb882e21",
+    "1c0f4d33-df71-4dbe-9a64-1649e64ea63a"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 110",
+  "url": "https://suno.com/create?wid=default&run=E1",
+  "transport": "playwright-cdp-page"
+}

@@ -1,0 +1,15 @@
+{
+  "stem": "p009",
+  "title": "Radiator Dust",
+  "transport": "playwright",
+  "clip_ids": [
+    "9443b615-e991-4627-bb4e-24d85854eeec",
+    "62bfe803-76c7-488e-9f91-eb2b301b2d20"
+  ],
+  "credits": 820,
+  "clicked": {
+    "ok": true,
+    "title": "Radiator Dust",
+    "href": "https://suno.com/create?wid=default"
+  }
+}

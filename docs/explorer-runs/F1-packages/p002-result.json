@@ -1,0 +1,27 @@
+{
+  "id": "p002",
+  "identity": "I2-far-heartbeat",
+  "title": "Far Heartbeat F1-02",
+  "hypothesis": "I2 probe: same dream-pop wash; one distant heartbeat kick every few bars, no snare; even fewer words; guitar still melted into pad",
+  "clips": [
+    {
+      "id": "f5bb80a4-abc2-40e8-8cb5-2ea25cf081d0",
+      "title": "Far Heartbeat F1-02",
+      "status": "recovered-from-library"
+    },
+    {
+      "id": "946cd536-e45f-4e4e-bd20-bcd65e52388d",
+      "title": "Far Heartbeat F1-02",
+      "status": "recovered-from-library"
+    }
+  ],
+  "clip_ids": [
+    "f5bb80a4-abc2-40e8-8cb5-2ea25cf081d0",
+    "946cd536-e45f-4e4e-bd20-bcd65e52388d"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 50",
+  "url": "https://suno.com/create?wid=default&run=F1",
+  "transport": "playwright-cdp-page",
+  "recovered_from_library": true
+}

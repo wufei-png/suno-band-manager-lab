@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "stem": "p009",
+    "id": "A1-09",
+    "title": "Terrace Slow Harmony",
+    "weirdness": 0.36,
+    "style_weight": 0.78,
+    "identity": "harmonic-terrace",
+    "hypothesis": "very slow harmonic rhythm plus warm pad under the chords"
+  },
+  "ok": true,
+  "filled": {
+    "ok": true,
+    "clicks": {
+      "Advanced": true,
+      "Write": true,
+      "v55": true,
+      "Instrumental": true
+    },
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "lyricsLen": 0,
+    "styleVal": "organic house instrumental at 116 BPM, warm rounded analog sub bass, dry shaker ",
+    "titleVal": "Terrace Slow Harmony",
+    "excludeLen": 284,
+    "createDisabled": false,
+    "credits": "Credits remaining: 930"
+  },
+  "ready": {
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "disabled": false,
+    "credits": "Credits remaining: 930",
+    "w": "50",
+    "si": "50"
+  },
+  "after": {
+    "href": "https://suno.com/create?wid=default",
+    "credits": "Credits remaining: 930",
+    "toasts": [],
+    "createDisabled": false
+  },
+  "generate_status": 200,
+  "clip_ids": [
+    "3dbf51c4-e23d-4b6b-a223-5d60a271c83e",
+    "3b118e0e-82b7-4ca1-9dc7-2fc6b1ea7c88"
+  ],
+  "titles": [
+    "Terrace Slow Harmony",
+    "Terrace Slow Harmony"
+  ],
+  "body_error": null
+}

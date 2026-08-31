@@ -1,0 +1,27 @@
+{
+  "id": "p009",
+  "identity": "I3-collar-rest",
+  "title": "Collar Rest D2-09",
+  "hypothesis": "I3 probe: drier chest vocal, finger snaps instead of kit, Rhodes; present-tense collar/fabric closeness",
+  "batch": "054ef351-4b6d-494b-95cb-b994e9e79536",
+  "clips": [
+    {
+      "id": "1afbd814-9622-4270-9c4a-22aaad3bc062",
+      "title": "Collar Rest D2-09",
+      "status": "submitted"
+    },
+    {
+      "id": "9d16269a-f98b-44f1-b34a-4b170b8c558c",
+      "title": "Collar Rest D2-09",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "1afbd814-9622-4270-9c4a-22aaad3bc062",
+    "9d16269a-f98b-44f1-b34a-4b170b8c558c"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 210",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

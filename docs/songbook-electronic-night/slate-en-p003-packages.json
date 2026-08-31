@@ -1,0 +1,48 @@
+{
+  "status": "p003-submitted",
+  "slate": "electronic-night-fork",
+  "round": "p003",
+  "songbook": "docs/songbook-electronic-night",
+  "model": "v5.5",
+  "create_submitted": true,
+  "notes": "Sodium Air only. p002 full-Create repair rejected (faster BPM, stronger groove, mix shift). Local Replace Section on liked g001. Cut the Line / Held Light not in this round.",
+  "songs": [
+    {
+      "id": "e2-sodium-air-p003-replace",
+      "parent": "e2-sodium-air",
+      "title": "Sodium Air (Section)",
+      "operation": "Replace Section",
+      "ref_clip": "533c6e80-a85e-439b-92a2-a091b830428b",
+      "region": "02:33.0-03:03.0",
+      "region_seconds": [153.0, 183.0],
+      "duration": "Auto",
+      "instrumental": true,
+      "style": "electronic city-night ambient instrumental, streetlamp-orange outdoor air, wide electronic pads, outdoor city as air not effects, same tempo and pulse as the preceding bars, same pad and drum mix, no half-time, no ritardando",
+      "exclude": "vocals, piano lead, boom-bap, half-time drop, faster tempo, heavier drums",
+      "sliders": {
+        "weirdness": 45,
+        "style_influence": 58,
+        "audio_influence": 30
+      },
+      "hypothesis": "replace only the post-2:33 sag on g001; keep opening BPM, pulse strength, and pad/drum mix; do not speed up or thicken",
+      "g003": {
+        "clips": [
+          {
+            "id": "7bfef0d2-9485-4675-b55a-fb36c31054ad",
+            "title": "Sodium Air (Section)",
+            "status": "submitted"
+          },
+          {
+            "id": "e924dba6-bbd9-4996-998a-bbad1537e5e6",
+            "title": "Sodium Air (Section)",
+            "status": "submitted"
+          }
+        ],
+        "parent_clip": "533c6e80-a85e-439b-92a2-a091b830428b",
+        "credits_before": "Credits remaining: 1,100",
+        "credits_after": "Credits remaining: 1,090",
+        "condition": "Replace section"
+      }
+    }
+  ]
+}

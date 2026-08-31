@@ -1,0 +1,13 @@
+{
+  "stem": "p007",
+  "id": "A2-07",
+  "title": "Boiler Closet",
+  "identity": "I2-boiler-closet",
+  "hypothesis": "new identity: 106 BPM kick-forward, wood-body ticks, almost no pad, dark minor boiler-closet",
+  "transport": "playwright click after OpenCLI 180s timeout",
+  "clip_ids": [
+    "f7520dbf-cc82-4e36-b87f-9f4d5fbaf568",
+    "0ef6e8af-8feb-403d-8fca-70ba5424a75c"
+  ],
+  "credits": 840
+}

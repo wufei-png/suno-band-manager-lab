@@ -1,0 +1,28 @@
+[
+  {
+    "song": "e2-sodium-air-p003-replace",
+    "title": "Sodium Air (Section)",
+    "operation": "Replace Section",
+    "ref_clip": "533c6e80-a85e-439b-92a2-a091b830428b",
+    "region": "02:33.0-03:03.0",
+    "hypothesis": "replace only the post-2:33 sag on g001; keep opening BPM, pulse strength, and pad/drum mix; do not speed up or thicken",
+    "creditsBefore": "Credits remaining: 1,100",
+    "creditsAfter": "Credits remaining: 1,090",
+    "clips": [
+      {
+        "id": "7bfef0d2-9485-4675-b55a-fb36c31054ad",
+        "title": "Sodium Air (Section)",
+        "status": "submitted",
+        "url": "https://suno.com/song/7bfef0d2-9485-4675-b55a-fb36c31054ad"
+      },
+      {
+        "id": "e924dba6-bbd9-4996-998a-bbad1537e5e6",
+        "title": "Sodium Air (Section)",
+        "status": "submitted",
+        "url": "https://suno.com/song/e924dba6-bbd9-4996-998a-bbad1537e5e6"
+      }
+    ],
+    "uiNotes": "Tagged Section; playbar showed ~3:47 Extended from Sodium Air. Did not auto-pick a Whole Song.",
+    "status": 200
+  }
+]

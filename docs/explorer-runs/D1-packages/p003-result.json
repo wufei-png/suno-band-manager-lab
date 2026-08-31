@@ -1,0 +1,27 @@
+{
+  "id": "p003",
+  "identity": "I3-held-afterglow",
+  "hypothesis": "probe spacious Rhodes bloom with longer held chest notes, sung not whispered, warmth after a true sentence",
+  "title": "Held Afterglow D1-03",
+  "batch": "ae8b61ec-dc33-40d2-8392-18db7c333d1c",
+  "clips": [
+    {
+      "id": "dc46a250-7f6f-450d-b34d-749fdabc37d4",
+      "title": "Held Afterglow D1-03",
+      "status": "submitted"
+    },
+    {
+      "id": "9dbc0101-2000-48e4-94a6-0662d6e9c4a5",
+      "title": "Held Afterglow D1-03",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "dc46a250-7f6f-450d-b34d-749fdabc37d4",
+    "9dbc0101-2000-48e4-94a6-0662d6e9c4a5"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 390",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

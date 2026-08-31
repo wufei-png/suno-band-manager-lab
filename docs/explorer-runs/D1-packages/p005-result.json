@@ -1,0 +1,27 @@
+{
+  "id": "p005",
+  "identity": "I1-kitchen-hour-late-glow",
+  "hypothesis": "I1 mut2: Rhodes as lead, drums sparse behind vocal; keep compact Late glow hook",
+  "title": "Rhodes Kitchen D1-05",
+  "batch": "b37e4aa2-bf9a-477b-884e-d4d3a20258da",
+  "clips": [
+    {
+      "id": "7782561c-e4a5-4431-9aff-e8417055bfbf",
+      "title": "Rhodes Kitchen D1-05",
+      "status": "submitted"
+    },
+    {
+      "id": "fb2c7f5d-4766-4643-8a45-b879ee62debc",
+      "title": "Rhodes Kitchen D1-05",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "7782561c-e4a5-4431-9aff-e8417055bfbf",
+    "fb2c7f5d-4766-4643-8a45-b879ee62debc"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 370",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

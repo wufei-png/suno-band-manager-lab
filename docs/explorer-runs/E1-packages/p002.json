@@ -1,0 +1,14 @@
+{
+  "run": "E1",
+  "id": "p002",
+  "identity": "I2-glass-sine-cloud",
+  "hypothesis": "I2 probe: high slow sine/harmonic cloud instead of analog warmth; almost no bass; air noise and tape hiss more present; frozen harmony; still no drums or piano",
+  "title": "Glass Dusk E1-02",
+  "lyrics": "[Instrumental Intro: high sine cloud, air noise, no drums]\n\n[Section: frozen harmonic cloud, almost no bass, tape hiss as space]\n\n[Section: cloud holds, air moves, no melody]\n\n[Section: same frozen color, no piano, no pulse]\n\n[Outro: cloud thins, hiss remains]\n\n[End]\n",
+  "style": "ambient electronic instrumental, no drums, high slow sine harmonic cloud, almost no bass, prominent air noise and tape hiss, frozen harmony, no melody lead, no piano",
+  "exclude": "kick, snare, shaker, log drum, percussion, drums, piano lead, cinematic trailer swell, orchestra hit, vocal, singing, EDM drop, warm analog saw lead",
+  "duration": "3:40",
+  "duration_seconds": 220,
+  "weirdness": 34,
+  "style_influence": 84
+}

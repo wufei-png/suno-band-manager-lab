@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Playwright debug artifacts (top-level and nested under docs/)
+.playwright-cli/
+
+# Suno raw archive (audio + covers, ~2.1GB, local only)
+suno-archive-*/
+
+# Empty output directory
+_bmad-output/

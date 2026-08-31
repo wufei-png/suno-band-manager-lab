@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "stem": "p003",
+    "id": "A1-03",
+    "title": "Terrace Rounder Sub",
+    "weirdness": 0.42,
+    "style_weight": 0.74,
+    "identity": "warm-wet-terrace",
+    "hypothesis": "same palette; 114 BPM and rounder analog sub"
+  },
+  "href": "https://suno.com/create?wid=default&run=A1",
+  "session": {
+    "planId": "3eaebef3-ef46-446a-931c-3d50cd1514f1",
+    "total_credits_left": 990,
+    "captcha": {
+      "required": true,
+      "captcha_version": 2
+    },
+    "billingStatus": 200
+  },
+  "generate": {
+    "status": 422,
+    "ok": false,
+    "clip_ids": [],
+    "titles": [],
+    "raw_error": {
+      "status": 422,
+      "ok": false,
+      "body": {
+        "status_code": 422,
+        "detail": "We couldn't verify your request. Please refresh the page and try again.",
+        "detail_fallback": "Token validation failed.",
+        "error_type": "token_validation_failed",
+        "retryable": false
+      },
+      "raw": null
+    }
+  }
+}

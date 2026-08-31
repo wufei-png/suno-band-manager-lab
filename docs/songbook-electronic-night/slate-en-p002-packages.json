@@ -1,0 +1,278 @@
+{
+  "status": "p002-submitted",
+  "slate": "electronic-night-fork",
+  "round": "p002",
+  "songbook": "docs/songbook-electronic-night",
+  "model": "v5.5",
+  "create_submitted": true,
+  "inspo": "own g001 upvoted clip via Browse, Inspo not Cover",
+  "notes": "Sodium Air is repair-only this round. Cut the Line / Held Light are 3 mutations each. Inspo clips chosen by upvote on g001 pair.",
+  "songs": [
+    {
+      "style": "electronic city-night instrumental, fast driving electronic pulse, streetlamp-orange outdoor air, wide pads, same tempo throughout with pulse in the final section, outdoor city as air not effects, no half-time drop, no ritardando",
+      "exclude": "vocals, piano lead, half-time downtempo drop",
+      "sliders": {
+        "weirdness": 48,
+        "style_influence": 80,
+        "audio_influence": 20
+      },
+      "instrumental": true,
+      "duration": "3:20",
+      "duration_seconds": 200,
+      "title": "Sodium Air",
+      "ref_clip": "533c6e80-a85e-439b-92a2-a091b830428b",
+      "parent": "e2-sodium-air",
+      "id": "e2-sodium-air-p002-fix",
+      "lyrics": "[Mood: outdoor]\n[Tempo: locked]\n[Instrument: pads]\n\n[Intro]\n[Energy: pulse]\n\n[Verse]\n[Energy: pulse]\n\n[Chorus]\n[Energy: pulse]\n\n[Verse 2]\n[Energy: pulse]\n\n[Final Chorus]\n[Energy: pulse]\n\n[Outro]\n[Energy: pulse]\n\n[End]\n",
+      "hypothesis": "repair: keep opening fast pulse through outro; no half-time after 2:33",
+      "listening": "rejected 2026-08-19: too strong groove, faster BPM, mix changed",
+      "g002": {
+        "batch": "0df0253e-8c37-4024-98d8-024e5a33f02c",
+        "clips": [
+          {
+            "id": "87e137a9-d569-45b9-9887-34081bbaa5aa",
+            "title": "Sodium Air",
+            "status": "submitted"
+          },
+          {
+            "id": "8765a509-f3ca-4363-abed-766343e6ff31",
+            "title": "Sodium Air",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "533c6e80-a85e-439b-92a2-a091b830428b",
+        "credits_before": "Credits remaining: 1,190",
+        "credits_after": "Credits remaining: 1,180",
+        "condition": "Inspo"
+      }
+    },
+    {
+      "style": "contemporary R&B, cooler decisive midtempo, smooth-but-cold male vocal in shorter sung phrases, clean drums, cool keys, little guitar, tighter dry indoor mix",
+      "exclude": "whispered bedroom vocal, bright guitar chops, choir",
+      "sliders": {
+        "weirdness": 51,
+        "style_influence": 79,
+        "audio_influence": 25
+      },
+      "instrumental": false,
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "title": "Cut the Line",
+      "ref_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+      "parent": "v6-cut-the-line",
+      "id": "v6-cut-the-line-p002a",
+      "lyrics": "[Mood: cold]\n[Vocal Style: smooth male]\n\n[Verse 1]\nThe call is still connected\nI press the red circle once\nSentence dies in the middle\nI put the phone face down now\n\n[Pre-Chorus]\nNo softer close\nJust the action\n\n[Chorus]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[Verse 2]\nThe speaker holds a broken word\nI do not pick the sentence up\nThe screen goes dark against the wood\nI leave quiet on the table\n\n[Pre-Chorus]\nNo softer close\nJust the action\n\n[Chorus]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[Bridge]\nDon't stay on the wire\nI set it down and leave\n\n[Final Chorus]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[End]\n",
+      "hypothesis": "conservative: shorter sung phrases, tighter dry indoor",
+      "g002": {
+        "batch": "810c626c-63a5-4d71-be65-8bb4b16bd472",
+        "clips": [
+          {
+            "id": "34208a41-5d6b-4296-a84f-c0be59901145",
+            "title": "Cut the Line",
+            "status": "submitted"
+          },
+          {
+            "id": "0cb76e62-ff98-4f3f-b076-03c1f777aab6",
+            "title": "Cut the Line",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+        "credits_before": "Credits remaining: 1,180",
+        "credits_after": "Credits remaining: 1,170",
+        "condition": "Inspo"
+      }
+    },
+    {
+      "style": "contemporary R&B, cold decisive verse-chorus, staccato cold male chest sung vocal, hook as a rhythmic cut, drier tight drums, cool keys, almost no guitar, dry indoor mix",
+      "exclude": "smooth reassuring vocal, spoken-word only, bright guitar chops",
+      "sliders": {
+        "weirdness": 55,
+        "style_influence": 76,
+        "audio_influence": 25
+      },
+      "instrumental": false,
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "title": "Cut the Line",
+      "ref_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+      "parent": "v6-cut-the-line",
+      "id": "v6-cut-the-line-p002b",
+      "lyrics": "[Mood: cold]\n[Vocal Style: smooth male]\n\n[Verse 1]\nThe call is still connected\nI press the red circle once\nSentence dies in the middle\nI put the phone face down now\n\n[Pre-Chorus]\nNo softer close\nJust the action\nCooler, shorter\n\n[Chorus]\n[Energy: dry]\nI cut the line\nI cut\nI cut the line\nI cut\n\n[Verse 2]\nThe speaker holds a broken word\nI do not pick the sentence up\nThe screen goes dark against the wood\nI leave quiet on the table\n\n[Pre-Chorus]\nNo softer close\nJust the action\nCooler, shorter\n\n[Chorus]\n[Energy: dry]\nI cut the line\nI cut\nI cut the line\nI cut\n\n[Bridge]\nDon't stay on the wire\nI set it down and leave\n\n[Final Chorus]\n[Energy: dry]\nI cut the line\nI cut\nI cut the line\nI cut\n\n[End]\n",
+      "hypothesis": "targeted: staccato cut hook, drier drums",
+      "g002": {
+        "batch": "da34369d-3d94-46aa-a924-0f0a661f9010",
+        "clips": [
+          {
+            "id": "ef20a9ad-3aca-4956-884e-f771eb3aff9e",
+            "title": "Cut the Line",
+            "status": "submitted"
+          },
+          {
+            "id": "57983072-5d31-4836-aa76-b9d183fb3fa2",
+            "title": "Cut the Line",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+        "credits_before": "Credits remaining: 1,170",
+        "credits_after": "Credits remaining: 1,160",
+        "condition": "Inspo"
+      }
+    },
+    {
+      "style": "speech-adjacent verses with sung chorus, contemporary R&B, colder decisive midtempo, cold male English chest vocal, colder dry keys, guitar as texture only, dry indoor mix",
+      "exclude": "fully-sung verses, whispered bedroom vocal, slow ballad",
+      "sliders": {
+        "weirdness": 63,
+        "style_influence": 74,
+        "audio_influence": 22
+      },
+      "instrumental": false,
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "title": "Cut the Line",
+      "ref_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+      "parent": "v6-cut-the-line",
+      "id": "v6-cut-the-line-p002c",
+      "lyrics": "[Mood: cold]\n\n[Verse 1]\n[Vocal Style: spoken male]\nThe call is still connected\nI press the red circle once\nSentence dies in the middle\nI put the phone face down now\n\n[Pre-Chorus]\n[Vocal Style: spoken male]\nNo softer close\nJust the action\n\n[Chorus]\n[Vocal Style: smooth sung]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[Verse 2]\n[Vocal Style: spoken male]\nThe speaker holds a broken word\nI do not pick the sentence up\nThe screen goes dark against the wood\nI leave quiet on the table\n\n[Pre-Chorus]\n[Vocal Style: spoken male]\nNo softer close\nJust the action\n\n[Chorus]\n[Vocal Style: smooth sung]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[Bridge]\n[Vocal Style: spoken male]\nDon't stay on the wire\nI set it down and leave\n\n[Final Chorus]\n[Vocal Style: smooth sung]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[End]\n",
+      "hypothesis": "adventurous: speech-adjacent verses, sung chorus",
+      "g002": {
+        "batch": "97bac65f-a4e6-4c0f-8a86-a4595750e06c",
+        "clips": [
+          {
+            "id": "38a2513d-766e-41b7-bbde-2a4c4263699b",
+            "title": "Cut the Line",
+            "status": "submitted"
+          },
+          {
+            "id": "2c5c4795-42d5-43e4-bafe-0befa8243e4a",
+            "title": "Cut the Line",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+        "credits_before": "Credits remaining: 1,160",
+        "credits_after": "Credits remaining: 1,150",
+        "condition": "Inspo"
+      }
+    },
+    {
+      "style": "soft night electronic instrumental, held residual warm light, clearer sustained synth pads, very light pulse, piano as a light held layer without a new melody",
+      "exclude": "vocals, solo piano theme, daylight piano",
+      "sliders": {
+        "weirdness": 56,
+        "style_influence": 73,
+        "audio_influence": 25
+      },
+      "instrumental": true,
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "title": "Held Light",
+      "ref_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+      "parent": "e4-held-light",
+      "id": "e4-held-light-p002a",
+      "lyrics": "[Mood: warm]\n[Instrument: pads]\n\n[Intro]\n[Energy: glow]\n\n[Verse]\n[Energy: soft]\n\n[Chorus]\n[Energy: held light]\n\n[Verse 2]\n[Energy: soft]\n\n[Final Chorus]\n[Energy: held light]\n\n[Outro]\n[Fade Out]\n\n[End]\n",
+      "hypothesis": "conservative: clearer pad sustain, no new piano melody",
+      "g002": {
+        "batch": "c3d27000-16fc-4401-a711-1c6a5086f517",
+        "clips": [
+          {
+            "id": "fcfe2016-cbbf-4a7e-b831-486497653d79",
+            "title": "Held Light",
+            "status": "submitted"
+          },
+          {
+            "id": "b0a2ca5c-db2a-43fb-8d6d-5b8f30a829e6",
+            "title": "Held Light",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+        "credits_before": "Credits remaining: 1,150",
+        "credits_after": "Credits remaining: 1,140",
+        "condition": "Inspo"
+      }
+    },
+    {
+      "style": "soft night electronic instrumental, held residual warm light, slow held-chord motion, gentle pad swells in chorus-like sections, very light pulse, piano as a light layer not a theme",
+      "exclude": "vocals, solo piano theme, daylight piano",
+      "sliders": {
+        "weirdness": 59,
+        "style_influence": 71,
+        "audio_influence": 25
+      },
+      "instrumental": true,
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "title": "Held Light",
+      "ref_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+      "parent": "e4-held-light",
+      "id": "e4-held-light-p002b",
+      "lyrics": "[Mood: warm]\n[Instrument: pads]\n\n[Intro]\n[Energy: glow]\n\n[Verse]\n[Energy: soft]\n\n[Chorus]\n[Energy: held swell]\n\n[Verse 2]\n[Energy: soft]\n\n[Final Chorus]\n[Energy: held swell]\n\n[Outro]\n[Fade Out]\n\n[End]\n",
+      "hypothesis": "targeted: slow held-chord swell vs static bed",
+      "g002": {
+        "batch": "69fb9363-23ea-4d04-a878-a2966d7dd618",
+        "clips": [
+          {
+            "id": "a7ea40fe-fbd6-470a-918d-d8a60f0b0ecd",
+            "title": "Held Light",
+            "status": "submitted"
+          },
+          {
+            "id": "75c1731f-3d22-4f7e-97ad-b2df372eff8e",
+            "title": "Held Light",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+        "credits_before": "Credits remaining: 1,140",
+        "credits_after": "Credits remaining: 1,130",
+        "condition": "Inspo"
+      }
+    },
+    {
+      "style": "soft night electronic instrumental, warmer residual indoor night-glow bloom, very light slow heartbeat pulse, soft synth pads, piano as a light layer not a theme",
+      "exclude": "vocals, daylight piano, night-drive pulse",
+      "sliders": {
+        "weirdness": 60,
+        "style_influence": 70,
+        "audio_influence": 22
+      },
+      "instrumental": true,
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "title": "Held Light",
+      "ref_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+      "parent": "e4-held-light",
+      "id": "e4-held-light-p002c",
+      "lyrics": "[Mood: warm]\n[Instrument: pads]\n\n[Intro]\n[Energy: glow]\n\n[Verse]\n[Energy: soft]\n\n[Chorus]\n[Energy: bloom]\n\n[Verse 2]\n[Energy: soft]\n\n[Final Chorus]\n[Energy: bloom]\n\n[Outro]\n[Fade Out]\n\n[End]\n",
+      "hypothesis": "adventurous: warmer night-glow bloom, heartbeat pulse",
+      "g002": {
+        "batch": "43038861-3e94-4766-ad42-54aef04442c9",
+        "clips": [
+          {
+            "id": "4a8e7b2a-f6bc-4b2a-bfaa-8fb654151ec4",
+            "title": "Held Light",
+            "status": "submitted"
+          },
+          {
+            "id": "8c0d1736-a8f9-4987-8440-e085c1106991",
+            "title": "Held Light",
+            "status": "submitted"
+          }
+        ],
+        "inspo_clip": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+        "credits_before": "Credits remaining: 1,130",
+        "credits_after": "Credits remaining: 1,120",
+        "condition": "Inspo"
+      }
+    }
+  ],
+  "create_submitted_at": "2026-08-18T17:27:03Z",
+  "credits": {
+    "before_first": "1,190",
+    "after_last": "1,120",
+    "spent": 70
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "D1-g001",
+  "title": "Late Glow",
+  "lyricsFile": "A-late-glow-lyrics.txt",
+  "styleFile": "A-late-glow-style.txt",
+  "excludeFile": "A-late-glow-exclude.txt",
+  "weirdness": 50,
+  "styleInfluence": 78,
+  "durationSeconds": 195,
+  "vocal": "Male",
+  "submit": false
+}

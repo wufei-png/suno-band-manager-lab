@@ -1,0 +1,27 @@
+{
+  "id": "p005",
+  "identity": "I1-behind-glass",
+  "title": "Behind Glass Melt F1-05",
+  "hypothesis": "I1 mut2: keep sparse behind-glass lyric; chorus guitar with almost no pick attack, fully melted into pad; almost no drums",
+  "batch": "0e34bf7d-9a12-4591-ba29-609a6dc83b99",
+  "clips": [
+    {
+      "id": "daf95992-3ae1-433f-b00b-b52d9588f0f4",
+      "title": "Behind Glass Melt F1-05",
+      "status": "submitted"
+    },
+    {
+      "id": "7b67ddb3-9c27-45b4-9cd3-edd79b916aba",
+      "title": "Behind Glass Melt F1-05",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "daf95992-3ae1-433f-b00b-b52d9588f0f4",
+    "7b67ddb3-9c27-45b4-9cd3-edd79b916aba"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 20",
+  "url": "https://suno.com/create?wid=default&run=F1",
+  "transport": "playwright-cdp-page"
+}

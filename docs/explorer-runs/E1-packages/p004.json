@@ -1,0 +1,14 @@
+{
+  "run": "E1",
+  "id": "p004",
+  "identity": "I1-held-warm-air",
+  "hypothesis": "I1 mut1: keep warm analog pad identity; slower sub swell over sixteen bars; pad more static; still no drums, no piano, no cinematic rise",
+  "title": "Air Held Slower E1-04",
+  "lyrics": "[Instrumental Intro: warm analog pad almost static, room air, no drums]\n\n[Section: sub bass swell over sixteen bars under a still pad]\n\n[Section: pad does not change chord color, bass falls very slowly]\n\n[Section: same still pad, air as space, no melody lead]\n\n[Outro: pad thins, air stays]\n\n[End]\n",
+  "style": "ambient electronic instrumental, no drums, warm analog pads almost static, one chord color, sub bass swell over sixteen bars, tape hiss and room air as space, no pulse, no piano lead, no cinematic rise",
+  "exclude": "kick, snare, shaker, log drum, percussion, drums, piano lead, cinematic trailer swell, orchestra hit, vocal, singing, EDM drop",
+  "duration": "4:05",
+  "duration_seconds": 245,
+  "weirdness": 30,
+  "style_influence": 86
+}

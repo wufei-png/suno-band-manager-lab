@@ -1,0 +1,14 @@
+{
+  "run": "E1",
+  "id": "p001",
+  "identity": "I1-held-warm-air",
+  "hypothesis": "I1 baseline: warm analog pad holds one chord color; sub bass swells over eight bars; tape hiss and room air are the space; no pulse, no piano lead, no cinematic rise",
+  "title": "Air Held E1-01",
+  "lyrics": "[Instrumental Intro: warm analog pad held still, room air, no drums]\n\n[Section: slow sub bass swell under a static pad, tape hiss as space]\n\n[Section: pad holds the same chord color, bass falls, air remains]\n\n[Section: slower swell, no melody lead, no piano]\n\n[Outro: pad thins, air stays]\n\n[End]\n",
+  "style": "ambient electronic instrumental, no drums, warm analog pads holding one chord color, extremely slow sub bass swell, tape hiss and room air as space, no pulse, no piano lead, no cinematic rise",
+  "exclude": "kick, snare, shaker, log drum, percussion, drums, piano lead, cinematic trailer swell, orchestra hit, vocal, singing, EDM drop",
+  "duration": "3:50",
+  "duration_seconds": 230,
+  "weirdness": 30,
+  "style_influence": 86
+}

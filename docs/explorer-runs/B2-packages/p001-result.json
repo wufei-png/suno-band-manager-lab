@@ -1,0 +1,20 @@
+{
+  "id": "p001",
+  "title": "Two Chairs Still Warm",
+  "batch": "32c13d5c-d5da-4537-ad84-1f3c154c225a",
+  "clips": [
+    {
+      "id": "3fb52de7-a4d1-4e24-9283-271f13074538",
+      "title": "Two Chairs Still Warm",
+      "status": "submitted"
+    },
+    {
+      "id": "7068c937-bf93-46ba-89c0-790f9b721fce",
+      "title": "Two Chairs Still Warm",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 710",
+  "url": "https://suno.com/create?wid=default"
+}

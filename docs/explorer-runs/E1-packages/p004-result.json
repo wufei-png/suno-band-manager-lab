@@ -1,0 +1,27 @@
+{
+  "id": "p004",
+  "identity": "I1-held-warm-air",
+  "title": "Air Held Slower E1-04",
+  "hypothesis": "I1 mut1: keep warm analog pad identity; slower sub swell over sixteen bars; pad more static; still no drums, no piano, no cinematic rise",
+  "batch": "7927b040-b04e-4f39-980c-01558e011d18",
+  "clips": [
+    {
+      "id": "0925d780-8c02-452c-902f-b978ef847785",
+      "title": "Air Held Slower E1-04",
+      "status": "submitted"
+    },
+    {
+      "id": "6eb6a186-9bc8-476e-b369-a34bee767578",
+      "title": "Air Held Slower E1-04",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "0925d780-8c02-452c-902f-b978ef847785",
+    "6eb6a186-9bc8-476e-b369-a34bee767578"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 80",
+  "url": "https://suno.com/create?wid=default&run=E1",
+  "transport": "playwright-cdp-page"
+}

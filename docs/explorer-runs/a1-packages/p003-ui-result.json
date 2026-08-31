@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "stem": "p003",
+    "id": "A1-03",
+    "title": "Terrace Rounder Sub",
+    "weirdness": 0.42,
+    "style_weight": 0.74,
+    "identity": "warm-wet-terrace",
+    "hypothesis": "same palette; 114 BPM and rounder analog sub"
+  },
+  "ok": true,
+  "filled": {
+    "ok": true,
+    "clicks": {
+      "Advanced": true,
+      "Write": true,
+      "v55": true,
+      "Instrumental": true
+    },
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "lyricsLen": 0,
+    "styleVal": "organic house instrumental at 114 BPM, extra-round warm analog sub bass, dry sha",
+    "titleVal": "Terrace Rounder Sub",
+    "excludeLen": 265,
+    "createDisabled": false,
+    "credits": "Credits remaining: 990"
+  },
+  "ready": {
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "disabled": false,
+    "credits": "Credits remaining: 990",
+    "w": "50",
+    "si": "50"
+  },
+  "after": {
+    "href": "https://suno.com/create?wid=default",
+    "credits": "Credits remaining: 990",
+    "toasts": [],
+    "createDisabled": false
+  },
+  "generate_status": 200,
+  "clip_ids": [
+    "16c78a6c-d39c-4f11-a139-ebead04a9ce4",
+    "3019b9c8-fcd0-42c4-8f4e-05698c3b3ecf"
+  ],
+  "titles": [
+    "Terrace Rounder Sub",
+    "Terrace Rounder Sub"
+  ],
+  "body_error": null
+}

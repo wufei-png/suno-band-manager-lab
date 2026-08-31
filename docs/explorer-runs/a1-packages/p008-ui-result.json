@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "stem": "p008",
+    "id": "A1-08",
+    "title": "Terrace Seventh Chords",
+    "weirdness": 0.44,
+    "style_weight": 0.72,
+    "identity": "harmonic-terrace",
+    "hypothesis": "new identity: guitar seventh chords, slower harmonic change, 116 BPM"
+  },
+  "ok": true,
+  "filled": {
+    "ok": true,
+    "clicks": {
+      "Advanced": true,
+      "Write": true,
+      "v55": true,
+      "Instrumental": true
+    },
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "lyricsLen": 0,
+    "styleVal": "organic house instrumental at 116 BPM, warm rounded analog sub bass, dry shaker ",
+    "titleVal": "Terrace Seventh Chords",
+    "excludeLen": 284,
+    "createDisabled": false,
+    "credits": "Credits remaining: 940"
+  },
+  "ready": {
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "disabled": false,
+    "credits": "Credits remaining: 940",
+    "w": "50",
+    "si": "50"
+  },
+  "after": {
+    "href": "https://suno.com/create?wid=default",
+    "credits": "Credits remaining: 940",
+    "toasts": [],
+    "createDisabled": false
+  },
+  "generate_status": 200,
+  "clip_ids": [
+    "41a8e041-5e7d-47cf-88ee-4cb163f55e51",
+    "26f6c802-5436-4f14-906e-d840c753c04f"
+  ],
+  "titles": [
+    "Terrace Seventh Chords",
+    "Terrace Seventh Chords"
+  ],
+  "body_error": null
+}

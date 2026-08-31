@@ -1,0 +1,27 @@
+{
+  "id": "p008",
+  "identity": "I2-shirt-heat",
+  "title": "Chest Shirt D2-08",
+  "hypothesis": "I2 mut3 (cap): drier chest vocal with almost no breath; keep bass-and-voice, no kick, compact hook",
+  "batch": "c34f4510-aa18-4513-9eb0-346a6ae7c93b",
+  "clips": [
+    {
+      "id": "ac2dfb90-a822-4c33-8f8b-b93825b9e449",
+      "title": "Chest Shirt D2-08",
+      "status": "submitted"
+    },
+    {
+      "id": "f752dad7-ce31-4163-b8cb-dd7560514905",
+      "title": "Chest Shirt D2-08",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "ac2dfb90-a822-4c33-8f8b-b93825b9e449",
+    "f752dad7-ce31-4163-b8cb-dd7560514905"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 220",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "p002",
+  "identity": "I2-glass-sine-cloud",
+  "title": "Glass Dusk E1-02",
+  "hypothesis": "I2 probe: high slow sine/harmonic cloud instead of analog warmth; almost no bass; air noise and tape hiss more present; frozen harmony; still no drums or piano",
+  "batch": "96008a22-826a-4e64-a6c4-8dadde17dfd5",
+  "clips": [
+    {
+      "id": "96243f1f-41d5-4514-aa64-996053e17f83",
+      "title": "Glass Dusk E1-02",
+      "status": "submitted"
+    },
+    {
+      "id": "b8658f57-4ce1-4ce3-be3c-6b15f4383593",
+      "title": "Glass Dusk E1-02",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "96243f1f-41d5-4514-aa64-996053e17f83",
+    "b8658f57-4ce1-4ce3-be3c-6b15f4383593"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 100",
+  "url": "https://suno.com/create?wid=default&run=E1",
+  "transport": "playwright-cdp-page"
+}

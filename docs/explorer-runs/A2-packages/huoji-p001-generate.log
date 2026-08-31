@@ -1,0 +1,7 @@
+^Dok: false
+error:
+  code: UNKNOWN
+  message: Browser exec command timed out after 90s; it may still complete in the browser.
+  exitCode: 1
+# AutoFix: re-run with --trace=retain-on-failure for trace artifact
+# opencli suno generate --trace retain-on-failure

@@ -1,0 +1,15 @@
+{
+  "run": "F1",
+  "id": "p005",
+  "identity": "I1-behind-glass",
+  "hypothesis": "I1 mut2: keep sparse behind-glass lyric; chorus guitar with almost no pick attack, fully melted into pad; almost no drums",
+  "title": "Behind Glass Melt F1-05",
+  "vocal": "Female",
+  "lyrics": "[Intro]\n[pad, melted chorus guitar, no drums]\n\n[Verse]\nStreetlight through the pane\nI don't say your name\n\n[Chorus]\nBehind glass\nYou're almost here\nBehind glass\nI stay\n\n[Bridge]\nIf I fog it\nYou disappear\n\n[Final Chorus]\nBehind glass\nI stay\n\n[Outro]\nThe pane keeps you\n\n[End]\n",
+  "style": "english dream pop, female vocal far in large hall reverb, few close words, chorus guitar with almost no pick attack fully melted into warm pad, almost no drums, slow 72 BPM, hazy indoor night through glass",
+  "exclude": "dry indie folk, acoustic campfire guitar, breathy contemporary R&B, trap drums, wall of distortion, shoegaze crush, cinematic orchestra, spoken word, bright pop, distinct guitar solo",
+  "duration": "3:40",
+  "duration_seconds": 220,
+  "weirdness": 36,
+  "style_influence": 82
+}

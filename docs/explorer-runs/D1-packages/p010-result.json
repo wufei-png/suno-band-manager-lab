@@ -1,0 +1,27 @@
+{
+  "id": "p010",
+  "identity": "I3-held-afterglow",
+  "hypothesis": "I3 mut1: compact Held afterglow hook; keep spacious Rhodes bloom and longer chest notes",
+  "title": "Held Afterglow D1-10",
+  "batch": "e1772508-e2ae-4b03-98b7-5adb8a714e3f",
+  "clips": [
+    {
+      "id": "43ab8eba-f65d-4395-a54a-6ed80bbea4f7",
+      "title": "Held Afterglow D1-10",
+      "status": "submitted"
+    },
+    {
+      "id": "64c22b68-56e4-4d5a-a08d-fadcc8b430df",
+      "title": "Held Afterglow D1-10",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "43ab8eba-f65d-4395-a54a-6ed80bbea4f7",
+    "64c22b68-56e4-4d5a-a08d-fadcc8b430df"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 320",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

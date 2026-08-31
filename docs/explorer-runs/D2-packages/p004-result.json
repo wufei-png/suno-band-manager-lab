@@ -1,0 +1,27 @@
+{
+  "id": "p004",
+  "identity": "I1-stay-this-close",
+  "title": "Hook Close D2-04",
+  "hypothesis": "I1 mut3 (cap): compact repeated hook Stay this close / Where the heat is; keep chest-sung breath-tails and rim/hat pocket",
+  "batch": "0518b228-d445-4916-9087-d6adc1c3e743",
+  "clips": [
+    {
+      "id": "f1c9f91e-e1f3-4e09-b112-620a75c9a6e4",
+      "title": "Hook Close D2-04",
+      "status": "submitted"
+    },
+    {
+      "id": "a158702c-6523-4303-94e0-695cdfffe50a",
+      "title": "Hook Close D2-04",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "f1c9f91e-e1f3-4e09-b112-620a75c9a6e4",
+    "a158702c-6523-4303-94e0-695cdfffe50a"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 260",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

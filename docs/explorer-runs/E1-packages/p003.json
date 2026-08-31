@@ -1,0 +1,14 @@
+{
+  "run": "E1",
+  "id": "p003",
+  "identity": "I3-floor-weather",
+  "hypothesis": "I3 probe: darker warm pad close to the floor; sub near the floor; very slow analog filter yawn; static form; still no drums, no piano lead, no cinematic arc",
+  "title": "Floor Weather E1-03",
+  "lyrics": "[Instrumental Intro: dark warm pad low, floor-near sub, no drums]\n\n[Section: very slow analog filter yawn, pad stays low]\n\n[Section: sub near the floor, air as space, no melody]\n\n[Section: same low weather, no piano, no rise]\n\n[Outro: filter closes, air stays]\n\n[End]\n",
+  "style": "ambient electronic instrumental, no drums, dark warm pad close to the floor, very slow analog filter yawn, sub bass near the floor, static form, no lead melody, no piano, no cinematic rise",
+  "exclude": "kick, snare, shaker, log drum, percussion, drums, piano lead, cinematic trailer swell, orchestra hit, vocal, singing, EDM drop",
+  "duration": "3:55",
+  "duration_seconds": 235,
+  "weirdness": 28,
+  "style_influence": 88
+}

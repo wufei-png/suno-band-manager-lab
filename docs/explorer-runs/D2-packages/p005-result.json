@@ -1,0 +1,27 @@
+{
+  "id": "p005",
+  "identity": "I2-shirt-heat",
+  "title": "Shirt Heat D2-05",
+  "hypothesis": "I2 probe: almost no kick, bass-and-voice, breath only on phrase tails, fabric/heat images not furniture",
+  "batch": "f2c24acb-a0e6-4631-9ec9-0a6a5ca306a5",
+  "clips": [
+    {
+      "id": "de13967c-80dd-44eb-a0b9-c9e9aa47012e",
+      "title": "Shirt Heat D2-05",
+      "status": "submitted"
+    },
+    {
+      "id": "e35dd600-f06e-45f6-9979-f74b0693e391",
+      "title": "Shirt Heat D2-05",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "de13967c-80dd-44eb-a0b9-c9e9aa47012e",
+    "e35dd600-f06e-45f6-9979-f74b0693e391"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 250",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

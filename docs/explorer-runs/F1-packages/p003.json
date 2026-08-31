@@ -1,0 +1,15 @@
+{
+  "run": "F1",
+  "id": "p003",
+  "identity": "I3-voice-as-weather",
+  "hypothesis": "I3 probe: no guitar; female vocal fused into a warm synth pad as one fog; no drums; sparse lines; not breathy R&B",
+  "title": "Voice As Weather F1-03",
+  "vocal": "Female",
+  "lyrics": "[Intro]\n[voice inside the pad, no guitar, no drums]\n\n[Verse]\nFog on the pane\nHolds you in place\n\n[Chorus]\nStay in the weather\nStay in the glass\n\n[Verse]\nI don't wipe it\nI don't ask\n\n[Chorus]\nStay in the weather\nStay in the glass\n\n[Bridge]\nIf I clear it\nYou are gone\n\n[Final Chorus]\nStay in the weather\nStay in the glass\n\n[Outro]\nThe fog keeps you\n\n[End]\n",
+  "style": "english dream pop, female vocal fused into a warm synth pad, no guitar, no drums, large hall reverb, sparse English lines, slow 68 BPM, fogged window mix, sung not whispered",
+  "exclude": "dry indie folk, acoustic guitar, breathy contemporary R&B, trap drums, wall of distortion, shoegaze crush, cinematic orchestra, spoken word, bright pop, close-mic dry vocal",
+  "duration": "3:35",
+  "duration_seconds": 215,
+  "weirdness": 32,
+  "style_influence": 85
+}

@@ -1,0 +1,20 @@
+{
+  "id": "p006",
+  "title": "Kitchen Fingerpick",
+  "batch": "d48699d7-8a8f-4116-9ea2-84a2dfa80005",
+  "clips": [
+    {
+      "id": "920bb30b-2ff2-458a-8cdb-2916aac56860",
+      "title": "Kitchen Fingerpick",
+      "status": "submitted"
+    },
+    {
+      "id": "5a8c444f-0506-4a36-868a-834e6a18f344",
+      "title": "Kitchen Fingerpick",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 760",
+  "url": "https://suno.com/create?wid=default"
+}

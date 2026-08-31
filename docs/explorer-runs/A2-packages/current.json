@@ -1,0 +1,11 @@
+{
+  "id": "A2-05",
+  "title": "Heater Dry Close",
+  "lyricsFile": "p005-lyrics.txt",
+  "styleFile": "p005-style.txt",
+  "excludeFile": "p005-exclude.txt",
+  "weirdness": 35,
+  "styleInfluence": 80,
+  "vocal": "Instrumental",
+  "submit": false
+}

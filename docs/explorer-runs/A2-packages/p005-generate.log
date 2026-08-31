@@ -1,0 +1,6 @@
+^Dok: false
+error:
+  code: COMMAND_EXEC
+  message: Suno requires a CAPTCHA challenge for this account/IP right now.
+  help: Open https://suno.com/create in Chrome, solve a Create challenge once, then retry.
+  exitCode: 1

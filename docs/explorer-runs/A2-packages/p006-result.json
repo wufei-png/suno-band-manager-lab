@@ -1,0 +1,16 @@
+{
+  "stem": "p006",
+  "id": "A2-06",
+  "title": "Heater Two Chord",
+  "identity": "I1-heater-room",
+  "hypothesis": "two-chord minor analog pad held for long stretches",
+  "clip_ids": [
+    "a5273b1e-d0fa-4155-be0a-2f84af3de49d",
+    "8d6ba0a7-06fd-4e34-8713-1da37a539adf"
+  ],
+  "duplicate_same_package": [
+    "71920b4e-7dc1-4b64-b4a1-4e08bce16f5d",
+    "817c9b60-fafa-4070-9175-eff7ddddd9da"
+  ],
+  "notes": "Credits 870→850: two Creates. Likely UI click plus delayed OpenCLI same package. Duplicate not a new hypothesis."
+}

@@ -1,0 +1,11 @@
+{
+  "stem": "huoji-p002",
+  "title": "说一半就停",
+  "hypothesis": "same late-night unread-message lyric; spoken-sung verse + longer chorus notes vs p001 conversational sung chorus",
+  "transport": "playwright-cli fill + JS click on run=A2 after OpenCLI status timeout",
+  "clip_ids": [
+    "5f307c44-a542-4b02-8580-6bbe435ae5ac",
+    "f7f81cbb-4881-471d-b7a3-a46e153ecf52"
+  ],
+  "credits": 290
+}

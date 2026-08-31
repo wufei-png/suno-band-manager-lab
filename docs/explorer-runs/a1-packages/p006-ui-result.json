@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "stem": "p006",
+    "id": "A1-06",
+    "title": "Dry Terrace Picks",
+    "weirdness": 0.38,
+    "style_weight": 0.76,
+    "identity": "drier-close-mic",
+    "hypothesis": "new identity: drier close-mic terrace, picks as motif, little wet air"
+  },
+  "ok": true,
+  "filled": {
+    "ok": true,
+    "clicks": {
+      "Advanced": true,
+      "Write": true,
+      "v55": true,
+      "Instrumental": true
+    },
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "lyricsLen": 0,
+    "styleVal": "organic house instrumental at 118 BPM, warm rounded analog sub bass, dry shaker ",
+    "titleVal": "Dry Terrace Picks",
+    "excludeLen": 303,
+    "createDisabled": false,
+    "credits": "Credits remaining: 960"
+  },
+  "ready": {
+    "href": "https://suno.com/create?wid=default&run=A1",
+    "disabled": false,
+    "credits": "Credits remaining: 960",
+    "w": "50",
+    "si": "50"
+  },
+  "after": {
+    "href": "https://suno.com/create?wid=default",
+    "credits": "Credits remaining: 960",
+    "toasts": [],
+    "createDisabled": false
+  },
+  "generate_status": 200,
+  "clip_ids": [
+    "1d64a40c-b407-4284-a1f8-a5b0a552b2c1",
+    "34eec4b6-599b-4b2c-9d12-25f52a8350a3"
+  ],
+  "titles": [
+    "Dry Terrace Picks",
+    "Dry Terrace Picks"
+  ],
+  "body_error": null
+}

@@ -1,0 +1,15 @@
+{
+  "run": "F1",
+  "id": "p002",
+  "identity": "I2-far-heartbeat",
+  "hypothesis": "I2 probe: same dream-pop wash; one distant heartbeat kick every few bars, no snare; even fewer words; guitar still melted into pad",
+  "title": "Far Heartbeat F1-02",
+  "vocal": "Female",
+  "lyrics": "[Intro]\n[pad wash, one distant heartbeat, no snare]\n\n[Verse]\nYour coat is a color\nThrough the rain\n\n[Chorus]\nBehind glass\nAlmost\n\n[Verse]\nI don't open it\n\n[Chorus]\nBehind glass\nAlmost\n\n[Outro]\nThe pane\n\n[End]\n",
+  "style": "english dream pop, female vocal far in large reverb, very few words, chorus guitar melted into pad, one distant heartbeat kick every few bars, no snare, slow 70 BPM, night through glass",
+  "exclude": "dry indie folk, acoustic campfire guitar, breathy contemporary R&B, trap drums, wall of distortion, shoegaze crush, cinematic orchestra, spoken word, bright pop, four-on-the-floor",
+  "duration": "3:22",
+  "duration_seconds": 202,
+  "weirdness": 36,
+  "style_influence": 82
+}

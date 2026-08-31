@@ -1,0 +1,15 @@
+{
+  "run": "F1",
+  "id": "p001",
+  "identity": "I1-behind-glass",
+  "hypothesis": "I1 baseline: English dream pop, female vocal far in hall reverb, few close words, chorus guitar melted into pad, almost no drums, 72 BPM, 3:28",
+  "title": "Behind Glass F1-01",
+  "vocal": "Female",
+  "lyrics": "[Intro]\n[warm pad, chorus guitar melted in, no drums]\n\n[Verse]\nStreetlight through the pane\nTurns your coat to rain\nI don't open it\nI don't say your name\n\n[Chorus]\nBehind glass\nYou're almost here\nBehind glass\nThe room stays clear\nI keep the window\nI keep the wait\nBehind glass\nToo late\n\n[Verse]\nThe hallway holds your shape\nThen lets it fall away\nI breathe on the glass\nYou leave anyway\n\n[Chorus]\nBehind glass\nYou're almost here\nBehind glass\nThe room stays clear\nI keep the window\nI keep the wait\nBehind glass\nToo late\n\n[Bridge]\nIf I fog it\nYou disappear\nIf I leave it\nYou stay near\n\n[Final Chorus]\nBehind glass\nYou're almost here\nBehind glass\nI stay\n\n[Outro]\nThe pane keeps you\nI keep still\n\n[End]\n",
+  "style": "english dream pop, female vocal far in a large hall reverb, few close words, chorus guitar melted into a warm analog pad, almost no drums, slow 72 BPM, hazy indoor night seen through glass",
+  "exclude": "dry indie folk, acoustic campfire guitar, breathy contemporary R&B, trap drums, wall of distortion, shoegaze crush, cinematic orchestra, spoken word, bright pop",
+  "duration": "3:28",
+  "duration_seconds": 208,
+  "weirdness": 36,
+  "style_influence": 82
+}

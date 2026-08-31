@@ -1,0 +1,878 @@
+{
+  "status": "g001-submitted-prompt-only",
+  "slate": "electronic-night-fork",
+  "songbook": "docs/songbook-electronic-night",
+  "model": "v5.5",
+  "assembled_at": "2026-08-18T15:20:33.045566+00:00",
+  "create_submitted": true,
+  "songs": [
+    {
+      "id": "v6-cut-the-line",
+      "title": "Cut the Line",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, cooler decisive midtempo, smooth forward cold male vocal, clean drums, cool keys, little guitar, indoor slightly dry mix",
+      "exclusion_prompt": "whispered bedroom vocal, bright guitar chops, choir",
+      "lyrics": "[Mood: cool]\n[Vocal Style: smooth]\n\n[Verse 1]\nThe call is still connected\nI press the red circle once\nSentence dies in the middle\nI put the phone face down now\n\n[Pre-Chorus]\nNo softer close\nJust the action\n\n[Chorus]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[Verse 2]\nThe speaker holds a broken word\nI do not pick the sentence up\nThe screen goes dark against the wood\nI leave quiet on the table\n\n[Pre-Chorus]\nNo softer close\nJust the action\n\n[Chorus]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[Bridge]\nDon't stay on the wire\nI set it down and leave\n\n[Final Chorus]\nI cut the line\nI cut the line\nCooler, shorter\nI cut the line\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/1940561/source.flac",
+      "sliders": {
+        "weirdness": 50,
+        "style_influence": 80,
+        "audio_influence": 25
+      },
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.662914+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 138,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 51,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 50, Style Influence 80",
+          "reason": "structured verse-chorus R&B (table 50-55 / 75-80); W at the floor so the cutting/decisive groove does not mutate into reassurance; SI at the table ceiling so cool keys, dry indoor mix, and little guitar are followed tightly"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 673,
+      "cliche_detector": {
+        "status": "pass",
+        "flagged": 0
+      },
+      "g001": {
+        "batch": "fd34a094-00ad-40a2-86c9-15a819cf2ff8",
+        "clips": [
+          {
+            "id": "29051948-ae70-47b2-86ea-ef4b1a7c4635",
+            "title": "Cut the Line",
+            "status": "submitted"
+          },
+          {
+            "id": "79e02ac0-4efc-4e75-9c5e-f2b8149d61b1",
+            "title": "Cut the Line",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,290",
+        "credits_after": "Credits remaining: 1,280"
+      }
+    },
+    {
+      "id": "v7-pulse-goes-quiet",
+      "title": "Pulse Goes Quiet",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, stark already-over, cold restrained smooth male chest vocal, tighter drums, synth bass, sparse decoration, close indoor mix",
+      "exclusion_prompt": "urgent cling vocal, choir, daylight guitar chops",
+      "lyrics": "[Mood: cold]\n[Vocal Style: smooth]\n\n[Verse 1]\nThe body went quiet first\nMy mouth has no sentence yet\nCold recognition lands here\nThe ending already set\n\n[Pre-Chorus]\nNo reaching back\nAlready done\n\n[Chorus]\nPulse goes quiet\nNo sentence yet\nPulse goes quiet\nAlready gone\n\n[Verse 2]\nI wait empty in the doorway\nNo word lined up for me to say\nThe air went still before I did\nThe moment already walked off\n\n[Pre-Chorus]\nNo reaching back\nAlready done\n\n[Chorus]\nPulse goes quiet\nNo sentence yet\nPulse goes quiet\nAlready gone\n\n[Bridge]\nI don't ask it to stay\nIt already went still\n\n[Final Chorus]\nPulse goes quiet\nNo sentence yet\nPulse goes quiet\nAlready gone\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/2648009449/source.mp3",
+      "sliders": {
+        "weirdness": 55,
+        "style_influence": 75,
+        "audio_influence": 25
+      },
+      "duration": "3:05",
+      "duration_seconds": 185,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.701629+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 141,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 48,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 55, Style Influence 75",
+          "reason": "structured R&B at the top of 50-55 / bottom of 75-80; W55 so default R&B fullness does not refill sparse decoration; SI75 keeps stark/cold/close-indoor in force without over-locking phrasing"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 659,
+      "cliche_detector": {
+        "status": "pass",
+        "flagged": 0
+      },
+      "g001": {
+        "batch": "0a1976b0-0da8-4584-960e-cb0e3cb9243a",
+        "clips": [
+          {
+            "id": "cbd7b69a-8496-41f7-90ac-2b16678f1559",
+            "title": "Pulse Goes Quiet",
+            "status": "submitted"
+          },
+          {
+            "id": "b8f7e7e0-0549-4069-a70a-534fda7e148d",
+            "title": "Pulse Goes Quiet",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,280",
+        "credits_after": "Credits remaining: 1,270"
+      }
+    },
+    {
+      "id": "v8-what-you-walk-past",
+      "title": "What You Walk Past",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, observational midtempo, clear pointing smooth male vocal, sparser drums, dry electric keys with slight warmth, slightly more open indoor space",
+      "exclusion_prompt": "sweet intimate Rhodes, choir, show-off guitar",
+      "lyrics": "[Mood: distant]\n[Vocal Style: smooth]\n\n[Verse 1]\nThe light I left is still on\nThe note waits on the counter\nThe coat I hung by the door\nYou walk past all three of them\n\n[Pre-Chorus]\nI'm pointing\nNot proving\n\n[Chorus]\nWhat you walk past\nWhat you walk past\nI left it out\nYou don't look back\n\n[Verse 2]\nYou pass the switch I left on\nYou pass the note left for you\nYou pass the sleeve on the hook\nI watch you keep your distance\n\n[Pre-Chorus]\nI'm pointing\nNot proving\n\n[Chorus]\nWhat you walk past\nWhat you walk past\nI left it out\nYou don't look back\n\n[Bridge]\nNot a proof of love\nJust the things you miss\n\n[Final Chorus]\nWhat you walk past\nWhat you walk past\nI left it out\nYou don't look back\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/509330286/source.mp3",
+      "sliders": {
+        "weirdness": 53,
+        "style_influence": 77,
+        "audio_influence": 25
+      },
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.739894+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 160,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 45,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 53, Style Influence 77",
+          "reason": "structured verse-chorus R&B (50-55 / 75-80); mid-band W because slight warmth is conventional; SI77 so the pointing vocal and dry-keys-not-Rhodes palette stay tight"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 695,
+      "cliche_detector": {
+        "status": "pass",
+        "flagged": 0
+      },
+      "g001": {
+        "batch": "7f684a27-2ba2-4373-8cd6-1a6b800bb2d8",
+        "clips": [
+          {
+            "id": "d8badd09-b149-4023-969c-5229d1e189e9",
+            "title": "What You Walk Past",
+            "status": "submitted"
+          },
+          {
+            "id": "4538a1b4-891c-4d76-9688-fff31190db43",
+            "title": "What You Walk Past",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,270",
+        "credits_after": "Credits remaining: 1,260"
+      }
+    },
+    {
+      "id": "v9-talking-at-glass",
+      "title": "Talking at Glass",
+      "instrumental": false,
+      "style_prompt": "speech-adjacent verses with sung chorus, contemporary R&B, dry modern, dry chest male vocal, contemporary kick, guitar as texture, dry indoor mix",
+      "exclusion_prompt": "whispered bedroom vocal, choir, self-pity ballad",
+      "lyrics": "[Mood: closed]\n[Vocal Style: smooth]\n\n[Verse 1]\nI talk and it hits glass\nYou stay in your own room\nThe words stop on the pane\nThey never make it through\n\n[Pre-Chorus]\nYou don't hear\nThat's the miss\n\n[Chorus]\nTalking at glass\nTalking at glass\nYou don't hear me\nTalking at glass\n\n[Verse 2]\nYou're in the room behind it\nI watch my own mouth move twice\nThe pane takes every word\nIt gives me back the ice\n\n[Pre-Chorus]\nYou don't hear\nThat's the miss\n\n[Chorus]\nTalking at glass\nTalking at glass\nYou don't hear me\nTalking at glass\n\n[Bridge]\nThe glass is what I hit\nYou stay behind it still\n\n[Final Chorus]\nTalking at glass\nTalking at glass\nYou don't hear me\nTalking at glass\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/2622571512/source.mp3",
+      "sliders": {
+        "weirdness": 61,
+        "style_influence": 72,
+        "audio_influence": 25
+      },
+      "duration": "2:55",
+      "duration_seconds": 175,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.779790+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 145,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 48,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 61, Style Influence 72",
+          "reason": "speech-adjacent verses plus sung chorus is an unusual R&B split; default W 50-55 would normalize to fully sung R&B, so W61 (counter-genre 60-70); SI72 keeps dry mix and texture-guitar while letting the split survive"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 675,
+      "cliche_detector": {
+        "status": "pass",
+        "flagged": 0
+      },
+      "g001": {
+        "batch": "0b83379f-2727-4a36-bbbc-d4eba347a919",
+        "clips": [
+          {
+            "id": "e58ab471-c48a-4f96-ac93-313ae943a3e6",
+            "title": "Talking at Glass",
+            "status": "submitted"
+          },
+          {
+            "id": "d5052a82-820e-4924-b30c-25a907873bb0",
+            "title": "Talking at Glass",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,260",
+        "credits_after": "Credits remaining: 1,250"
+      }
+    },
+    {
+      "id": "v10-house-still-knows",
+      "title": "The House Still Knows",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, warmer 00s midtempo pocket, smooth English male chest vocal, light percussion, guitar as texture, empty-room reverb",
+      "exclusion_prompt": "Spanish vocals, nylon-guitar lead, choir",
+      "lyrics": "[Mood: still]\n[Vocal Style: smooth]\n\n[Verse 1]\nPeople already left here\nThe hallway keeps their outline\nEmpty rooms hold memory\nAnd the house still knows that shape\n\n[Pre-Chorus]\nThis is after\nEveryone gone\n\n[Chorus]\nThe house still knows\nThe house still knows\nThe shape it held\nThe house still knows\n\n[Verse 2]\nThe chairs still face where people sat\nThe air remembers how it sat\nNobody lives inside it now\nThe rooms still keep the argument\n\n[Pre-Chorus]\nThis is after\nEveryone gone\n\n[Chorus]\nThe house still knows\nThe house still knows\nThe shape it held\nThe house still knows\n\n[Bridge]\nNot a live quarrel\nJust the rooms that stay\n\n[Final Chorus]\nThe house still knows\nThe house still knows\nThe shape it held\nThe house still knows\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/35416504/source.flac",
+      "sliders": {
+        "weirdness": 51,
+        "style_influence": 76,
+        "audio_influence": 25
+      },
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.832387+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 133,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 40,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 51, Style Influence 76",
+          "reason": "structured verse-chorus 00s-pocket R&B (table 50-55 / 75-80); low-mid W so the warm pocket stays conventional; SI76 (not 80) so empty-room reverb can bloom instead of snapping fully dry"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 738,
+      "cliche_detector": {
+        "status": "pass",
+        "flagged": 0
+      },
+      "g001": {
+        "batch": "ddd0f6e8-84ad-4b9a-97af-ef6a8a036b13",
+        "clips": [
+          {
+            "id": "68d64d2f-628c-42af-aebd-4414206b7d5a",
+            "title": "The House Still Knows",
+            "status": "submitted"
+          },
+          {
+            "id": "96a2ea7a-2e0c-44bb-9b0e-ba6245946fc2",
+            "title": "The House Still Knows",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "upload-error",
+        "credits_before": "Credits remaining: 1,250",
+        "credits_after": "Credits remaining: 1,240"
+      }
+    },
+    {
+      "id": "e1-low-beam",
+      "title": "Low Beam",
+      "instrumental": true,
+      "style_prompt": "electronic night-drive instrumental, forward dim-headlight pulse, synth bass, restrained four-on-the-floor, night-road space, distant piano as reflection only",
+      "exclusion_prompt": "vocals, solo piano lead, trailer swells",
+      "lyrics": "[Instrumental Intro: headlights, low beam]\n\n[Verse: rolling pulse, synth bass]\n\n[Chorus: fuller pulse]\n\n[Verse 2: more space]\n\n[Chorus: fuller pulse]\n\n[Final Chorus: held road pulse]\n\n[Outro: road thinning]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/1987948211/source.mp3",
+      "sliders": {
+        "weirdness": 60,
+        "style_influence": 71,
+        "audio_influence": 25
+      },
+      "duration": "2:50",
+      "duration_seconds": 170,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.871469+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 158,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 39,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 60, Style Influence 71",
+          "reason": "restrained four-on-the-floor that is not club is counter-genre; default W would normalize to a club banger so W60; SI71 keeps synth bass and reflection-only piano"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 214,
+      "cliche_detector": null,
+      "g001": {
+        "batch": "28127efe-6574-448d-9346-36b31f651845",
+        "clips": [
+          {
+            "id": "ac7dc32a-4e35-40e9-a2a8-65a6b0b2d332",
+            "title": "Low Beam",
+            "status": "submitted"
+          },
+          {
+            "id": "d8bceeb0-fecd-4440-ac93-1f47d980fdfb",
+            "title": "Low Beam",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,240",
+        "credits_after": "Credits remaining: 1,230"
+      }
+    },
+    {
+      "id": "e2-sodium-air",
+      "title": "Sodium Air",
+      "instrumental": true,
+      "style_prompt": "electronic city-night ambient instrumental, streetlamp-orange outdoor air, wide electronic pads, weak pulse, outdoor city as air not effects, gentle held dynamics",
+      "exclusion_prompt": "vocals, piano lead, boom-bap",
+      "lyrics": "[Instrumental Intro: outdoor sodium air]\n\n[Verse: wide pads]\n\n[Chorus: wider air]\n\n[Verse 2: weak pulse]\n\n[Final Chorus: wider air]\n\n[Outro: outdoor fade]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/451319227/source.mp3",
+      "sliders": {
+        "weirdness": 64,
+        "style_influence": 66,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.908491+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 162,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 28,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 64, Style Influence 66",
+          "reason": "pad-led city-night with only a weak pulse is textural; W64 so v5.5 does not normalize to boom-bap or indoor lounge; SI66 keeps wide pads and outdoor air in force"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 162,
+      "cliche_detector": null,
+      "g001": {
+        "batch": "8ff360de-9c2c-47b8-9000-67e47a080857",
+        "clips": [
+          {
+            "id": "533c6e80-a85e-439b-92a2-a091b830428b",
+            "title": "Sodium Air",
+            "status": "submitted"
+          },
+          {
+            "id": "1dd5bfeb-8e73-49ca-9e7b-ad4ee3cf2339",
+            "title": "Sodium Air",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,230",
+        "credits_after": "Credits remaining: 1,220"
+      }
+    },
+    {
+      "id": "e3-hanging-wire",
+      "title": "Hanging Wire",
+      "instrumental": true,
+      "style_prompt": "floating night electronic instrumental, long synth tones, slight irregular hang, very weak pulse, rare distant kick, held sparse space",
+      "exclusion_prompt": "vocals, reggae dub bounce, piano lead",
+      "lyrics": "[Instrumental Intro: floating hang]\n\n[Verse: long tones]\n\n[Chorus: denser hang]\n\n[Verse 2: thinner hang]\n\n[Final Chorus: denser hang]\n\n[Outro: rare kick fade]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/357126/source.mp3",
+      "sliders": {
+        "weirdness": 71,
+        "style_influence": 65,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.957979+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 134,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 37,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 71, Style Influence 65",
+          "reason": "irregular hang with a nearly absent kick is prog/circular (65-75 / 65); W71 for unsettling hang; SI65 lets long tones drift instead of snapping to a dance pulse"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 166,
+      "cliche_detector": null,
+      "g001": {
+        "batch": "13be5ba9-2cd7-4964-bb0b-5f09bdb26374",
+        "clips": [
+          {
+            "id": "f9d4938f-d050-411d-98ee-872e1d6f6674",
+            "title": "Hanging Wire",
+            "status": "submitted"
+          },
+          {
+            "id": "512cbdc8-2bea-4bf4-a82b-69a06dac62dc",
+            "title": "Hanging Wire",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,220",
+        "credits_after": "Credits remaining: 1,210"
+      }
+    },
+    {
+      "id": "e4-held-light",
+      "title": "Held Light",
+      "instrumental": true,
+      "style_prompt": "soft night electronic instrumental, held residual warm light, soft synth pads, very light pulse, piano as a light layer not a theme",
+      "exclusion_prompt": "vocals, solo piano theme, daylight piano",
+      "lyrics": "[Instrumental Intro: warm night glow]\n\n[Verse: soft pads]\n\n[Chorus: held light]\n\n[Verse 2: soft pads]\n\n[Final Chorus: held light]\n\n[Outro: fade]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/2643543711/source.flac",
+      "sliders": {
+        "weirdness": 58,
+        "style_influence": 74,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:32.998537+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 131,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 40,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 58, Style Influence 74",
+          "reason": "through-composed soft-night piece (55-60 / 70-75); W58 so residual warmth is not reformatted to daylight piano; SI74 so piano-as-layer and very-light-pulse stick"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 152,
+      "cliche_detector": null,
+      "g001": {
+        "batch": "24cd0109-a6a1-4fef-a5f0-3f725e2a514d",
+        "clips": [
+          {
+            "id": "c1014bd8-686f-4f13-b2a6-3e9e4367329b",
+            "title": "Held Light",
+            "status": "submitted"
+          },
+          {
+            "id": "f03f3827-0cb5-4686-89c6-56b7de9dea2f",
+            "title": "Held Light",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,210",
+        "credits_after": "Credits remaining: 1,200"
+      }
+    },
+    {
+      "id": "e5-pale-hour",
+      "title": "Pale Hour",
+      "instrumental": true,
+      "style_prompt": "late-night electronic instrumental, false-dawn still night, electronic keys as haze, thin pulse, fogged piano as texture",
+      "exclusion_prompt": "vocals, arpeggiated piano lounge, nu-jazz drums",
+      "lyrics": "[Instrumental Intro: pale key haze]\n\n[Verse: key grain]\n\n[Chorus: thin pulse]\n\n[Verse 2: key grain]\n\n[Final Chorus: thin pulse]\n\n[Outro: still night]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/28907016/source.mp3",
+      "sliders": {
+        "weirdness": 63,
+        "style_influence": 67,
+        "audio_influence": 25
+      },
+      "duration": "3:30",
+      "duration_seconds": 210,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T15:20:33.040034+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 120,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 47,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "note": "suno_constants stubbed because shared module is absent in this environment"
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal-or-arrangement inside the film-brief"
+        },
+        {
+          "call": "Weirdness 63, Style Influence 67",
+          "reason": "keys-as-haze instead of arp-lounge is counter-genre; W63 so default does not reformat to daytime lounge arps; SI67 keeps haze and thin pulse in force"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ],
+      "lyric_character_count": 157,
+      "cliche_detector": null,
+      "g001": {
+        "batch": "2695e029-9d3b-47be-bfee-b1bf04ea55c6",
+        "clips": [
+          {
+            "id": "150ad40d-9718-4b1b-a809-ef12e154a7f2",
+            "title": "Pale Hour",
+            "status": "submitted"
+          },
+          {
+            "id": "af90ed9a-acec-410b-bba8-753a24b24a6b",
+            "title": "Pale Hour",
+            "status": "submitted"
+          }
+        ],
+        "audio_outcome": "recording-match",
+        "credits_before": "Credits remaining: 1,200",
+        "credits_after": "Credits remaining: 1,190"
+      }
+    }
+  ],
+  "create_submitted_at": "2026-08-18T15:57:15Z",
+  "create_transport": {
+    "kind": "playwright-cdp",
+    "port": 9223,
+    "profile": "Chrome-AgentDebug-en-fork",
+    "account": "jade0430dlk",
+    "isolated_from": "9222 Chrome-AgentDebug (other session)"
+  },
+  "credits": {
+    "before_first": "1,290",
+    "after_last": "1,190",
+    "spent": 100
+  }
+}

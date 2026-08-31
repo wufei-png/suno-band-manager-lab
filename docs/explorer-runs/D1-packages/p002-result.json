@@ -1,0 +1,27 @@
+{
+  "id": "p002",
+  "identity": "I2-amber-walk-home",
+  "hypothesis": "probe outdoor sodium walk: muted guitar + soft 808 pocket, forward chest male, two people still talking",
+  "title": "Amber Walk D1-02",
+  "batch": "d77a673c-771b-49ed-b720-f55bbd6a46c0",
+  "clips": [
+    {
+      "id": "84ffa466-496b-4dda-90b3-7b02ee5525b1",
+      "title": "Amber Walk D1-02",
+      "status": "submitted"
+    },
+    {
+      "id": "3dea87bc-28f5-444c-8920-78e51f5eeb84",
+      "title": "Amber Walk D1-02",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "84ffa466-496b-4dda-90b3-7b02ee5525b1",
+    "3dea87bc-28f5-444c-8920-78e51f5eeb84"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 400",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

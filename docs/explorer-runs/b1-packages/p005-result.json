@@ -1,0 +1,20 @@
+{
+  "id": "p005",
+  "title": "Kitchen Guitar Space",
+  "batch": "767582c2-47be-4c50-a6e1-a3bdbaaab399",
+  "clips": [
+    {
+      "id": "4fba1ad3-64c3-4e67-bb3a-f15807bb25a9",
+      "title": "Kitchen Guitar Space",
+      "status": "submitted"
+    },
+    {
+      "id": "24c0207e-2297-4db9-a1e8-9aeb305bde6a",
+      "title": "Kitchen Guitar Space",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 770",
+  "url": "https://suno.com/create?wid=default"
+}

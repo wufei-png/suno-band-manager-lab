@@ -1,0 +1,638 @@
+{
+  "status": "complete",
+  "slate": "2-night-piano-lounge",
+  "songbook": "docs/songbook",
+  "model": "v5.5",
+  "songs": [
+    {
+      "id": "v6-fine-from-here",
+      "title": "Fine From Here",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, midtempo resolve, determined smooth forward male vocal, clean drums, warm keys, little guitar, indoor but not whispered",
+      "exclusion_prompt": "whispered bedroom vocal, bright guitar chops, choir",
+      "lyrics": "[Mood: steady]\n[Verse 1]\nI leave the spare key in the drawer now\nI don't wait for the 8:10\nThe second mug stays in the cabinet\nI drink mine standing at the sink\n\n[Pre-Chorus]\nI said it once\nI meant the size\nNot a speech\nNot a prize\n\n[Chorus]\nFine from here\nI don't wait around\nFine from here\nI don't turn around\nIf you ask me how\nI keep it light\nFine from here\nI sleep alright\n\n[Verse 2]\nThe weather app forgot your city\nI let it\nThe jacket on the chair is mine\nI wear it\n\n[Pre-Chorus]\nI said it once\nI meant the size\nNot a speech\nNot a prize\n\n[Chorus]\nFine from here\nI don't wait around\nFine from here\nI don't turn around\nIf you ask me how\nI keep it light\nFine from here\nI sleep alright\n\n[Bridge]\nI can miss a door without knocking\nI can keep your name unused\nThis is not a victory lap\nIt's a quieter true\n\n[Final Chorus]\nFine from here\nI don't wait around\nFine from here\nI don't turn around\nIf you ask me how\nI keep it light\nFine from here\nI sleep alright\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/1940561/source.flac",
+      "sliders": {
+        "weirdness": 52,
+        "style_influence": 78,
+        "audio_influence": 25
+      },
+      "duration": "3:20",
+      "duration_seconds": 200,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.301340+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 137,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 51,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 52, Style Influence 78",
+          "reason": "structured verse-chorus R&B (table 50-55 / 75-80); W52 so resolve groove does not mutate; SI78 so keys-and-clean-drums palette is followed tightly"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v7-quiet-proof",
+      "title": "The Quiet Proof",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, close intimate midtempo, smooth near male vocal, soft drums, warm Rhodes keys, small-room mix",
+      "exclusion_prompt": "daylight guitar chops, dark trap 808s, choir",
+      "lyrics": "[Mood: close]\n[Verse 1]\nYou fold the receipt along the crease\nLike it matters how it sits\nTwo spoons in the same warm water\nThat's the whole of it\n\n[Pre-Chorus]\nNo crowd\nNo speech\nJust proof\nIn reach\n\n[Chorus]\nThe quiet proof\nIs how you stay\nThe quiet proof\nIs Tuesday's plate\nNot a show\nNot a parade\nThe quiet proof\nIs how you stay\n\n[Verse 2]\nYou leave the speaker on the floor\nSo the next room can sleep\nI learn your coffee by the sound\nBefore I even see\n\n[Pre-Chorus]\nNo crowd\nNo speech\nJust proof\nIn reach\n\n[Chorus]\nThe quiet proof\nIs how you stay\nThe quiet proof\nIs Tuesday's plate\nNot a show\nNot a parade\nThe quiet proof\nIs how you stay\n\n[Bridge]\nI used to want a louder kind\nSomething I could point to\nNow I keep the smaller signs\nAnd I point them back to you\n\n[Final Chorus]\nThe quiet proof\nIs how you stay\nThe quiet proof\nIs Tuesday's plate\nNot a show\nNot a parade\nThe quiet proof\nIs how you stay\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/509330286/source.mp3",
+      "sliders": {
+        "weirdness": 51,
+        "style_influence": 79,
+        "audio_influence": 25
+      },
+      "duration": "3:15",
+      "duration_seconds": 195,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.377139+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 111,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 44,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 51, Style Influence 79",
+          "reason": "structured intimate verse-chorus; W51 conservative so small-room Rhodes stays close; SI79 near the top of the band"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v8-one-more-beat",
+      "title": "One More Beat",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, mid-up body pulse, urgent chest male vocal, tighter drums, synth bass, close indoor night",
+      "exclusion_prompt": "whispered vocals, sparse afterglow pads, choir",
+      "lyrics": "[Mood: urgent]\n[Verse 1]\nYour pulse is loud against my wrist\nThe kitchen tile is cold\nI count to four and start again\nLike time might do what it's told\n\n[Pre-Chorus]\nDon't move yet\nDon't speak yet\nLet the room\nHold still\n\n[Chorus]\nOne more beat\nStay in this\nOne more beat\nDon't let it miss\nIf the night\nIs only this\nOne more beat\nThen this\n\n[Verse 2]\nThe fridge hums like a second clock\nYour shoulder finds my chest\nI don't need a bigger night\nI need this not to rest\n\n[Pre-Chorus]\nDon't move yet\nDon't speak yet\nLet the room\nHold still\n\n[Chorus]\nOne more beat\nStay in this\nOne more beat\nDon't let it miss\nIf the night\nIs only this\nOne more beat\nThen this\n\n[Bridge]\nI'm not asking for forever\nI'm asking for the next\nIf the body keeps the promise\nWe can argue with the rest\n\n[Final Chorus]\nOne more beat\nStay in this\nOne more beat\nDon't let it miss\nIf the night\nIs only this\nOne more beat\nThen this\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/2648009449/source.mp3",
+      "sliders": {
+        "weirdness": 53,
+        "style_influence": 77,
+        "audio_influence": 25
+      },
+      "duration": "3:05",
+      "duration_seconds": 185,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.444102+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 107,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 46,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 53, Style Influence 77",
+          "reason": "structured verse-chorus with more urgency; W53 inside 50-55 so pulse can lean forward; SI77 slightly lower than V7 so chest-forward mix can breathe"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v9-still-short",
+      "title": "Still Short",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, melancholic modern groove, closer dry male chest vocal, contemporary kick, muted guitar, indoor mix",
+      "exclusion_prompt": "whispered bedroom vocal, Hammond organ, vinyl boom-bap",
+      "lyrics": "[Mood: dry]\n[Verse 1]\nThe playlist stops one song too soon\nThe charger dies at nine\nI keep a tab I never send\nAnd call that keeping time\n\n[Pre-Chorus]\nAlmost there\nAlmost true\nAlways less\nThan I meant to\n\n[Chorus]\nStill short\nOf the whole of you\nStill short\nOf the night I drew\nI fill the gap\nWith something new\nStill short\nAnd I do\n\n[Verse 2]\nBlue light counts a weaker bar\nI tell it not to show\nI can want a finished thing\nAnd live with almost, though\n\n[Pre-Chorus]\nAlmost there\nAlmost true\nAlways less\nThan I meant to\n\n[Chorus]\nStill short\nOf the whole of you\nStill short\nOf the night I drew\nI fill the gap\nWith something new\nStill short\nAnd I do\n\n[Bridge]\nNot a speech about the missing\nJust the measure in the dark\nI can hold a smaller portion\nAnd still feel the mark\n\n[Final Chorus]\nStill short\nOf the whole of you\nStill short\nOf the night I drew\nI fill the gap\nWith something new\nStill short\nAnd I do\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/2622571512/source.mp3",
+      "sliders": {
+        "weirdness": 54,
+        "style_influence": 76,
+        "audio_influence": 25
+      },
+      "duration": "2:50",
+      "duration_seconds": 170,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.512832+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 117,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 54,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 54, Style Influence 76",
+          "reason": "structured contemporary R&B; W54 for a slightly less obvious modern groove; SI76 so dry indoor palette still holds"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "v10-room-heard",
+      "title": "The Room Heard",
+      "instrumental": false,
+      "style_prompt": "contemporary R&B, warm live-leaning midtempo, smooth English male vocal, nylon guitar texture, soft percussion, private-room mix",
+      "exclusion_prompt": "Spanish-language vocals, whispered bedroom vocal, dark trap",
+      "lyrics": "[Mood: warm]\n[Verse 1]\nThe radiator ticks like it knows\nThe paint hairline by the door\nWe said the careful version first\nThen we said a little more\n\n[Pre-Chorus]\nNo crowd outside\nNo need to perform\nThis room keeps score\nWithout the storm\n\n[Chorus]\nThe room heard\nWhat we didn't dress\nThe room heard\nThe unmade rest\nIf plaster could\nIt wouldn't guess\nThe room heard\nAnd it kept\n\n[Verse 2]\nYour jacket finds the same chair twice\nThe window takes the rain\nWe talk in half-finished sentences\nAnd somehow stay\n\n[Pre-Chorus]\nNo crowd outside\nNo need to perform\nThis room keeps score\nWithout the storm\n\n[Chorus]\nThe room heard\nWhat we didn't dress\nThe room heard\nThe unmade rest\nIf plaster could\nIt wouldn't guess\nThe room heard\nAnd it kept\n\n[Bridge]\nI don't need the hallway talking\nI don't need the street to know\nIf this place can hold the honest\nThat's enough to go\n\n[Final Chorus]\nThe room heard\nWhat we didn't dress\nThe room heard\nThe unmade rest\nIf plaster could\nIt wouldn't guess\nThe room heard\nAnd it kept\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/35416504/source.flac",
+      "sliders": {
+        "weirdness": 52,
+        "style_influence": 78,
+        "audio_influence": 25
+      },
+      "duration": "3:25",
+      "duration_seconds": 205,
+      "vocal_gender": "Male",
+      "lyrics_mode": "Manual",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.584631+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 128,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 59,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 52, Style Influence 78",
+          "reason": "structured verse-chorus with live-leaning pocket; W52 / SI78 so nylon-guitar R&B does not drift into Spanish-language or trap"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i6-borrowed-daylight",
+      "title": "Borrowed Daylight",
+      "instrumental": true,
+      "style_prompt": "piano-led electronic lounge instrumental, dreamy arpeggiated piano as chord bed, light soft beat, warm indoor night mix",
+      "exclusion_prompt": "vocals, vinyl boom-bap, cello lead",
+      "lyrics": "[Instrumental Intro: piano arpeggio, light beat]\n\n[Verse: piano as chords, soft night pulse]\n\n[Chorus: dreamy piano bed, beat a little wider]\n\n[Verse 2: arpeggio returns, indoor]\n\n[Final Chorus: warm lift, still no vocals]\n\n[Outro: piano thins, pulse leaves]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/28907016/source.mp3",
+      "sliders": {
+        "weirdness": 58,
+        "style_influence": 70,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.653632+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 119,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 34,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 58, Style Influence 70",
+          "reason": "piano-plus-light-beat is a mild fusion against solo-piano gravity; W58 (60-70 counter-genre band, low end) so the beat survives; SI70 so piano chord-bed still leads"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i7-long-way-back",
+      "title": "The Long Way Back",
+      "instrumental": true,
+      "style_prompt": "chill lounge instrumental, walking guitar and piano, calm journey pulse, warm bass, indoor path",
+      "exclusion_prompt": "vocals, heavy drums, solo concert piano",
+      "lyrics": "[Instrumental Intro: walking guitar, calm piano]\n\n[Verse: journey pulse, warm bass]\n\n[Chorus: path opens, still lounge]\n\n[Verse 2: guitar and piano trade]\n\n[Final Chorus: longer walk, no drums stacked]\n\n[Outro: path thins]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/16846088/source.mp3",
+      "sliders": {
+        "weirdness": 48,
+        "style_influence": 78,
+        "audio_influence": 25
+      },
+      "duration": "3:10",
+      "duration_seconds": 190,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.725739+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 95,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 39,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 48, Style Influence 78",
+          "reason": "near acoustic/stripped lounge path; W48 between stripped 40 and structured 50; SI78 so walking guitar/piano is honored"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i8-city-after-twelve",
+      "title": "City After Twelve",
+      "instrumental": true,
+      "style_prompt": "night-city ambient instrumental, close urban pads, distant street air, restrained pulse, indoor late hour",
+      "exclusion_prompt": "vocals, boom-bap drums, outdoor pastoral pads",
+      "lyrics": "[Instrumental Intro: urban pads, distant air]\n\n[Verse: close night-city bed, restrained pulse]\n\n[Chorus: pads widen, still indoor streets]\n\n[Verse 2: quieter block, same city]\n\n[Final Chorus: late-hour lift, no boom-bap]\n\n[Outro: pads withdraw]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/451319227/source.mp3",
+      "sliders": {
+        "weirdness": 60,
+        "style_influence": 70,
+        "audio_influence": 25
+      },
+      "duration": "3:40",
+      "duration_seconds": 220,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.785996+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 105,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 45,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 60, Style Influence 70",
+          "reason": "through-composed ambient city; W60 / SI70 so urban pads are not reformatted into pastoral hill or solo piano"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i9-rain-on-glass",
+      "title": "Rain on Glass",
+      "instrumental": true,
+      "style_prompt": "experimental night-lounge instrumental, wet glass textures, sparse electric piano, slow night pulse, indoor rain air",
+      "exclusion_prompt": "vocals, solo grand piano concert, boom-bap",
+      "lyrics": "[Instrumental Intro: wet texture, sparse electric piano]\n\n[Verse: slow night pulse, glass air]\n\n[Chorus: experimental lounge, still quiet]\n\n[Verse 2: sparser, indoor rain]\n\n[Final Chorus: slight widen, no vocals]\n\n[Outro: glass texture fades]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/3386803200/source.mp3",
+      "sliders": {
+        "weirdness": 62,
+        "style_influence": 68,
+        "audio_influence": 25
+      },
+      "duration": "3:15",
+      "duration_seconds": 195,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.845234+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 116,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 42,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 62, Style Influence 68",
+          "reason": "experimental night lounge; W62 lets wet-glass texture survive normalization; SI68 so it does not become cinematic-light"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    },
+    {
+      "id": "i10-again-later",
+      "title": "Again, Later",
+      "instrumental": true,
+      "style_prompt": "warm jazz-lounge instrumental, piano in the pocket, light world percussion, walking bass, late-night room",
+      "exclusion_prompt": "vocals, trap 808s, solo-piano concert",
+      "lyrics": "[Instrumental Intro: warm piano, light lounge percussion]\n\n[Verse: walking bass, late-night room]\n\n[Chorus: jazz-lounge lift, piano still in the pocket]\n\n[Verse 2: world-percussion color, restrained]\n\n[Final Chorus: warmer room, no trap]\n\n[Outro: bass remains, piano leaves]\n\n[End]\n",
+      "audio_path": "/Users/wufei2/Music/ai_music-reference-corpus/media/547105576/source.mp3",
+      "sliders": {
+        "weirdness": 60,
+        "style_influence": 67,
+        "audio_influence": 25
+      },
+      "duration": "3:45",
+      "duration_seconds": 225,
+      "vocal_gender": null,
+      "lyrics_mode": "Instrumental",
+      "validation": {
+        "script": "validate-prompt",
+        "version": "1.2.0",
+        "skill_path": "",
+        "timestamp": "2026-08-18T14:33:56.903715+00:00",
+        "status": "pass",
+        "metrics": {
+          "style_prompt_chars": 105,
+          "style_prompt_limit": 1000,
+          "critical_zone": 200,
+          "exclusion_prompt_chars": 37,
+          "exclusion_recommended_max": 200
+        },
+        "findings": [],
+        "summary": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "decisions": [
+        {
+          "call": "skipped decomposition confirmation",
+          "reason": "headless mode -- no interactive turn available"
+        },
+        {
+          "call": "decomposed compass into sonic descriptors only",
+          "reason": "never name artists or reference titles; front-loaded genre/mood/vocal inside the film-brief"
+        },
+        {
+          "call": "Weirdness 60, Style Influence 67",
+          "reason": "jazz-lounge pocket akin to funk-forward table (W60 / SI65-70); SI67 lets percussion breathe without trap"
+        },
+        {
+          "call": "Audio Influence 25",
+          "reason": "user lock for reference-audio compass"
+        },
+        {
+          "call": "wild card omitted",
+          "reason": "include_wild_card false in headless:custom"
+        }
+      ]
+    }
+  ]
+}

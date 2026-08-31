@@ -1,0 +1,11 @@
+{
+  "id": "p001",
+  "identity": "I1-two-chairs-still-warm",
+  "hypothesis": "baseline two-chair indie folk: close-miked stacked dual vocals, walking acoustic bass, brush drums",
+  "title": "Two Chairs Still Warm",
+  "lyrics": "[Verse]\nTwo chairs\nStill facing\nThe cups went cold\nWe didn't stand\n\n[Chorus]\nLeave them\nWhere they are\nThe table knows\nWe stayed\n\n[Verse]\nYour coat\nOn the back rail\nMy keys\nIn the bowl\n\n[Chorus]\nLeave them\nWhere they are\nThe table knows\nWe stayed\n\n[Outro]\nTwo chairs\nStill warm\n",
+  "style": "indie folk, close-miked stacked dual vocals, walking acoustic bass, brush drums, small-room late-night table, unpolished intimate recording, sparse English lines",
+  "exclude": "bright country, contemporary R&B, trap drums, choir, cinematic strings, pop sheen, whispered ASMR, electric lead guitar, drumless kitchen solo guitar",
+  "weirdness": 36,
+  "style_influence": 80
+}

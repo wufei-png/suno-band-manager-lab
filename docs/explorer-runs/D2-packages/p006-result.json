@@ -1,0 +1,27 @@
+{
+  "id": "p006",
+  "identity": "I2-shirt-heat",
+  "title": "Shirt Hook D2-06",
+  "hypothesis": "I2 mut1: compact repeated hook Hold the shirt heat; keep bass-and-voice, almost no kick, breath tails",
+  "batch": "cff25f56-d314-419d-b56a-cb38ca4189a8",
+  "clips": [
+    {
+      "id": "2a0c4c44-d732-4f8c-9b5b-5d3d118b0127",
+      "title": "Shirt Hook D2-06",
+      "status": "submitted"
+    },
+    {
+      "id": "6754b47a-a16c-4a0c-b83d-1b9c541714f4",
+      "title": "Shirt Hook D2-06",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "2a0c4c44-d732-4f8c-9b5b-5d3d118b0127",
+    "6754b47a-a16c-4a0c-b83d-1b9c541714f4"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 240",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

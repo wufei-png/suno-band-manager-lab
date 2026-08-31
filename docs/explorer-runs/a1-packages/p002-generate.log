@@ -1,0 +1,19 @@
+ok: false
+error:
+  code: UNKNOWN
+  message: Browser exec command timed out after 240s; it may still complete in the browser.
+  exitCode: 1
+  stack: |-
+    BrowserCommandError: Browser exec command timed out after 240s; it may still complete in the browser.
+        at sendCommandRaw (file:///Users/wufei2/.nvm/versions/node/v24.15.0/lib/node_modules/@jackwener/opencli/dist/src/browser/daemon-client.js:196:23)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async sendCommand (file:///Users/wufei2/.nvm/versions/node/v24.15.0/lib/node_modules/@jackwener/opencli/dist/src/browser/daemon-client.js:249:20)
+        at async Page.goto (file:///Users/wufei2/.nvm/versions/node/v24.15.0/lib/node_modules/@jackwener/opencli/dist/src/browser/page.js:123:17)
+        at async ensureSunoSession (file:///Users/wufei2/.nvm/versions/node/v24.15.0/lib/node_modules/@jackwener/opencli/clis/suno/utils.js:171:5)
+        at async Object.func (file:///Users/wufei2/.nvm/versions/node/v24.15.0/lib/node_modules/@jackwener/opencli/clis/suno/generate.js:122:25)
+trace:
+  traceId: 20260818195708-7d58d78e
+  dir: /Users/wufei2/.opencli/profiles/default/traces/20260818195708-7d58d78e
+  summaryPath: /Users/wufei2/.opencli/profiles/default/traces/20260818195708-7d58d78e/summary.md
+  receiptPath: /Users/wufei2/.opencli/profiles/default/traces/20260818195708-7d58d78e/receipt.json
+  status: failure

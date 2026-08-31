@@ -1,0 +1,14 @@
+{
+  "stem": "p001",
+  "id": "B1-p001",
+  "title": "Kitchen One AM",
+  "identity": "I1-kitchen-leftover-light",
+  "hypothesis": "baseline kitchen folk — close-miked dry male vocal, one steel-string guitar, almost no drums, short kitchen-object lyrics, W0.36 SI0.80",
+  "generate_exit": 0,
+  "clip_ids": [
+    "bb5a1070-4297-4fe5-ae12-6e973b60cde3",
+    "950d8cff-1a62-4923-a3ff-d360393463ca"
+  ],
+  "captcha": false,
+  "recovered_from_list": false
+}

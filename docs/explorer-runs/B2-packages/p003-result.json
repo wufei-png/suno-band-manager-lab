@@ -1,0 +1,20 @@
+{
+  "id": "p003",
+  "title": "Two Chairs Two Voices",
+  "batch": "9e082621-52fd-43e1-9ed7-6ca566f31440",
+  "clips": [
+    {
+      "id": "06909e36-040c-425d-b1c9-68d4e95b88e4",
+      "title": "Two Chairs Two Voices",
+      "status": "submitted"
+    },
+    {
+      "id": "4ecf954a-84f8-4e47-9230-b7527b191af9",
+      "title": "Two Chairs Two Voices",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 690",
+  "url": "https://suno.com/create?wid=default"
+}

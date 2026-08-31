@@ -1,0 +1,11 @@
+{
+  "stem": "huoji-p001",
+  "title": "句号还没有",
+  "hypothesis": "C-pop/R&B male close-mic midtempo, borrow 火鸡傻瓜 production lane not lyrics; first Create",
+  "transport": "playwright/CDP on run=A2 after OpenCLI exec timeout",
+  "clip_ids": [
+    "949213a2-9c11-4b91-91ab-5327574bbb9e",
+    "feb6e581-1d43-4c66-b942-5d9ed02a32f3"
+  ],
+  "notes": "Pair complete but prompt/lyrics empty in clip metadata. Lexical innerText/execCommand did not stick; treat as style-only, not the intended Custom lyric Create."
+}

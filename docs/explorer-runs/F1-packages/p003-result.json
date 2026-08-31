@@ -1,0 +1,27 @@
+{
+  "id": "p003",
+  "identity": "I3-voice-as-weather",
+  "title": "Voice As Weather F1-03",
+  "hypothesis": "I3 probe: no guitar; female vocal fused into a warm synth pad as one fog; no drums; sparse lines; not breathy R&B",
+  "batch": "083ca1da-ccde-43bf-91f4-e2af4a537a77",
+  "clips": [
+    {
+      "id": "93cc3d69-3fd8-4992-83ca-74acefd9cd93",
+      "title": "Voice As Weather F1-03",
+      "status": "submitted"
+    },
+    {
+      "id": "88aafba0-ff97-49f8-a6bb-d29d33044371",
+      "title": "Voice As Weather F1-03",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "93cc3d69-3fd8-4992-83ca-74acefd9cd93",
+    "88aafba0-ff97-49f8-a6bb-d29d33044371"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 40",
+  "url": "https://suno.com/create?wid=default&run=F1",
+  "transport": "playwright-cdp-page"
+}

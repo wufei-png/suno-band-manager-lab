@@ -1,0 +1,27 @@
+{
+  "id": "p007",
+  "identity": "I2-shirt-heat",
+  "title": "Dry Shirt D2-07",
+  "hypothesis": "I2 mut2: drop keys — bass-and-voice only, no piano; keep compact shirt-heat hook and no-kick pocket",
+  "batch": "c1111e00-2ca9-4121-ae49-04a09070ccec",
+  "clips": [
+    {
+      "id": "7b74fc56-1863-45f0-bf53-84c4af0ab47f",
+      "title": "Dry Shirt D2-07",
+      "status": "submitted"
+    },
+    {
+      "id": "3414acad-47a2-4e0a-88ac-a1cd6e90d48d",
+      "title": "Dry Shirt D2-07",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "7b74fc56-1863-45f0-bf53-84c4af0ab47f",
+    "3414acad-47a2-4e0a-88ac-a1cd6e90d48d"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 230",
+  "url": "https://suno.com/create?wid=default",
+  "transport": "playwright"
+}

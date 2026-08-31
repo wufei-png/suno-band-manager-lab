@@ -1,0 +1,584 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img "Suno Logo" [ref=e8]
+          - button "Collapse sidebar" [ref=e14] [cursor=pointer]
+          - generic [ref=e21]:
+            - link "Home" [ref=e22] [cursor=pointer]:
+              - /url: /discover
+            - link "Explore" [ref=e28] [cursor=pointer]:
+              - /url: /explore
+            - link "Create" [ref=e34] [cursor=pointer]:
+              - /url: /create
+            - link "Studio" [ref=e41] [cursor=pointer]:
+              - /url: /studio
+            - link "Library" [ref=e47] [cursor=pointer]:
+              - /url: /me
+            - generic [ref=e54]:
+              - link "jade0430dlk jade0430dlk" [ref=e55] [cursor=pointer]:
+                - /url: /@jade0430dlk
+                - generic [ref=e56]:
+                  - img "jade0430dlk" [ref=e57]
+                  - generic [ref=e58]: jade0430dlk
+              - button "Profile menu button" [ref=e60] [cursor=pointer]
+          - generic [ref=e66]:
+            - button "Earn Credits" [ref=e67] [cursor=pointer]
+            - link "Labs" [ref=e73] [cursor=pointer]:
+              - /url: /labs
+            - link "Notifications" [ref=e78] [cursor=pointer]:
+              - /url: /notifications
+            - button "Privacy and more" [ref=e84] [cursor=pointer]
+            - link "Upgrade to Premier" [ref=e91] [cursor=pointer]:
+              - /url: /account?source=sideNav
+        - generic:
+          - generic:
+            - generic:
+              - generic: Notifications
+              - generic: Activity
+              - button
+            - generic:
+              - generic:
+                - paragraph: No notifications here yet
+      - generic [ref=e100]:
+        - generic:
+          - generic:
+            - generic:
+              - generic [ref=e101]:
+                - textbox "Search workspaces" [ref=e105]:
+                  - /placeholder: Search
+                - button "View Archived" [ref=e106] [cursor=pointer]:
+                  - generic [ref=e107]: Archived
+              - generic [ref=e112]:
+                - button "Create new workspace" [ref=e113] [cursor=pointer]
+                - button "Cover image for My Workspace My Workspace 267 Songs · 29m ago" [ref=e121] [cursor=pointer]:
+                  - img "Cover image for My Workspace" [ref=e123]
+                  - generic [ref=e124]:
+                    - generic [ref=e125]: My Workspace
+                    - generic [ref=e127]: 267 Songs · 29m ago
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - 'button "Credits remaining: 1,020" [ref=e134]':
+              - generic [ref=e135]: 1.0k
+            - tablist "Create form mode" [ref=e142]:
+              - tab "Simple" [ref=e143] [cursor=pointer]
+              - tab "Advanced" [selected] [ref=e145]
+              - tab "Sounds" [ref=e149] [cursor=pointer]
+            - button "v5.5" [ref=e154] [cursor=pointer]
+          - generic [ref=e160]:
+            - generic [ref=e162]:
+              - button "Add audio - Browse, upload, or record audio" [ref=e164] [cursor=pointer]:
+                - generic [ref=e165]: Audio
+              - button "Add Voice" [ref=e169] [cursor=pointer]:
+                - generic [ref=e170]: Voice
+              - button "Add inspiration from a playlist" [ref=e174] [cursor=pointer]:
+                - generic [ref=e175]: Inspo
+            - generic [ref=e180]:
+              - button [expanded] [ref=e182] [cursor=pointer]
+              - generic [ref=e187]: This song will be instrumental, with no vocals or lyrics.
+            - generic [ref=e192]:
+              - generic [ref=e193]:
+                - button "Styles" [expanded] [ref=e194] [cursor=pointer]
+                - button "No saved styles" [disabled] [ref=e202]
+              - generic [ref=e210]:
+                - generic [ref=e211]:
+                  - textbox "motivational rap, western swing, alternative folk, atmospheric guitars, slow pop rock" [ref=e213]
+                  - generic: 0/1000
+                - generic [ref=e216]:
+                  - button "No saved styles" [disabled] [ref=e218]
+                  - button "Personalize style prompt to match your taste" [ref=e225] [cursor=pointer]
+                  - button "Refresh recommended styles" [ref=e232] [cursor=pointer]
+                  - 'button "Add style: motivational rap" [ref=e238] [cursor=pointer]':
+                    - generic [ref=e239]: motivational rap
+                  - 'button "Add style: western swing" [ref=e240] [cursor=pointer]':
+                    - generic [ref=e241]: western swing
+                  - 'button "Add style: alternative folk" [ref=e242] [cursor=pointer]':
+                    - generic [ref=e243]: alternative folk
+                  - 'button "Add style: atmospheric guitars" [ref=e244] [cursor=pointer]':
+                    - generic [ref=e245]: atmospheric guitars
+                  - 'button "Add style: slow pop rock" [ref=e246] [cursor=pointer]':
+                    - generic [ref=e247]: slow pop rock
+                  - 'button "Add style: dynamic tempo shifts" [ref=e248] [cursor=pointer]':
+                    - generic [ref=e249]: dynamic tempo shifts
+                  - 'button "Add style: melisma" [ref=e250] [cursor=pointer]':
+                    - generic [ref=e251]: melisma
+                  - 'button "Add style: alternative punk rock" [ref=e252] [cursor=pointer]':
+                    - generic [ref=e253]: alternative punk rock
+                  - 'button "Add style: balkan pop" [ref=e254] [cursor=pointer]':
+                    - generic [ref=e255]: balkan pop
+                  - 'button "Add style: strong drums" [ref=e256] [cursor=pointer]':
+                    - generic [ref=e257]: strong drums
+                  - 'button "Add style: upbeat pop rock" [ref=e258] [cursor=pointer]':
+                    - generic [ref=e259]: upbeat pop rock
+                  - 'button "Add style: saxophones" [ref=e260] [cursor=pointer]':
+                    - generic [ref=e261]: saxophones
+                  - 'button "Add style: r&b urban gospel" [ref=e262] [cursor=pointer]':
+                    - generic [ref=e263]: r&b urban gospel
+                  - 'button "Add style: moog synth" [ref=e264] [cursor=pointer]':
+                    - generic [ref=e265]: moog synth
+                  - 'button "Add style: minimal piano" [ref=e266] [cursor=pointer]':
+                    - generic [ref=e267]: minimal piano
+                  - 'button "Add style: female vocal" [ref=e268] [cursor=pointer]':
+                    - generic [ref=e269]: female vocal
+                  - 'button "Add style: percusión" [ref=e270] [cursor=pointer]':
+                    - generic [ref=e271]: percusión
+                  - 'button "Add style: circus music" [ref=e272] [cursor=pointer]':
+                    - generic [ref=e273]: circus music
+                  - 'button "Add style: melodic trance" [ref=e274] [cursor=pointer]':
+                    - generic [ref=e275]: melodic trance
+                  - 'button "Add style: techno pop" [ref=e276] [cursor=pointer]':
+                    - generic [ref=e277]: techno pop
+            - generic [ref=e280]:
+              - button "More Options" [ref=e282] [cursor=pointer]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Lyrics
+                    - generic:
+                      - radiogroup:
+                        - generic:
+                          - radio:
+                            - generic: Write
+                        - generic:
+                          - radio:
+                            - generic: Prompt
+                        - generic:
+                          - radio [checked]:
+                            - generic: Instrumental
+                  - generic:
+                    - generic:
+                      - textbox:
+                        - /placeholder: Exclude styles
+                  - generic:
+                    - generic: Weirdness
+                    - slider:
+                      - generic: Expected results
+                    - generic: 50%
+                  - generic:
+                    - generic: Style Influence
+                    - slider:
+                      - generic: Moderate
+                    - generic: 50%
+                  - generic:
+                    - generic: Duration
+                    - generic:
+                      - button:
+                        - generic: Custom
+                      - button:
+                        - generic: Auto
+            - generic [ref=e293]:
+              - textbox "Song Title (Optional)" [ref=e298]
+              - generic [ref=e299]:
+                - generic [ref=e300]: Save to...
+                - button "My Workspace" [ref=e304] [cursor=pointer]
+          - generic [ref=e307]:
+            - button "Clear all form inputs" [ref=e308] [cursor=pointer]
+            - button "Create song" [disabled] [ref=e313]:
+              - generic [ref=e314]: Create
+        - generic [ref=e323]:
+          - generic [ref=e325]:
+            - button "Workspaces" [ref=e326] [cursor=pointer]
+            - generic [ref=e331]: My Workspace
+          - generic [ref=e333]:
+            - textbox "Search clips" [ref=e337]:
+              - /placeholder: Search
+            - combobox "Filters (3)" [ref=e338] [cursor=pointer]
+            - textbox [ref=e346]: "[\"hideDisliked\",\"hideStems\",\"hideClipsFromEditMode\"]"
+            - combobox "Newest" [ref=e347] [cursor=pointer]
+            - textbox [ref=e355]: Newest
+            - 'combobox "View: List" [ref=e356] [cursor=pointer]':
+              - generic [ref=e357]: List
+            - textbox [ref=e364]: list
+            - generic [ref=e365]:
+              - button "Previous page" [disabled] [ref=e366]
+              - textbox "Current page number" [ref=e371]: "1"
+              - button "Next page" [ref=e372] [cursor=pointer]
+          - table [ref=e377]:
+            - rowgroup [ref=e380]:
+              - group "The Other Chair" [ref=e383]:
+                - generic [ref=e384]:
+                  - button "Select clip" [ref=e387] [cursor=pointer]
+                  - button "Play The Other Chair" [disabled] [ref=e392]:
+                    - img "The Other Chair artwork" [ref=e393]
+                  - generic [ref=e397]:
+                    - generic [ref=e399]:
+                      - generic [ref=e400]:
+                        - link "The Other Chair" [ref=e402] [cursor=pointer]:
+                          - /url: /song/480f750b-80f4-43e2-9425-07d71468cb5b
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e403] [cursor=pointer]
+                      - generic [ref=e405]: v5.5
+                    - generic [ref=e406]: english indie folk, one close-miked english folk singer with tight stacked self-harmony overdubs, walking electric bass not slap, dry brushed snare kit, no lead guitar, two-chair overdub mix, unhurried 84 BPM, ‑country twang, ‑bright pop-country, ‑R&B, ‑autotune, ‑trap drums, ‑cinematic strings, ‑choir, ‑EDM, ‑slap bass, ‑mixed-gender theatrical duet
+                    - generic [ref=e408]:
+                      - button "Like clip" [disabled] [ref=e409]
+                      - button "Dislike clip" [disabled] [ref=e414]
+                      - button "Share clip" [disabled] [ref=e419]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e426] [cursor=pointer]
+              - group "The Other Chair" [ref=e433]:
+                - generic [ref=e434]:
+                  - button "Select clip" [ref=e437] [cursor=pointer]
+                  - button "Play The Other Chair" [disabled] [ref=e442]:
+                    - img "The Other Chair artwork" [ref=e443]
+                  - generic [ref=e447]:
+                    - generic [ref=e449]:
+                      - generic [ref=e450]:
+                        - link "The Other Chair" [ref=e452] [cursor=pointer]:
+                          - /url: /song/b1b8b997-c430-49b2-b218-79d67276d547
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e453] [cursor=pointer]
+                      - generic [ref=e455]: v5.5
+                    - generic [ref=e456]: english indie folk, one close-miked english folk singer with tight stacked self-harmony overdubs, walking electric bass not slap, dry brushed snare kit, no lead guitar, two-chair overdub mix, unhurried 84 BPM, ‑country twang, ‑bright pop-country, ‑R&B, ‑autotune, ‑trap drums, ‑cinematic strings, ‑choir, ‑EDM, ‑slap bass, ‑mixed-gender theatrical duet
+                    - generic [ref=e458]:
+                      - button "Like clip" [disabled] [ref=e459]
+                      - button "Dislike clip" [disabled] [ref=e464]
+                      - button "Share clip" [disabled] [ref=e469]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e476] [cursor=pointer]
+              - group "Two Chairs" [ref=e484]:
+                - generic [ref=e485]:
+                  - button "Select clip" [ref=e488] [cursor=pointer]
+                  - button "Play Two Chairs" [ref=e493] [cursor=pointer]:
+                    - img "Two Chairs artwork" [ref=e494]
+                    - generic: 2:04
+                  - generic [ref=e499]:
+                    - generic [ref=e501]:
+                      - generic [ref=e502]:
+                        - link "Two Chairs" [ref=e504] [cursor=pointer]:
+                          - /url: /song/6562e0fe-dd9c-4b6c-86b3-03d79a03d93a
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e505] [cursor=pointer]
+                      - generic [ref=e507]: v5.5
+                    - generic [ref=e508]:
+                      - generic [ref=e509]: english indie folk, close-miked mixed duet sitting across a small table, stacked close-harmony then split thirds, walking upright bass in front of the mix, dry brushed snare kit, acoustic guitar stays in the pocket not the lead, small dry room, unhurried 88 BPM, ‑country twang, ‑bright pop-country, ‑R&B, ‑autotune, ‑trap drums, ‑cinematic strings, ‑choir, ‑EDM, ‑solo singer-songwriter guitar-only, ‑kitchen hush with no drums
+                      - button "Edit song details" [ref=e510] [cursor=pointer]
+                    - generic [ref=e515]:
+                      - button "Like clip" [ref=e516] [cursor=pointer]
+                      - button "Dislike clip" [ref=e521] [cursor=pointer]
+                      - button "Share clip" [ref=e526] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e533] [cursor=pointer]
+              - group "Two Chairs" [ref=e541]:
+                - generic [ref=e542]:
+                  - button "Select clip" [ref=e545] [cursor=pointer]
+                  - button "Play Two Chairs" [ref=e550] [cursor=pointer]:
+                    - img "Two Chairs artwork" [ref=e551]
+                    - generic: 2:01
+                  - generic [ref=e556]:
+                    - generic [ref=e558]:
+                      - generic [ref=e559]:
+                        - link "Two Chairs" [ref=e561] [cursor=pointer]:
+                          - /url: /song/0954a44a-e980-4276-b7d8-e27a551003bd
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e562] [cursor=pointer]
+                      - generic [ref=e564]: v5.5
+                    - generic [ref=e565]:
+                      - generic [ref=e566]: english indie folk, close-miked mixed duet sitting across a small table, stacked close-harmony then split thirds, walking upright bass in front of the mix, dry brushed snare kit, acoustic guitar stays in the pocket not the lead, small dry room, unhurried 88 BPM, ‑country twang, ‑bright pop-country, ‑R&B, ‑autotune, ‑trap drums, ‑cinematic strings, ‑choir, ‑EDM, ‑solo singer-songwriter guitar-only, ‑kitchen hush with no drums
+                      - button "Edit song details" [ref=e567] [cursor=pointer]
+                    - generic [ref=e572]:
+                      - button "Like clip" [ref=e573] [cursor=pointer]
+                      - button "Dislike clip" [ref=e578] [cursor=pointer]
+                      - button "Share clip" [ref=e583] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e590] [cursor=pointer]
+              - group "Unused Hall" [ref=e598]:
+                - generic [ref=e599]:
+                  - button "Select clip" [ref=e602] [cursor=pointer]
+                  - button "Play Unused Hall" [ref=e607] [cursor=pointer]:
+                    - img "Unused Hall artwork" [ref=e608]
+                    - generic: 1:21
+                  - generic [ref=e613]:
+                    - generic [ref=e615]:
+                      - generic [ref=e616]:
+                        - link "Unused Hall" [ref=e618] [cursor=pointer]:
+                          - /url: /song/5f8944e3-ea4b-4930-bcad-4b56009965e3
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e619] [cursor=pointer]
+                      - generic [ref=e621]: v5.5
+                    - generic [ref=e622]:
+                      - generic [ref=e623]: light dry minimal ambient game BGM at 79 BPM, wry slightly-wrong unused farewell-hall, drumless patient felt furniture-piano with moderate space between notes, empty unused-ceremony-room with leftover corporate air, wood-box body resonance, stopped-organ idle air as unused texture not a hymn, dry unused-wood-hall mix, loop around two minutes ten, ‑drums and percussion, ‑sad strings, ‑choir hymn gospel dirge requiem, ‑cinematic trailer swell, ‑lounge jazz
+                      - button "Edit song details" [ref=e624] [cursor=pointer]
+                    - generic [ref=e629]:
+                      - button "Like clip" [ref=e630] [cursor=pointer]
+                      - button "Dislike clip" [ref=e635] [cursor=pointer]
+                      - button "Share clip" [ref=e640] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e647] [cursor=pointer]
+              - group "Unused Hall" [ref=e655]:
+                - generic [ref=e656]:
+                  - button "Select clip" [ref=e659] [cursor=pointer]
+                  - button "Play Unused Hall" [ref=e664] [cursor=pointer]:
+                    - img "Unused Hall artwork" [ref=e665]
+                    - generic: 1:32
+                  - generic [ref=e670]:
+                    - generic [ref=e672]:
+                      - generic [ref=e673]:
+                        - link "Unused Hall" [ref=e675] [cursor=pointer]:
+                          - /url: /song/4ec051a8-d6c4-49fb-8386-f904fa0e0515
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e676] [cursor=pointer]
+                      - generic [ref=e678]: v5.5
+                    - generic [ref=e679]:
+                      - generic [ref=e680]: light dry minimal ambient game BGM at 79 BPM, wry slightly-wrong unused farewell-hall, drumless patient felt furniture-piano with moderate space between notes, empty unused-ceremony-room with leftover corporate air, wood-box body resonance, stopped-organ idle air as unused texture not a hymn, dry unused-wood-hall mix, loop around two minutes ten, ‑drums and percussion, ‑sad strings, ‑choir hymn gospel dirge requiem, ‑cinematic trailer swell, ‑lounge jazz
+                      - button "Edit song details" [ref=e681] [cursor=pointer]
+                    - generic [ref=e686]:
+                      - button "Like clip" [ref=e687] [cursor=pointer]
+                      - button "Dislike clip" [ref=e692] [cursor=pointer]
+                      - button "Share clip" [ref=e697] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e704] [cursor=pointer]
+              - group "Standby Shaft" [ref=e712]:
+                - generic [ref=e713]:
+                  - button "Select clip" [ref=e716] [cursor=pointer]
+                  - button "Play Standby Shaft" [ref=e721] [cursor=pointer]:
+                    - img "Standby Shaft artwork" [ref=e722]
+                    - generic: 3:00
+                  - generic [ref=e727]:
+                    - generic [ref=e729]:
+                      - generic [ref=e730]:
+                        - link "Standby Shaft" [ref=e732] [cursor=pointer]:
+                          - /url: /song/d897eb47-e801-40b3-85b8-7e1a1f22c364
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e733] [cursor=pointer]
+                      - generic [ref=e735]: v5.5
+                    - generic [ref=e736]:
+                      - generic [ref=e737]: instrumental ambient, unpulsed fluorescent-standby operational tension, drumless dry mid pad-and-air bed, mid-high fluorescent air occupying the full mix body with thin mid-only weight, continuous even-level loopable bed with sustained tension throughout, almost no melody, even unbroken humid unfinished elevator-shaft air with overlay headroom, static unbroken density throughout, no sub-bass weight, no low rumble, ‑sub-bass rumble, ‑horror jump-scare haunted, ‑drums percussion kick, ‑ostinato pulse drip-clock
+                      - button "Edit song details" [ref=e738] [cursor=pointer]
+                    - generic [ref=e743]:
+                      - button "Like clip" [ref=e744] [cursor=pointer]
+                      - button "Dislike clip" [ref=e749] [cursor=pointer]
+                      - button "Share clip" [ref=e754] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e761] [cursor=pointer]
+              - group "Standby Shaft" [ref=e769]:
+                - generic [ref=e770]:
+                  - button "Select clip" [ref=e773] [cursor=pointer]
+                  - button "Play Standby Shaft" [ref=e778] [cursor=pointer]:
+                    - img "Standby Shaft artwork" [ref=e779]
+                    - generic: 3:00
+                  - generic [ref=e784]:
+                    - generic [ref=e786]:
+                      - generic [ref=e787]:
+                        - link "Standby Shaft" [ref=e789] [cursor=pointer]:
+                          - /url: /song/e5e77cee-c56c-4536-a2f6-527d5a043b3e
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e790] [cursor=pointer]
+                      - generic [ref=e792]: v5.5
+                    - generic [ref=e793]:
+                      - generic [ref=e794]: instrumental ambient, unpulsed fluorescent-standby operational tension, drumless dry mid pad-and-air bed, mid-high fluorescent air occupying the full mix body with thin mid-only weight, continuous even-level loopable bed with sustained tension throughout, almost no melody, even unbroken humid unfinished elevator-shaft air with overlay headroom, static unbroken density throughout, no sub-bass weight, no low rumble, ‑sub-bass rumble, ‑horror jump-scare haunted, ‑drums percussion kick, ‑ostinato pulse drip-clock
+                      - button "Edit song details" [ref=e795] [cursor=pointer]
+                    - generic [ref=e800]:
+                      - button "Like clip" [ref=e801] [cursor=pointer]
+                      - button "Dislike clip" [ref=e806] [cursor=pointer]
+                      - button "Share clip" [ref=e811] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e818] [cursor=pointer]
+              - group "Unused Hall" [ref=e826]:
+                - generic [ref=e827]:
+                  - button "Select clip" [ref=e830] [cursor=pointer]
+                  - button "Play Unused Hall" [ref=e835] [cursor=pointer]:
+                    - img "Unused Hall artwork" [ref=e836]
+                    - generic: 2:08
+                  - generic [ref=e841]:
+                    - generic [ref=e843]:
+                      - generic [ref=e844]:
+                        - link "Unused Hall" [ref=e846] [cursor=pointer]:
+                          - /url: /song/fe28463e-1bf2-47fc-a08a-addb3e82e001
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e847] [cursor=pointer]
+                      - generic [ref=e849]: v5.5
+                    - generic [ref=e850]:
+                      - generic [ref=e851]: slow unhurried light dry minimal ambient game BGM at 65 BPM, wry slightly-wrong unused farewell-hall, drumless patient felt furniture-piano with unhurried sparse attacks and more space between notes, empty unused-ceremony-room with leftover corporate air, wood-box body resonance, stopped-organ idle air as unused texture not a hymn, dry unused-wood-hall mix, loop around two minutes ten, ‑drums and percussion, ‑sad strings, ‑choir hymn gospel dirge requiem, ‑cinematic trailer swell, ‑lounge jazz
+                      - button "Edit song details" [ref=e852] [cursor=pointer]
+                    - generic [ref=e857]:
+                      - button "Like clip" [ref=e858] [cursor=pointer]
+                      - button "Dislike clip" [ref=e863] [cursor=pointer]
+                      - button "Share clip" [ref=e868] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e875] [cursor=pointer]
+              - group "Unused Hall" [ref=e883]:
+                - generic [ref=e884]:
+                  - button "Select clip" [ref=e887] [cursor=pointer]
+                  - button "Play Unused Hall" [ref=e892] [cursor=pointer]:
+                    - img "Unused Hall artwork" [ref=e893]
+                    - generic: 2:09
+                  - generic [ref=e898]:
+                    - generic [ref=e900]:
+                      - generic [ref=e901]:
+                        - link "Unused Hall" [ref=e903] [cursor=pointer]:
+                          - /url: /song/260b2485-8bcb-402a-b4e5-2b1be024ea93
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e904] [cursor=pointer]
+                      - generic [ref=e906]: v5.5
+                    - generic [ref=e907]:
+                      - generic [ref=e908]: slow unhurried light dry minimal ambient game BGM at 65 BPM, wry slightly-wrong unused farewell-hall, drumless patient felt furniture-piano with unhurried sparse attacks and more space between notes, empty unused-ceremony-room with leftover corporate air, wood-box body resonance, stopped-organ idle air as unused texture not a hymn, dry unused-wood-hall mix, loop around two minutes ten, ‑drums and percussion, ‑sad strings, ‑choir hymn gospel dirge requiem, ‑cinematic trailer swell, ‑lounge jazz
+                      - button "Edit song details" [ref=e909] [cursor=pointer]
+                    - generic [ref=e914]:
+                      - button "Like clip" [ref=e915] [cursor=pointer]
+                      - button "Dislike clip" [ref=e920] [cursor=pointer]
+                      - button "Share clip" [ref=e925] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e932] [cursor=pointer]
+              - group "Standby Shaft" [ref=e940]:
+                - generic [ref=e941]:
+                  - button "Select clip" [ref=e944] [cursor=pointer]
+                  - button "Play Standby Shaft" [ref=e949] [cursor=pointer]:
+                    - img "Standby Shaft artwork" [ref=e950]
+                    - generic: 2:08
+                  - generic [ref=e955]:
+                    - generic [ref=e957]:
+                      - generic [ref=e958]:
+                        - link "Standby Shaft" [ref=e960] [cursor=pointer]:
+                          - /url: /song/e443f246-abd0-4d62-828c-b4835404c5e5
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e961] [cursor=pointer]
+                      - generic [ref=e963]: v5.5
+                    - generic [ref=e964]:
+                      - generic [ref=e965]: instrumental ambient, continuous even-level loopable bed with sustained tension throughout, drumless pad-and-air bed, fluorescent-standby operational tension, felt-piano as damp indoor furniture with almost no melody, constant distant wet-concrete drip as shaft texture, even humid unfinished elevator-shaft air with overlay headroom, static unbroken density throughout, ‑drums percussion kick snare, ‑horror jump-scare haunted, ‑cheerful major-key bounce, ‑sad-strings requiem hero-theme
+                      - button "Edit song details" [ref=e966] [cursor=pointer]
+                    - generic [ref=e971]:
+                      - button "Like clip" [ref=e972] [cursor=pointer]
+                      - button "Dislike clip" [ref=e977] [cursor=pointer]
+                      - button "Share clip" [ref=e982] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e989] [cursor=pointer]
+              - group "Standby Shaft" [ref=e997]:
+                - generic [ref=e998]:
+                  - button "Select clip" [ref=e1001] [cursor=pointer]
+                  - button "Play Standby Shaft" [ref=e1006] [cursor=pointer]:
+                    - img "Standby Shaft artwork" [ref=e1007]
+                    - generic: 2:09
+                  - generic [ref=e1012]:
+                    - generic [ref=e1014]:
+                      - generic [ref=e1015]:
+                        - link "Standby Shaft" [ref=e1017] [cursor=pointer]:
+                          - /url: /song/2c2bfeea-e145-465a-96e7-f27ba147689d
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e1018] [cursor=pointer]
+                      - generic [ref=e1020]: v5.5
+                    - generic [ref=e1021]:
+                      - generic [ref=e1022]: instrumental ambient, continuous even-level loopable bed with sustained tension throughout, drumless pad-and-air bed, fluorescent-standby operational tension, felt-piano as damp indoor furniture with almost no melody, constant distant wet-concrete drip as shaft texture, even humid unfinished elevator-shaft air with overlay headroom, static unbroken density throughout, ‑drums percussion kick snare, ‑horror jump-scare haunted, ‑cheerful major-key bounce, ‑sad-strings requiem hero-theme
+                      - button "Edit song details" [ref=e1023] [cursor=pointer]
+                    - generic [ref=e1028]:
+                      - button "Like clip" [ref=e1029] [cursor=pointer]
+                      - button "Dislike clip" [ref=e1034] [cursor=pointer]
+                      - button "Share clip" [ref=e1039] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e1046] [cursor=pointer]
+              - group "Unused Hall" [ref=e1054]:
+                - generic [ref=e1055]:
+                  - button "Select clip" [ref=e1058] [cursor=pointer]
+                  - button "Play Unused Hall" [ref=e1063] [cursor=pointer]:
+                    - img "Unused Hall artwork" [ref=e1064]
+                    - generic: 3:00
+                  - generic [ref=e1069]:
+                    - generic [ref=e1071]:
+                      - generic [ref=e1072]:
+                        - link "Unused Hall" [ref=e1074] [cursor=pointer]:
+                          - /url: /song/e6674db6-6751-4995-8929-031bc55aa70e
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e1075] [cursor=pointer]
+                      - generic [ref=e1077]: v5.5
+                    - generic [ref=e1078]:
+                      - generic [ref=e1079]: light dry minimal ambient game BGM, unused farewell-hall loop bed, wry slightly-wrong empty unused-ceremony-room with leftover corporate air, drumless off-kilter felt furniture-piano with too much room air, wood-box body resonance, stopped-organ idle air as unused texture not a hymn, dry unused-wood-hall mix, unmetered loop around two minutes ten, ‑drums and percussion, ‑sad strings, ‑choir hymn gospel, ‑cinematic trailer swell, ‑lounge jazz
+                      - button "Edit song details" [ref=e1080] [cursor=pointer]
+                    - generic [ref=e1085]:
+                      - button "Like clip" [ref=e1086] [cursor=pointer]
+                      - button "Dislike clip" [ref=e1091] [cursor=pointer]
+                      - button "Share clip" [ref=e1096] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e1103] [cursor=pointer]
+              - group "Unused Hall" [ref=e1111]:
+                - generic [ref=e1112]:
+                  - button "Select clip" [ref=e1115] [cursor=pointer]
+                  - button "Play Unused Hall" [ref=e1120] [cursor=pointer]:
+                    - img "Unused Hall artwork" [ref=e1121]
+                    - generic: 1:36
+                  - generic [ref=e1126]:
+                    - generic [ref=e1128]:
+                      - generic [ref=e1129]:
+                        - link "Unused Hall" [ref=e1131] [cursor=pointer]:
+                          - /url: /song/38fd5c4e-bc1b-46db-b65f-39e3336ed549
+                        - button "Edit title":
+                          - img:
+                            - generic [ref=e1132] [cursor=pointer]
+                      - generic [ref=e1134]: v5.5
+                    - generic [ref=e1135]:
+                      - generic [ref=e1136]: light dry minimal ambient game BGM, unused farewell-hall loop bed, wry slightly-wrong empty unused-ceremony-room with leftover corporate air, drumless off-kilter felt furniture-piano with too much room air, wood-box body resonance, stopped-organ idle air as unused texture not a hymn, dry unused-wood-hall mix, unmetered loop around two minutes ten, ‑drums and percussion, ‑sad strings, ‑choir hymn gospel, ‑cinematic trailer swell, ‑lounge jazz
+                      - button "Edit song details" [ref=e1137] [cursor=pointer]
+                    - generic [ref=e1142]:
+                      - button "Like clip" [ref=e1143] [cursor=pointer]
+                      - button "Dislike clip" [ref=e1148] [cursor=pointer]
+                      - button "Share clip" [ref=e1153] [cursor=pointer]
+                      - generic:
+                        - button "Publish clip":
+                          - generic: Publish
+                - button "More options" [ref=e1160] [cursor=pointer]
+              - group "Untitled" [ref=e1167]
+              - group "Untitled" [ref=e1170]
+              - group "Untitled" [ref=e1173]
+              - group "Untitled" [ref=e1176]
+              - group "Untitled" [ref=e1179]
+              - group "Untitled" [ref=e1182]
+    - generic [ref=e1188]:
+      - generic [ref=e1191]:
+        - generic [ref=e1192]:
+          - 'button "Playbar: Toggle shuffle button" [ref=e1193] [cursor=pointer]'
+          - 'button "Playbar: Previous Song button" [disabled] [ref=e1198]'
+          - 'button "Playbar: Play button" [disabled] [ref=e1203]'
+          - 'button "Playbar: Next Song button" [disabled] [ref=e1208]'
+          - 'button "Playbar: Toggle repeat button" [ref=e1213] [cursor=pointer]'
+        - generic [ref=e1219]:
+          - generic [ref=e1220]: 0:00
+          - slider "Playback progress" [disabled] [ref=e1224]: "0"
+          - generic [ref=e1225]: "--:--"
+      - 'button "Playbar: Volume Slider" [ref=e1228] [cursor=pointer]'
+  - alert [ref=e1235]
+  - generic:
+    - region "Bottom notifications"
+  - generic:
+    - region "Top notifications"
+  - generic:
+    - region "Bottom edge notifications"

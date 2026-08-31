@@ -1,0 +1,20 @@
+{
+  "id": "p010",
+  "title": "Fridge Light",
+  "batch": "71eebcd3-286f-474e-a3b6-4dc2d243353e",
+  "clips": [
+    {
+      "id": "28409a88-1331-4a85-92da-7d0990e11e1f",
+      "title": "Fridge Light",
+      "status": "submitted"
+    },
+    {
+      "id": "220c4546-0c6e-465e-addf-37a5e7f12c82",
+      "title": "Fridge Light",
+      "status": "submitted"
+    }
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 720",
+  "url": "https://suno.com/create?wid=default"
+}
