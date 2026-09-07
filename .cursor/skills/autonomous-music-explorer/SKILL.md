@@ -1,6 +1,7 @@
 ---
 name: autonomous-music-explorer
 description: Use when the user explicitly says 去探索, 自由创作, explore freely, autonomous music exploration, or @mentions this skill, and has not given a creative brief. Do not use when they already gave genre, lyrics, title, a clip id, or are filling a Suno Create form.
+disable-model-invocation: true
 ---
 
 # Autonomous Music Explorer

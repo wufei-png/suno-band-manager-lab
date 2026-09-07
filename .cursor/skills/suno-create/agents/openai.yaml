@@ -1,7 +1,7 @@
 interface:
-  display_name: "Improve Code Comments"
-  short_description: "Audit and improve code comments only"
-  default_prompt: "Use $improve-code-comments to audit comments before making focused comment-only improvements."
+  display_name: "Suno Create"
+  short_description: "Submit one authorized Suno Create"
+  default_prompt: "Use suno-create only for an explicitly authorized Suno Create."
 
 policy:
   allow_implicit_invocation: false
