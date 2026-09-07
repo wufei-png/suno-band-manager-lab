@@ -1,0 +1,27 @@
+{
+  "id": "p005",
+  "identity": "C-short-hook",
+  "title": "未完一折 C1",
+  "hypothesis": "C shorter harder hook: punchy chorus-only drums, tight guzheng ostinato, hard-landing hook then rest, 3:25",
+  "batch": "be571d54-9441-4db1-94c8-efe2334d3146",
+  "clips": [
+    {
+      "id": "3199fa0e-d77f-4563-aa23-d611a4f6de2b",
+      "title": "未完一折 C1",
+      "status": "submitted"
+    },
+    {
+      "id": "c587c659-b403-405a-ae9f-cd9b104d0575",
+      "title": "未完一折 C1",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "3199fa0e-d77f-4563-aa23-d611a4f6de2b",
+    "c587c659-b403-405a-ae9f-cd9b104d0575"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,780",
+  "url": "https://suno.com/create?wid=default&run=G1",
+  "transport": "playwright-cdp-page"
+}

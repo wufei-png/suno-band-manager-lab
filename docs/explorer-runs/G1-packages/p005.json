@@ -1,0 +1,16 @@
+{
+  "run": "G1",
+  "id": "p005",
+  "identity": "C-short-hook",
+  "hypothesis": "C shorter harder hook: punchy chorus-only drums, tight guzheng ostinato, hard-landing hook then rest, 3:25",
+  "title": "未完一折 C1",
+  "vocal": "Female",
+  "lyrics_file": "lyrics.txt",
+  "style_file": "style-C.txt",
+  "exclude_file": "exclude-C.txt",
+  "duration": "3:25",
+  "weirdness": 54,
+  "style_influence": 80,
+  "audio_influence": 25,
+  "try_compass_audio": false
+}

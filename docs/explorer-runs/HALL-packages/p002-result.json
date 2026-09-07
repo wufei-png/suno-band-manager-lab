@@ -1,0 +1,29 @@
+{
+  "id": "p002",
+  "identity": "organ-hop-fusion-en",
+  "title": "Don't Call That Name",
+  "batch": "ea2c2b87-26c6-4f08-8e09-bac01bce32af",
+  "clips": [
+    {
+      "id": "53f3ce16-9090-432f-a1df-2d02696625ce",
+      "title": "Don't Call That Name",
+      "status": "submitted"
+    },
+    {
+      "id": "837a43bb-dbe9-49a5-979d-86b1b325014b",
+      "title": "Don't Call That Name",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "53f3ce16-9090-432f-a1df-2d02696625ce",
+    "837a43bb-dbe9-49a5-979d-86b1b325014b"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,760",
+  "weirdness": "64",
+  "style_influence": "76",
+  "duration": "4:05",
+  "url": "https://suno.com/create?wid=default&run=HALL",
+  "transport": "playwright-cdp-page"
+}

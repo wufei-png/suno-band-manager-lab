@@ -1,0 +1,16 @@
+{
+  "run": "G1",
+  "id": "p002",
+  "identity": "A-near-compass",
+  "hypothesis": "A second roll, same package as A1",
+  "title": "未完一折 A2",
+  "vocal": "Female",
+  "lyrics_file": "lyrics.txt",
+  "style_file": "style-A.txt",
+  "exclude_file": "exclude-A.txt",
+  "duration": "3:35",
+  "weirdness": 58,
+  "style_influence": 78,
+  "audio_influence": 25,
+  "try_compass_audio": false
+}

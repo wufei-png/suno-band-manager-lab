@@ -1,0 +1,27 @@
+{
+  "id": "p004",
+  "identity": "B-empty-theater",
+  "title": "未完一折 B2",
+  "hypothesis": "B second roll, same package as B1",
+  "batch": "9b2c09ed-035a-432e-9408-1a011799f9df",
+  "clips": [
+    {
+      "id": "766b9b6a-957d-498b-96e2-b47bf575d283",
+      "title": "未完一折 B2",
+      "status": "submitted"
+    },
+    {
+      "id": "eb1e87ff-100b-4358-9b5b-82b906994a5c",
+      "title": "未完一折 B2",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "766b9b6a-957d-498b-96e2-b47bf575d283",
+    "eb1e87ff-100b-4358-9b5b-82b906994a5c"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,790",
+  "url": "https://suno.com/create?wid=default&run=G1",
+  "transport": "playwright-cdp-page"
+}

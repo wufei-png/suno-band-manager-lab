@@ -1,0 +1,27 @@
+{
+  "id": "p003",
+  "identity": "B-empty-theater",
+  "title": "未完一折 B1",
+  "hypothesis": "B more space: sparse dry mix, delayed dizi, almost no drums until late thin chorus pulse, 3:35",
+  "batch": "5515a3e9-b752-411d-aa4d-51a587ea6405",
+  "clips": [
+    {
+      "id": "0f9ce3a6-3281-49fc-a8e1-c379db58c72f",
+      "title": "未完一折 B1",
+      "status": "submitted"
+    },
+    {
+      "id": "6d50fa46-250a-4082-a2bc-266cc7213f52",
+      "title": "未完一折 B1",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "0f9ce3a6-3281-49fc-a8e1-c379db58c72f",
+    "6d50fa46-250a-4082-a2bc-266cc7213f52"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,800",
+  "url": "https://suno.com/create?wid=default&run=G1",
+  "transport": "playwright-cdp-page"
+}

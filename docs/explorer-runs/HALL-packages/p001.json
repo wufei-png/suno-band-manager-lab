@@ -1,0 +1,17 @@
+{
+  "run": "HALL",
+  "id": "p001",
+  "identity": "organ-hop-fusion",
+  "hypothesis": "管风琴+无词圣咏空间+国语唱/说+89 BPM hip-hop 脉搏；Custom 4:05；W64 SI76 Male；先试 Inspo AI22",
+  "title": "不叫那名字",
+  "vocal": "Male",
+  "lyrics_file": "lyrics.txt",
+  "style_file": "style.txt",
+  "exclude_file": "exclude.txt",
+  "duration": "4:05",
+  "weirdness": 64,
+  "style_influence": 76,
+  "audio_influence": 22,
+  "try_compass_audio": true,
+  "compass_audio": "/Users/wufei2/Music/ai_music-reference-corpus/media/186014/source.m4a"
+}

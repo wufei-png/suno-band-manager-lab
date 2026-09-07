@@ -1,0 +1,16 @@
+{
+  "run": "G1",
+  "id": "p003",
+  "identity": "B-empty-theater",
+  "hypothesis": "B more space: sparse dry mix, delayed dizi, almost no drums until late thin chorus pulse, 3:35",
+  "title": "未完一折 B1",
+  "vocal": "Female",
+  "lyrics_file": "lyrics.txt",
+  "style_file": "style-B.txt",
+  "exclude_file": "exclude-B.txt",
+  "duration": "3:35",
+  "weirdness": 68,
+  "style_influence": 74,
+  "audio_influence": 25,
+  "try_compass_audio": false
+}

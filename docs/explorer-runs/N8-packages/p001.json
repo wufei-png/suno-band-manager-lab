@@ -1,0 +1,17 @@
+{
+  "run": "N8",
+  "id": "p001",
+  "identity": "cctv-noir-duet",
+  "hypothesis": "男密说唱+女声短副歌；夜班监控新案；Custom 3:52；W63 SI78 Male；先试 Inspo AI22，拦住则纯提示词",
+  "title": "第八秒",
+  "vocal": "Male",
+  "lyrics_file": "lyrics.txt",
+  "style_file": "style.txt",
+  "exclude_file": "exclude.txt",
+  "duration": "3:52",
+  "weirdness": 63,
+  "style_influence": 78,
+  "audio_influence": 22,
+  "try_compass_audio": true,
+  "compass_audio": "/Users/wufei2/Music/ai_music-reference-corpus/media/bilibili/BV1YP4y1p78Q/source.m4a"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "p001",
+  "identity": "cctv-noir-duet",
+  "title": "第八秒",
+  "hypothesis": "男密说唱+女声短副歌；夜班监控新案；Custom 3:52；W63 SI78 Male；先试 Inspo AI22，拦住则纯提示词",
+  "batch": "2ec9cce3-f8fd-4e4b-844e-9ff1b678e7e9",
+  "clips": [
+    {
+      "id": "25f38d44-4769-410b-82bc-924f03e475f4",
+      "title": "第八秒",
+      "status": "submitted"
+    },
+    {
+      "id": "87989abc-cbc9-45cf-b2b5-173513669ec6",
+      "title": "第八秒",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "25f38d44-4769-410b-82bc-924f03e475f4",
+    "87989abc-cbc9-45cf-b2b5-173513669ec6"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,750",
+  "url": "https://suno.com/create?wid=default&run=N8",
+  "transport": "playwright-cli+cdp",
+  "compass": {
+    "mode": "hung-cancelled",
+    "st": {
+      "existing": false,
+      "uploading": false,
+      "hasInspo": true,
+      "hasCover": false,
+      "condition": null,
+      "toast": [
+        "This audio matches an existing recordingOur system matched this upload to a known recording. If you own the rights, please contact support@suno.com."
+      ]
+    }
+  },
+  "audio": null,
+  "sliders": {
+    "weirdness": "63",
+    "style_influence": "78",
+    "duration": "3:52"
+  }
+}

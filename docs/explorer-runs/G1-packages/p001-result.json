@@ -1,0 +1,27 @@
+{
+  "id": "p001",
+  "identity": "A-near-compass",
+  "title": "未完一折 A1",
+  "hypothesis": "A near compass: 国风流行 ballad, guzheng+dizi, halftime verses, chorus drum lift, light traditional diction on peaks, 3:35",
+  "batch": "4119de53-504f-4d67-8ebc-27bcfdc252e2",
+  "clips": [
+    {
+      "id": "84aff6d0-6076-45c3-9c80-00820475a9df",
+      "title": "未完一折 A1",
+      "status": "submitted"
+    },
+    {
+      "id": "9edc2fdb-a0d5-491f-b94a-15284f42c1dd",
+      "title": "未完一折 A1",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "84aff6d0-6076-45c3-9c80-00820475a9df",
+    "9edc2fdb-a0d5-491f-b94a-15284f42c1dd"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,820",
+  "url": "https://suno.com/create?wid=default&run=G1",
+  "transport": "playwright-cdp-page"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "p001",
+  "identity": "organ-hop-fusion",
+  "title": "不叫那名字",
+  "hypothesis": "管风琴+无词圣咏空间+国语唱/说+89 BPM hip-hop 脉搏；Custom 4:05；W64 SI76 Male；先试 Inspo AI22",
+  "batch": "825e5d21-bc03-4681-bb2d-735b32363e55",
+  "clips": [
+    {
+      "id": "0c580e11-ad19-4ff6-9a00-6835871b5111",
+      "title": "不叫那名字",
+      "status": "submitted"
+    },
+    {
+      "id": "2d9a11e0-ac8b-4fe5-a48d-0c4961986b82",
+      "title": "不叫那名字",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "0c580e11-ad19-4ff6-9a00-6835871b5111",
+    "2d9a11e0-ac8b-4fe5-a48d-0c4961986b82"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,770",
+  "url": "https://suno.com/create?wid=default&run=HALL",
+  "transport": "playwright-cdp-page"
+}

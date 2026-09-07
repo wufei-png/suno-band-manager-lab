@@ -1,0 +1,27 @@
+{
+  "id": "p002",
+  "identity": "A-near-compass",
+  "title": "未完一折 A2",
+  "hypothesis": "A second roll, same package as A1",
+  "batch": "eefb7ecf-856f-4e77-b7bc-9f64cad919f1",
+  "clips": [
+    {
+      "id": "90e09676-e5a4-4a43-8879-e92166f12a31",
+      "title": "未完一折 A2",
+      "status": "submitted"
+    },
+    {
+      "id": "96024e87-0ad4-4d8f-85dd-a742d4495edf",
+      "title": "未完一折 A2",
+      "status": "submitted"
+    }
+  ],
+  "clip_ids": [
+    "90e09676-e5a4-4a43-8879-e92166f12a31",
+    "96024e87-0ad4-4d8f-85dd-a742d4495edf"
+  ],
+  "status": 200,
+  "creditsBefore": "Credits remaining: 9,810",
+  "url": "https://suno.com/create?wid=default&run=G1",
+  "transport": "playwright-cdp-page"
+}

@@ -1,0 +1,16 @@
+{
+  "run": "G1",
+  "id": "p001",
+  "identity": "A-near-compass",
+  "hypothesis": "A near compass: 国风流行 ballad, guzheng+dizi, halftime verses, chorus drum lift, light traditional diction on peaks, 3:35",
+  "title": "未完一折 A1",
+  "vocal": "Female",
+  "lyrics_file": "lyrics.txt",
+  "style_file": "style-A.txt",
+  "exclude_file": "exclude-A.txt",
+  "duration": "3:35",
+  "weirdness": 58,
+  "style_influence": 78,
+  "audio_influence": 25,
+  "try_compass_audio": true
+}

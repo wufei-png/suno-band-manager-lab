@@ -1,0 +1,65 @@
+{
+  "lane": "end-credits",
+  "compass": {
+    "path": "/Users/wufei2/Music/ai_music-reference-corpus/media/2661826481/source.mp3",
+    "netease_id": 2661826481,
+    "title": "剧终（The End）",
+    "artist": "Blackly",
+    "sha256": "df20197530b6ac35f8ce7395f3e26069163d58d781b9a0e2d27e12640b2ad821"
+  },
+  "shared": {
+    "model": "v5.5",
+    "instrumental": true,
+    "duration": "3:30",
+    "durationSeconds": 210,
+    "audioInfluence": 25,
+    "operation": "Create + Inspo, not Cover"
+  },
+  "songs": [
+    {
+      "code": "ec1-last-frame",
+      "title": "Last Frame",
+      "style": "dark synth-led electronic instrumental, last-scene end-credits atmosphere, midtempo four-on-the-floor driving pulse, bass-forward wall with dense layered mids, repeating synth-lead motif hook, full-body then thinner-mids breakdown then bigger return then abrupt last-frame cutoff, length about 3:30, dynamic shifts then hard stop not fade, no vocals, no humming, no trailer brass, no lounge solo piano",
+      "exclude": "vocals and humming, trailer brass, lounge solo piano",
+      "weirdness": 56,
+      "styleInfluence": 76,
+      "ending": "abrupt cutoff"
+    },
+    {
+      "code": "ec2-house-lights",
+      "title": "House Lights",
+      "style": "instrumental piano-led downtempo electronic, last-scene afterglow as the lights come up, close-mic four-to-six-note piano motif in front as the hook, restrained 112 BPM kick-sub pulse under the piano, sparse piano then pulse enters then fuller return then fade to empty, dry intimate mix with slow build then fade, no vocals",
+      "exclude": "vocals and humming, cello lead, trailer brass",
+      "weirdness": 65,
+      "styleInfluence": 75,
+      "ending": "fade to empty"
+    },
+    {
+      "code": "ec3-cut-to-black",
+      "title": "Cut to Black",
+      "style": "instrumental, dark industrial electronic, melancholic midtempo driving quarter-note pulse, bass-forward sharp transients, percussive rhythmic-figure hook, pulse then denser industrial body then thinner breakdown then harder return then fade to empty, analog-distorted synths and machine percussion, dry punchy mix, dynamic arc pulse to dense to thin to hard then emptying, no humming",
+      "exclude": "vocals and humming, trailer brass, brostep growl",
+      "weirdness": 54,
+      "styleInfluence": 78,
+      "ending": "fade to empty"
+    },
+    {
+      "code": "ec4-after-the-credits",
+      "title": "After the Credits",
+      "style": "night-drive electronic, leftover hush, bass-forward midtempo pulse, repeating 2-3-note analog bass-synth hook, building from low-beam pulse to wider then brief dip then return then fade to empty, taut kick and sub-bass in a spare dry night-road mix, dynamic arc sparse to open to empty, instrumental",
+      "exclude": "humming vocals, trailer brass, boom-bap",
+      "weirdness": 57,
+      "styleInfluence": 74,
+      "ending": "fade to empty"
+    },
+    {
+      "code": "ec5-title-card",
+      "title": "Title Card",
+      "style": "dark electronic, last-scene credits-roll instrumental, midtempo pulse, quiet then swell then pullback then final swell then empty fade, 6-note motif as chorus hook, synth or piano-pluck as face, synth-led verse-chorus with breakdown and final chorus, slow build then fade, dynamic shifts loud to quiet, comes back down to silence, dry kick and analog bass under sparse verses, chorus is the motif repeating, breakdown strips to pulse and motif fragments, last hook then instruments drop to empty fade, about 3 minutes 30 seconds, original instrumental, no vocals",
+      "exclude": "vocals and humming, trailer brass, static drone bed",
+      "weirdness": 60,
+      "styleInfluence": 78,
+      "ending": "fade to empty"
+    }
+  ]
+}

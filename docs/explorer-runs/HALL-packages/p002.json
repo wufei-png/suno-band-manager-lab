@@ -1,0 +1,16 @@
+{
+  "run": "HALL",
+  "id": "p002",
+  "identity": "organ-hop-fusion-en",
+  "hypothesis": "English vocal of same fusion; Custom 4:05; W64 SI76 Male; prompt-only after hung compass",
+  "title": "Don't Call That Name",
+  "vocal": "Male",
+  "lyrics_file": "lyrics-en.txt",
+  "style_file": "style-en.txt",
+  "exclude_file": "exclude.txt",
+  "duration": "4:05",
+  "weirdness": 64,
+  "style_influence": 76,
+  "audio_influence": 22,
+  "try_compass_audio": false
+}
