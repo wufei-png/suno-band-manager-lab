@@ -8,6 +8,13 @@ __pycache__/
 # Playwright debug artifacts (top-level and nested under docs/)
 .playwright-cli/
 
+# Ad hoc Suno browser snapshots (account-specific UI state; keep local only)
+/suno-*.yml
+/suno-audio-menu.png
+
+# Per-run CDP coordination state
+/docs/explorer-runs/playwright.lock
+
 # Suno raw archive (audio + covers, ~2.1GB, local only)
 suno-archive-*/
 

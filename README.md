@@ -16,6 +16,7 @@ This repo contains the working configuration and notes for managing a Suno band:
 
 - `suno-archive-*/` — the raw Suno archive (~2.1GB of mp3 audio + cover images) is kept **local only** (gitignored). Lyrics/metadata live inside it locally; the tracked `docs/` carries the curated, structured versions.
 - `.playwright-cli/` — browser-automation debug artifacts (logs, page snapshots) are gitignored.
+- Root-level `suno-*.yml`, `suno-audio-menu.png`, and `docs/explorer-runs/playwright.lock` — transient provider-UI snapshots and coordination state are kept local only.
 - `.DS_Store`, `__pycache__/`, `_bmad-output/` — standard ignores.
 
 ## Structure
