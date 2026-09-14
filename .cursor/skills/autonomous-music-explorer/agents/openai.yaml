@@ -1,7 +1,0 @@
-interface:
-  display_name: "Autonomous Music Explorer"
-  short_description: "Unbriefed exploration to finish one strong track"
-  default_prompt: "去探索. Use autonomous-music-explorer with no creative brief. Session grant until stop rule."
-
-policy:
-  allow_implicit_invocation: false

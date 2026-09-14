@@ -1,7 +1,0 @@
-interface:
-  display_name: "Suno Create"
-  short_description: "Submit one authorized Suno Create"
-  default_prompt: "Use suno-create only for an explicitly authorized Suno Create."
-
-policy:
-  allow_implicit_invocation: false
