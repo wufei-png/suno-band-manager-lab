@@ -1,7 +1,7 @@
 interface:
   display_name: "Suno Create"
-  short_description: "Submit one authorized Suno Create safely"
-  default_prompt: "Use $suno-create to submit one reviewed and explicitly authorized Suno Create."
+  short_description: "Run authorized Suno MCP batches and reconcile spending"
+  default_prompt: "Use $suno-create to verify the approved packages and limits, submit serially through official Suno MCP, and reconcile each receipt before continuing."
 
 policy:
   allow_implicit_invocation: false

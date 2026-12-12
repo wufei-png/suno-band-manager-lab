@@ -1,54 +1,29 @@
 ---
 name: suno-create
-description: Submit one authorized Suno Create through the best available transport, reconcile uncertain outcomes, or prepare a manual submission package. Use for Suno generation and Create-form execution, not creative exploration or post-generation editing.
+description: Submit approved Suno song packages or resume a bounded serial batch through official Suno MCP. Use for spend control, submission receipts and reconciliation. For iterative discovery use suno-music-explorer.
 disable-model-invocation: true
 ---
 
 # Suno Create
 
-Submit exactly one authorized Suno Create. Prefer reliable structured capabilities, verify mutable provider details at runtime, and fail closed when the outcome is uncertain.
+Execute the supplied package unchanged. Preparation, login and prior runs grant no spending authority.
 
-This skill executes a supplied package; it does not invent an exploration strategy. Use `$suno-music-explorer` when the user wants iterative discovery.
+## Preflight
 
-## Required package
+1. Match each package to the user's approval or the calling workflow's remaining grant. Check account, scope, Create count, credit ceiling and any pacing limits. Require explicit duration, vocal gender (none for instrumentals) and Max Mode. Uploads require separate approval and source provenance.
+2. Prefer [official Suno MCP](https://suno.com/mcp). Check `account-me`, `account-usage` and the live tool schema. On any route verify model access, current per-item price, candidate count and sufficient funds. A balance alone cannot establish price. Stop on missing evidence or changed terms.
+3. Map the [approved fields](references/fields.md) without changing the song. If MCP is unavailable or lacks a required control, use the signed-in Create page before any attempt only if every requested value can be read back. Otherwise return a manual package with values, cost and unresolved checks. Never silently drop a field.
 
-Collect only fields relevant to this submission: mode, prompt or lyrics, style, exclusions, title, instrumental state, model, supported controls, and optional artifact references. Distinguish required values from preferences. Never carry values forward from an unrelated package.
+## Submit one at a time
 
-Before submission, obtain either direct authorization for this Create or the remaining bounded grant from a calling workflow. Confirm that the grant still covers the current provider cost. If price, candidate count, model, or supported fields cannot be verified, disclose the uncertainty before spending.
+Use the [local ledger](references/ledger.md) unless a calling workflow already records the same evidence durably. Keep the caller's grant and totals synchronized.
 
-## Choose the transport
+1. Recheck the account, price and remaining limits. Persist the package fingerprint, route and unique attempt key **before** calling the tool or clicking Create once. Send it as `idempotency_key` to `audio-create` or the approved operation's dedicated MCP tool.
+2. Record the returned IDs immediately. Treat a partial or duplicate set as ambiguous. For MCP, pass the full set to `audio-wait`, wait again if pending and compare available settings via `audio-retrieve`. Reconcile actual debit separately. Pause on errors, mismatches or unresolved charges.
+3. Report route, item status, candidate links or IDs, observed spend, ledger path and any uncertainty. Do not infer listening quality. Downloads, publication, sharing, deletion and account changes need separate permission.
 
-Use the first capable path:
+## Resume
 
-1. A working Suno-specific structured adapter such as OpenCLI.
-2. An available browser automation tool attached to a user-authorized, logged-in Suno session.
-3. A reviewed manual submission package for the user.
-
-Choose by current capability, not by operating system or remembered UI. A field unsupported by the adapter is a reason to choose the browser before submission. An adapter failure after an attempted submission is not permission to retry in the browser.
-
-For OpenCLI capability discovery and recovery, read [references/opencli.md](references/opencli.md). For browser execution, read [references/browser.md](references/browser.md). Read only the reference for the selected path.
-
-## Submit once
-
-1. Inspect current account readiness, cost, model options, and relevant controls without mutating them.
-2. Normalize slider values only from observed transport schemas. Do not assume that UI and CLI scales match.
-3. Fill the package and verify every material field after filling.
-4. Immediately before the final action, re-check the authorization and expected spend.
-5. Trigger Create exactly once.
-6. Capture the submission state, returned candidate IDs or URLs, observed spend when available, and enough package identity to reconcile the attempt.
-
-Do not download generated media unless separately requested. A Create authorization does not authorize paid formats, publication, sharing, deletion, account changes, or reuse of uploaded material.
-
-## Reconcile before retrying
-
-Classify the attempt as `confirmed`, `failed-before-submit`, or `ambiguous`.
-
-- `confirmed`: record the candidate identifiers and return them.
-- `failed-before-submit`: a different capable transport may be selected while the original authorization remains unspent.
-- `ambiguous`: stop. Check the Suno library, account history, adapter output, and calling ledger for a matching title, timestamp, or package fingerprint. Never resubmit until non-submission is confirmed.
-
-CAPTCHA, expired login, inaccessible controls, unexpected price changes, or inability to verify the final action require user intervention. Do not loop through retries.
-
-## Return
-
-Report the transport, package fingerprint or concise summary, outcome classification, candidate identifiers or manual handoff, observed spend if known, and any unresolved uncertainty. Do not claim that generated audio is good without listening evidence.
+- **Confirmed** — never resubmit. Resolve pending results and charges before advancing.
+- **Armed or ambiguous** — stop submissions on every route. Match the ledger against Library, timestamps, title, settings, IDs and credit history. Record a matching receipt. A timeout or an empty search never proves absence.
+- **Failed before submission** — retry only after verifying non-submission and remaining authority. Reuse the original key with identical MCP arguments. A changed request needs separate approval and a new key.
